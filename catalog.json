@@ -4287,6 +4287,32 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-multiplayer"
     },
     {
+      "id": "gamedev-skills-godot-nodes-scenes",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/godot/godot-nodes-scenes",
+      "skill": "godot-nodes-scenes",
+      "ref": "main",
+      "title": "Godot Nodes and Scenes",
+      "summary": "Scene tree, instancing, autoloads, checker for broken res:// paths and uids",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "godot",
+        "architecture",
+        "scene-tree",
+        "debugging",
+        "gdscript"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-nodes-scenes",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-nodes-scenes"
+    },
+    {
       "id": "gamedev-skills-input-systems",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
