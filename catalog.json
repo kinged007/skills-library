@@ -4129,6 +4129,32 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-animation"
     },
     {
+      "id": "gamedev-skills-godot-audio",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/godot/godot-audio",
+      "skill": "godot-audio",
+      "ref": "main",
+      "title": "Godot Audio",
+      "summary": "AudioStreamPlayer 2D/3D, buses, volume, looping, playback position for beat sync",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "godot",
+        "audio",
+        "game-development",
+        "sound",
+        "music"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-audio",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-audio"
+    },
+    {
       "id": "gamedev-skills-input-systems",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
