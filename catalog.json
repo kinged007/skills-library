@@ -3870,6 +3870,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-ui-ux"
     },
     {
+      "id": "gamedev-skills-input-systems",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/input-systems",
+      "ref": "main",
+      "skill": "input-systems",
+      "title": "Input Systems (gamedev-skills)",
+      "summary": "Designs named input actions, deadzones, buffered presses and rebinding with conflict checks.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "input",
+        "controls",
+        "accessibility"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill input-systems",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/input-systems"
+    },
+    {
       "id": "gamedev-skills-router",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
