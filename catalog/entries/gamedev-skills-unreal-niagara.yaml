@@ -1,0 +1,22 @@
+id: gamedev-skills-unreal-niagara
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/unreal/unreal-niagara
+skill: unreal-niagara
+ref: main
+title: 'Unreal Niagara VFX'
+summary: 'Niagara systems, emitters, User parameters, spawning, bounds, GPU vs CPU sim'
+category: design
+tags:
+- gamedev-skills
+- unreal
+- niagara
+- shader
+- graphics
+- gpu
+- design
+- vfx
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.'
