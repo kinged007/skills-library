@@ -3667,6 +3667,32 @@
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/financial-statements"
     },
     {
+      "id": "gamedev-skills-ai-behavior-trees-utility-ai",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai",
+      "ref": "main",
+      "skill": "ai-behavior-trees-utility-ai",
+      "title": "AI Behavior Trees and Utility AI (gamedev-skills)",
+      "summary": "Builds engine-neutral NPC behavior trees and utility scoring with blackboards, decorators and response curves.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "ai",
+        "behavior-trees",
+        "npc",
+        "gameplay"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill ai-behavior-trees-utility-ai",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/ai-behavior-trees-utility-ai"
+    },
+    {
       "id": "gamedev-skills-router",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
