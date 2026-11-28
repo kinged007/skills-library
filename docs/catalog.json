@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:33:19Z",
+  "generated_at": "2026-11-28T22:33:22Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4495,6 +4495,34 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-physics",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-physics",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/godot/godot-physics/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-godot-resources",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/godot/godot-resources",
+      "skill": "godot-resources",
+      "ref": "main",
+      "title": "Godot Resources",
+      "summary": "Custom Resource data, .tres, shared vs duplicate_deep(), threaded loading",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "godot",
+        "data",
+        "configuration",
+        "resources",
+        "gdscript",
+        "performance"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-resources",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-resources",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/godot/godot-resources/SKILL.md"
     },
     {
       "id": "gamedev-skills-input-systems",
