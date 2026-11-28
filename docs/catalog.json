@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:26:31Z",
+  "generated_at": "2026-11-28T22:26:43Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4164,6 +4164,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill physics-tuning",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/physics-tuning",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/physics-tuning/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-platformer",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/platformer",
+      "ref": "main",
+      "skill": "platformer",
+      "title": "Platformer (gamedev-skills)",
+      "summary": "Designs 2D platformers: coyote time, jump buffering, variable height, wall jumps, hazards and checkpoints.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "platformer",
+        "controls"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill platformer",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/platformer",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/platformer/SKILL.md"
     },
     {
       "id": "gamedev-skills-procedural-gen",

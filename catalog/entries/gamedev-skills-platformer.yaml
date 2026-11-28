@@ -1,0 +1,19 @@
+id: gamedev-skills-platformer
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/genres/platformer
+ref: main
+skill: platformer
+title: 'Platformer (gamedev-skills)'
+summary: 'Designs 2D platformers: coyote time, jump buffering, variable height, wall jumps, hazards and checkpoints.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- game-design
+- platformer
+- controls
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
