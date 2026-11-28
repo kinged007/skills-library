@@ -3895,6 +3895,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/input-systems"
     },
     {
+      "id": "gamedev-skills-level-design",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/level-design",
+      "ref": "main",
+      "skill": "level-design",
+      "title": "Level Design (gamedev-skills)",
+      "summary": "Lays out levels using real player metrics, ability gates, soft-lock checks and pacing.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "level-design",
+        "design",
+        "exploration"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill level-design",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/level-design"
+    },
+    {
       "id": "gamedev-skills-router",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
