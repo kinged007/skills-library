@@ -1,0 +1,20 @@
+id: gamedev-skills-godot-signals-groups
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/godot/godot-signals-groups
+skill: godot-signals-groups
+ref: main
+title: 'Godot Signals and Groups'
+summary: 'Typed signals, connect() with Callables, event buses, groups'
+category: development
+tags:
+- gamedev-skills
+- godot
+- signals
+- architecture
+- gdscript
+- game-development
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.'
