@@ -1,0 +1,20 @@
+id: gamedev-skills-godot-2d-movement
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/godot/godot-2d-movement
+skill: godot-2d-movement
+ref: main
+title: 'Godot 2D Movement'
+summary: 'CharacterBody2D platformer and top-down movement, slopes, one-way platforms, headless landing test'
+category: development
+tags:
+- gamedev-skills
+- godot
+- gameplay
+- physics
+- testing
+- gdscript
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.'
