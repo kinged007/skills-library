@@ -1,0 +1,19 @@
+id: gamedev-skills-itch-publish
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/workflows/itch-publish
+ref: main
+skill: itch-publish
+title: 'Itch Publish (gamedev-skills)'
+summary: 'Publishes and updates itch.io games with butler: channels, platform tags, HTML5 builds and CI uploads.'
+category: devops
+tags:
+- gamedev-skills
+- game-development
+- deployment
+- publishing
+- cli
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'

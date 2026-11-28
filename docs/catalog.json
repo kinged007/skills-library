@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:28:06Z",
+  "generated_at": "2026-11-28T22:28:13Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4138,6 +4138,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill input-systems",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/input-systems",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/input-systems/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-itch-publish",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/workflows/itch-publish",
+      "ref": "main",
+      "skill": "itch-publish",
+      "title": "Itch Publish (gamedev-skills)",
+      "summary": "Publishes and updates itch.io games with butler: channels, platform tags, HTML5 builds and CI uploads.",
+      "category": "devops",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "deployment",
+        "publishing",
+        "cli"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill itch-publish",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/workflows/itch-publish",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/workflows/itch-publish/SKILL.md"
     },
     {
       "id": "gamedev-skills-level-design",
