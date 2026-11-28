@@ -4321,6 +4321,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/shader-programming"
     },
     {
+      "id": "gamedev-skills-steam-publish",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/workflows/steam-publish",
+      "ref": "main",
+      "skill": "steam-publish",
+      "title": "Steam Publish (gamedev-skills)",
+      "summary": "Publishes or updates Steam games with depots, app_build scripts, steamcmd uploads and beta branches.",
+      "category": "devops",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "deployment",
+        "publishing",
+        "release"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill steam-publish",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/workflows/steam-publish"
+    },
+    {
       "id": "gamedev-skills-survival-crafting",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
