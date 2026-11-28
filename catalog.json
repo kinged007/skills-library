@@ -4271,6 +4271,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/tower-defense"
     },
     {
+      "id": "gamedev-skills-visual-novel",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/visual-novel",
+      "ref": "main",
+      "skill": "visual-novel",
+      "title": "Visual Novel (gamedev-skills)",
+      "summary": "Builds choice-driven visual novels with routes, endings, save-anywhere, backlog, skip and typewriter text.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "visual-novel",
+        "narrative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill visual-novel",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/visual-novel"
+    },
+    {
       "id": "gdpr-compliance",
       "type": "external",
       "source": "BagelHole/DevOps-Security-Agent-Skills",
