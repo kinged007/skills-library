@@ -5463,6 +5463,32 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-input-system"
     },
     {
+      "id": "gamedev-skills-unity-navmesh",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unity/unity-navmesh",
+      "skill": "unity-navmesh",
+      "ref": "main",
+      "title": "Unity NavMesh",
+      "summary": "AI Navigation: NavMeshSurface baking, NavMeshAgent, NavMeshLink, runtime rebakes",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "navigation",
+        "ai",
+        "gameplay",
+        "pathfinding"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unity-navmesh",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-navmesh"
+    },
+    {
       "id": "gamedev-skills-visual-novel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
