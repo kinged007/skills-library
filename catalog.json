@@ -4221,6 +4221,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/shader-programming"
     },
     {
+      "id": "gamedev-skills-survival-crafting",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/survival-crafting",
+      "ref": "main",
+      "skill": "survival-crafting",
+      "title": "Survival Crafting (gamedev-skills)",
+      "summary": "Designs survival loops: gathering, recipes, tech trees, carry weight, needs and base building.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "survival",
+        "crafting"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill survival-crafting",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/survival-crafting"
+    },
+    {
       "id": "gdpr-compliance",
       "type": "external",
       "source": "BagelHole/DevOps-Security-Agent-Skills",
