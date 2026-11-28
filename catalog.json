@@ -4366,6 +4366,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-resources"
     },
     {
+      "id": "gamedev-skills-godot-shaders",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/godot/godot-shaders",
+      "skill": "godot-shaders",
+      "ref": "main",
+      "title": "Godot Shaders",
+      "summary": "Godot shading language: canvas_item, spatial and particle shaders, headless compile check",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "godot",
+        "shader",
+        "graphics",
+        "rendering",
+        "design",
+        "gpu"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-shaders",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-shaders"
+    },
+    {
       "id": "gamedev-skills-input-systems",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
