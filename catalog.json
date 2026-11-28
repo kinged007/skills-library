@@ -4046,6 +4046,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/save-systems"
     },
     {
+      "id": "gamedev-skills-shader-programming",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/shader-programming",
+      "ref": "main",
+      "skill": "shader-programming",
+      "title": "Shader Programming (gamedev-skills)",
+      "summary": "Explains shader effects in GLSL with HLSL equivalents: dissolve, outline, fresnel rim and post effects.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "shader",
+        "graphics",
+        "glsl"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill shader-programming",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/shader-programming"
+    },
+    {
       "id": "gdpr-compliance",
       "type": "external",
       "source": "BagelHole/DevOps-Security-Agent-Skills",
