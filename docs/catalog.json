@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:26:19Z",
+  "generated_at": "2026-11-28T22:26:31Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3956,6 +3956,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill dialogue-systems",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/dialogue-systems",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/dialogue-systems/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-fps-shooter",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/fps-shooter",
+      "ref": "main",
+      "skill": "fps-shooter",
+      "title": "FPS Shooter (gamedev-skills)",
+      "summary": "Designs first-person combat: hitscan vs projectiles, time-to-kill, falloff, recoil, ADS and lag compensation.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "shooter",
+        "combat"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill fps-shooter",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/fps-shooter",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/fps-shooter/SKILL.md"
     },
     {
       "id": "gamedev-skills-game-ai",

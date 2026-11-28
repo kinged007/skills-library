@@ -1,0 +1,19 @@
+id: gamedev-skills-fps-shooter
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/genres/fps-shooter
+ref: main
+skill: fps-shooter
+title: 'FPS Shooter (gamedev-skills)'
+summary: 'Designs first-person combat: hitscan vs projectiles, time-to-kill, falloff, recoil, ADS and lag compensation.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- game-design
+- shooter
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
