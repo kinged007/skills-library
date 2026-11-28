@@ -3667,6 +3667,32 @@
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/financial-statements"
     },
     {
+      "id": "gamedev-skills-router",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "router",
+      "ref": "main",
+      "skill": "router",
+      "title": "Router (gamedev-skills)",
+      "summary": "Detects the game engine and task, then loads the matching gamedev skills before an agent writes code.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-development",
+        "routing",
+        "workflow",
+        "agents"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill router",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/router"
+    },
+    {
       "id": "gdpr-compliance",
       "type": "external",
       "source": "BagelHole/DevOps-Security-Agent-Skills",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T22:16:28Z",
+  "generated_at": "2026-11-28T22:21:36Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3797,6 +3797,33 @@
       "install": "npx skills add anthropics/knowledge-work-plugins --skill financial-statements",
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/financial-statements",
       "rawUrl": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/finance/skills/financial-statements/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-router",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "router",
+      "ref": "main",
+      "skill": "router",
+      "title": "Router (gamedev-skills)",
+      "summary": "Detects the game engine and task, then loads the matching gamedev skills before an agent writes code.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-development",
+        "routing",
+        "workflow",
+        "agents"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill router",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/router",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/router/SKILL.md"
     },
     {
       "id": "gdpr-compliance",
