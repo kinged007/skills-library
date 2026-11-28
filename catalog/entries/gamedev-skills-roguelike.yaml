@@ -1,0 +1,19 @@
+id: gamedev-skills-roguelike
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/genres/roguelike
+ref: main
+skill: roguelike
+title: 'Roguelike (gamedev-skills)'
+summary: 'Designs run-based roguelikes with permadeath, meta-progression, seeded and daily runs and turn order.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- game-design
+- roguelike
+- generation
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
