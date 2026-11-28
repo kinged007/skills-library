@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:21:58Z",
+  "generated_at": "2026-11-28T22:22:42Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3824,6 +3824,33 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill ai-behavior-trees-utility-ai",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/ai-behavior-trees-utility-ai",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-audio-design",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/audio-design",
+      "ref": "main",
+      "skill": "audio-design",
+      "title": "Audio Design (gamedev-skills)",
+      "summary": "Mixes game audio: buses, decibel sliders, loudness, ducking, adaptive music and varied SFX.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "audio",
+        "sound",
+        "music",
+        "mixing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill audio-design",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/audio-design",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/audio-design/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",
