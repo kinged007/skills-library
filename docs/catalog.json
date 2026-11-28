@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:27:34Z",
+  "generated_at": "2026-11-28T22:27:43Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4399,6 +4399,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill survival-crafting",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/survival-crafting",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/survival-crafting/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-tower-defense",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/tower-defense",
+      "ref": "main",
+      "skill": "tower-defense",
+      "title": "Tower Defense (gamedev-skills)",
+      "summary": "Designs tower defense with lane and maze pathing, wave pacing, targeting priorities and gold economy.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "tower-defense",
+        "strategy"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill tower-defense",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/tower-defense",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/tower-defense/SKILL.md"
     },
     {
       "id": "gdpr-compliance",

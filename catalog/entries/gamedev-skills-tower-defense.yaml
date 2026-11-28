@@ -1,0 +1,19 @@
+id: gamedev-skills-tower-defense
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/genres/tower-defense
+ref: main
+skill: tower-defense
+title: 'Tower Defense (gamedev-skills)'
+summary: 'Designs tower defense with lane and maze pathing, wave pacing, targeting priorities and gold economy.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- game-design
+- tower-defense
+- strategy
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
