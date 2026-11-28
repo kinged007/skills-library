@@ -4176,6 +4176,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/web-engines/phaser-arcade-physics"
     },
     {
+      "id": "gamedev-skills-phaser-core",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/web-engines/phaser-core",
+      "ref": "main",
+      "skill": "phaser-core",
+      "title": "Phaser Core (gamedev-skills)",
+      "summary": "Sets up and debugs Phaser 4 (and pinned 3.90) games: config, scenes, asset loading, transitions and v3-to-v4 migration.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "phaser",
+        "javascript",
+        "scenes",
+        "migration",
+        "debugging"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill phaser-core",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/web-engines/phaser-core"
+    },
+    {
       "id": "gamedev-skills-physics-tuning",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
