@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:28:13Z",
+  "generated_at": "2026-11-28T22:28:20Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4294,6 +4294,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill procedural-gen",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/procedural-gen",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/procedural-gen/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-prototype-fast",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/workflows/prototype-fast",
+      "ref": "main",
+      "skill": "prototype-fast",
+      "title": "Prototype Fast (gamedev-skills)",
+      "summary": "Builds a throwaway playable prototype in about an hour to answer one question, then keep, kill or retune.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "prototyping",
+        "testing",
+        "workflow"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill prototype-fast",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/workflows/prototype-fast",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/workflows/prototype-fast/SKILL.md"
     },
     {
       "id": "gamedev-skills-puzzle",

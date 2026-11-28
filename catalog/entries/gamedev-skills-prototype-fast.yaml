@@ -1,0 +1,19 @@
+id: gamedev-skills-prototype-fast
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/workflows/prototype-fast
+ref: main
+skill: prototype-fast
+title: 'Prototype Fast (gamedev-skills)'
+summary: 'Builds a throwaway playable prototype in about an hour to answer one question, then keep, kill or retune.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- prototyping
+- testing
+- workflow
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
