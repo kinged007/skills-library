@@ -3920,6 +3920,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/level-design"
     },
     {
+      "id": "gamedev-skills-performance-optimization",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/performance-optimization",
+      "ref": "main",
+      "skill": "performance-optimization",
+      "title": "Performance Optimization (gamedev-skills)",
+      "summary": "Profiles frame-rate problems across engines and fixes the biggest cost: draw calls, pooling or GC spikes.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "performance",
+        "optimization",
+        "profiling"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill performance-optimization",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/performance-optimization"
+    },
+    {
       "id": "gamedev-skills-router",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
