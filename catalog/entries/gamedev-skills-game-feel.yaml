@@ -1,0 +1,19 @@
+id: gamedev-skills-game-feel
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/game-feel
+ref: main
+skill: game-feel
+title: 'Game Feel (gamedev-skills)'
+summary: 'Adds juice to a working mechanic: screen shake, hit-stop, easing, squash and stretch, knockback.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- polish
+- animation
+- feedback
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
