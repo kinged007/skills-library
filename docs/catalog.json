@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:27:11Z",
+  "generated_at": "2026-11-28T22:27:22Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4295,6 +4295,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill router",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/router",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/router/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-rpg",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/rpg",
+      "ref": "main",
+      "skill": "rpg",
+      "title": "RPG (gamedev-skills)",
+      "summary": "Designs RPG stats, XP curves, damage formulas, equipment and quests with modifier stacks.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "rpg",
+        "progression"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill rpg",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/rpg",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/rpg/SKILL.md"
     },
     {
       "id": "gamedev-skills-save-systems",

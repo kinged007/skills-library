@@ -4146,6 +4146,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/router"
     },
     {
+      "id": "gamedev-skills-rpg",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/rpg",
+      "ref": "main",
+      "skill": "rpg",
+      "title": "RPG (gamedev-skills)",
+      "summary": "Designs RPG stats, XP curves, damage formulas, equipment and quests with modifier stacks.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "rpg",
+        "progression"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill rpg",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/rpg"
+    },
+    {
       "id": "gamedev-skills-save-systems",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",

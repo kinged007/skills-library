@@ -1,0 +1,19 @@
+id: gamedev-skills-rpg
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/genres/rpg
+ref: main
+skill: rpg
+title: 'RPG (gamedev-skills)'
+summary: 'Designs RPG stats, XP curves, damage formulas, equipment and quests with modifier stacks.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- game-design
+- rpg
+- progression
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
