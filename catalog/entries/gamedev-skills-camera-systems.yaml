@@ -1,0 +1,19 @@
+id: gamedev-skills-camera-systems
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/camera-systems
+ref: main
+skill: camera-systems
+title: 'Camera Systems (gamedev-skills)'
+summary: 'Builds and tunes 2D follow, orbit, first-person and split-screen game cameras with deadzones and look-ahead.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- camera
+- gameplay
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'

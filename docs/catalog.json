@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:22:42Z",
+  "generated_at": "2026-11-28T22:23:07Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3851,6 +3851,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill audio-design",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/audio-design",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/audio-design/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-camera-systems",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/camera-systems",
+      "ref": "main",
+      "skill": "camera-systems",
+      "title": "Camera Systems (gamedev-skills)",
+      "summary": "Builds and tunes 2D follow, orbit, first-person and split-screen game cameras with deadzones and look-ahead.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "camera",
+        "gameplay",
+        "design"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill camera-systems",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/camera-systems",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/camera-systems/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",
