@@ -4827,6 +4827,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/web-engines/threejs-materials-lighting"
     },
     {
+      "id": "gamedev-skills-threejs-scene-setup",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/web-engines/threejs-scene-setup",
+      "ref": "main",
+      "skill": "threejs-scene-setup",
+      "title": "Three.js Scene Setup (gamedev-skills)",
+      "summary": "Starts and debugs plain three.js r187 scenes: import maps, cameras, renderer, animation loop, resize and controls.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "threejs",
+        "javascript",
+        "rendering",
+        "webgl",
+        "debugging"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill threejs-scene-setup",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/web-engines/threejs-scene-setup"
+    },
+    {
       "id": "gamedev-skills-tower-defense",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
