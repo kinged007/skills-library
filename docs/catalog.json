@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:30:38Z",
+  "generated_at": "2026-11-28T22:30:43Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3958,6 +3958,33 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill create-game-assets",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/create-game-assets",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/create-game-assets/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-defold-core",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/other-engines/defold-core",
+      "ref": "main",
+      "skill": "defold-core",
+      "title": "Defold Core (gamedev-skills)",
+      "summary": "Works on Defold 1.14 Lua projects: collections, game objects, input focus, messaging, factories, proxies and Bob builds.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "defold",
+        "lua",
+        "scripting",
+        "debugging"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill defold-core",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/other-engines/defold-core",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/other-engines/defold-core/SKILL.md"
     },
     {
       "id": "gamedev-skills-dialogue-systems",
