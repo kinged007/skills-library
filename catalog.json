@@ -5515,6 +5515,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-physics"
     },
     {
+      "id": "gamedev-skills-unity-scriptableobjects",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unity/unity-scriptableobjects",
+      "skill": "unity-scriptableobjects",
+      "ref": "main",
+      "title": "Unity ScriptableObjects",
+      "summary": "ScriptableObject config assets, shared runtime variables, event channels",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "data",
+        "configuration",
+        "architecture",
+        "events",
+        "csharp"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unity-scriptableobjects",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-scriptableobjects"
+    },
+    {
       "id": "gamedev-skills-visual-novel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
