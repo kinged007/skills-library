@@ -5382,6 +5382,34 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-build-pipeline"
     },
     {
+      "id": "gamedev-skills-unity-build-size",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unity/unity-build-size",
+      "skill": "unity-build-size",
+      "ref": "main",
+      "title": "Unity Build Size",
+      "summary": "Build Report triage, uncompressed glTF/GLB textures, texture/audio import budgets, per-platform size levers (Web, Android, iOS, desktop, Steam)",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "performance",
+        "optimization",
+        "build",
+        "mobile",
+        "web",
+        "profiling"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unity-build-size",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-build-size"
+    },
+    {
       "id": "gamedev-skills-visual-novel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
