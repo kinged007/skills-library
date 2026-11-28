@@ -1,0 +1,19 @@
+id: gamedev-skills-save-systems
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/save-systems
+ref: main
+skill: save-systems
+title: 'Save Systems (gamedev-skills)'
+summary: 'Designs save/load with slots, autosave, atomic writes and versioned migration across patches.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- persistence
+- serialization
+- versioning
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'

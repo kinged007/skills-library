@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:25:45Z",
+  "generated_at": "2026-11-28T22:25:55Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4165,6 +4165,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill router",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/router",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/router/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-save-systems",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/save-systems",
+      "ref": "main",
+      "skill": "save-systems",
+      "title": "Save Systems (gamedev-skills)",
+      "summary": "Designs save/load with slots, autosave, atomic writes and versioned migration across patches.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "persistence",
+        "serialization",
+        "versioning"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill save-systems",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/save-systems",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/save-systems/SKILL.md"
     },
     {
       "id": "gdpr-compliance",
