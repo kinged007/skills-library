@@ -1,0 +1,21 @@
+id: gamedev-skills-roblox-networking
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/other-engines/roblox-networking
+ref: main
+skill: roblox-networking
+title: Roblox Networking (gamedev-skills)
+summary: 'Secures Roblox client-server traffic: remote contracts, server authority, rate limits, hit validation and replication.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- roblox
+- luau
+- networking
+- security
+- anti-exploit
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.'
