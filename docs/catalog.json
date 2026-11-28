@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:23:07Z",
+  "generated_at": "2026-11-28T22:23:36Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3877,6 +3877,33 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill camera-systems",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/camera-systems",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/camera-systems/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-create-game-assets",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/create-game-assets",
+      "ref": "main",
+      "skill": "create-game-assets",
+      "title": "Create Game Assets (gamedev-skills)",
+      "summary": "Plans, generates or sources and validates consistent game art with style guides, QA and licence records.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "art",
+        "assets",
+        "image-generation",
+        "licensing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill create-game-assets",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/create-game-assets",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/create-game-assets/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",

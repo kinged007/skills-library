@@ -1,0 +1,20 @@
+id: gamedev-skills-create-game-assets
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/create-game-assets
+ref: main
+skill: create-game-assets
+title: 'Create Game Assets (gamedev-skills)'
+summary: 'Plans, generates or sources and validates consistent game art with style guides, QA and licence records.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- art
+- assets
+- image-generation
+- licensing
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
