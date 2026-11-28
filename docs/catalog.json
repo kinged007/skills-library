@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:27:51Z",
+  "generated_at": "2026-11-28T22:28:00Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4008,6 +4008,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-ai",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-ai",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/game-ai/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-game-docs",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/workflows/game-docs",
+      "ref": "main",
+      "skill": "game-docs",
+      "title": "Game Docs (gamedev-skills)",
+      "summary": "Writes and maintains a one-page GDD and feature notes, with links and status checks to keep docs in sync.",
+      "category": "product",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "documentation",
+        "design",
+        "workflow"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-docs",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/workflows/game-docs",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/workflows/game-docs/SKILL.md"
     },
     {
       "id": "gamedev-skills-game-feel",

@@ -3870,6 +3870,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-ai"
     },
     {
+      "id": "gamedev-skills-game-docs",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/workflows/game-docs",
+      "ref": "main",
+      "skill": "game-docs",
+      "title": "Game Docs (gamedev-skills)",
+      "summary": "Writes and maintains a one-page GDD and feature notes, with links and status checks to keep docs in sync.",
+      "category": "product",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "documentation",
+        "design",
+        "workflow"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-docs",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/workflows/game-docs"
+    },
+    {
       "id": "gamedev-skills-game-feel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
