@@ -1,0 +1,21 @@
+id: gamedev-skills-ebitengine-game
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/ebitengine/ebitengine-game
+skill: ebitengine-game
+ref: main
+title: 'Ebitengine Game Development'
+summary: 'Go 2D games: play-and-retry loop, input, pixel-art scaling, text, audio, tests, desktop, WASM and mobile builds'
+category: development
+tags:
+- gamedev-skills
+- ebitengine
+- go
+- game-development
+- testing
+- mobile
+- pixel-art
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.'
