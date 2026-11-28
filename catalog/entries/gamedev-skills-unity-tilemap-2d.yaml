@@ -1,0 +1,21 @@
+id: gamedev-skills-unity-tilemap-2d
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/unity/unity-tilemap-2d
+skill: unity-tilemap-2d
+ref: main
+title: 'Unity 2D Tilemap'
+summary: 'Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles, runtime SetTile'
+category: development
+tags:
+- gamedev-skills
+- unity
+- tilemap
+- 2d
+- level-design
+- physics
+- gameplay
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.'
