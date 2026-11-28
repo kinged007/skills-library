@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:33:04Z",
+  "generated_at": "2026-11-28T22:33:07Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4359,6 +4359,34 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-export",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-export",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/godot/godot-export/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-godot-gdscript-headless-testing",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/godot/godot-gdscript-headless-testing",
+      "skill": "godot-gdscript-headless-testing",
+      "ref": "main",
+      "title": "Godot GDScript Headless Testing",
+      "summary": "GDScript tests with godot --headless, non-zero exit on failure, CI jobs",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "godot",
+        "gdscript",
+        "testing",
+        "ci",
+        "headless",
+        "cli"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-gdscript-headless-testing",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-gdscript-headless-testing",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/godot/godot-gdscript-headless-testing/SKILL.md"
     },
     {
       "id": "gamedev-skills-godot-gdscript",
