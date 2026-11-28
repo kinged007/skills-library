@@ -4446,6 +4446,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-tilemap"
     },
     {
+      "id": "gamedev-skills-godot-ui-control",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/godot/godot-ui-control",
+      "skill": "godot-ui-control",
+      "ref": "main",
+      "title": "Godot UI Control",
+      "summary": "Control nodes: anchors, containers, themes, focus, headless layout check",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "godot",
+        "ui",
+        "ux",
+        "design",
+        "accessibility",
+        "testing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill godot-ui-control",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot/godot-ui-control"
+    },
+    {
       "id": "gamedev-skills-input-systems",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
