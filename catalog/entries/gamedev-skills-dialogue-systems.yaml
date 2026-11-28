@@ -1,0 +1,19 @@
+id: gamedev-skills-dialogue-systems
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/dialogue-systems
+ref: main
+skill: dialogue-systems
+title: 'Dialogue Systems (gamedev-skills)'
+summary: 'Builds branching NPC dialogue with Ink, Yarn or JSON graphs, conditions, variables and localization IDs.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- dialogue
+- narrative
+- localization
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'

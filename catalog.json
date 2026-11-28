@@ -3770,6 +3770,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/create-game-assets"
     },
     {
+      "id": "gamedev-skills-dialogue-systems",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/dialogue-systems",
+      "ref": "main",
+      "skill": "dialogue-systems",
+      "title": "Dialogue Systems (gamedev-skills)",
+      "summary": "Builds branching NPC dialogue with Ink, Yarn or JSON graphs, conditions, variables and localization IDs.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "dialogue",
+        "narrative",
+        "localization"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill dialogue-systems",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/dialogue-systems"
+    },
+    {
       "id": "gamedev-skills-router",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
