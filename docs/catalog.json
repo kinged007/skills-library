@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:23:57Z",
+  "generated_at": "2026-11-28T22:24:11Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3930,6 +3930,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill dialogue-systems",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/dialogue-systems",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/dialogue-systems/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-game-ai",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/game-ai",
+      "ref": "main",
+      "skill": "game-ai",
+      "title": "Game AI (gamedev-skills)",
+      "summary": "Designs enemy and NPC AI: FSM, BT, utility or GOAP choices plus perception, steering and A* pathfinding.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "ai",
+        "pathfinding",
+        "gameplay"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-ai",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-ai",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/game-ai/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",
