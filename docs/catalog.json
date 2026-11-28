@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:26:43Z",
+  "generated_at": "2026-11-28T22:26:52Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4216,6 +4216,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill procedural-gen",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/procedural-gen",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/procedural-gen/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-puzzle",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/puzzle",
+      "ref": "main",
+      "skill": "puzzle",
+      "title": "Puzzle (gamedev-skills)",
+      "summary": "Designs grid and logic puzzles with cascades, Sokoban pushing, unique-solution grids and exact undo.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "puzzle",
+        "algorithms"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill puzzle",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/puzzle",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/puzzle/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",
