@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:25:34Z",
+  "generated_at": "2026-11-28T22:25:45Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4112,6 +4112,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill physics-tuning",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/physics-tuning",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/physics-tuning/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-procedural-gen",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/procedural-gen",
+      "ref": "main",
+      "skill": "procedural-gen",
+      "title": "Procedural Generation (gamedev-skills)",
+      "summary": "Generates seeded dungeons, WFC layouts, noise terrain and loot tables with engine mappings.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "procedural-generation",
+        "algorithms",
+        "generation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill procedural-gen",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/procedural-gen",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/procedural-gen/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",

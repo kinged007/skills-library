@@ -1,0 +1,19 @@
+id: gamedev-skills-procedural-gen
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/procedural-gen
+ref: main
+skill: procedural-gen
+title: 'Procedural Generation (gamedev-skills)'
+summary: 'Generates seeded dungeons, WFC layouts, noise terrain and loot tables with engine mappings.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- procedural-generation
+- algorithms
+- generation
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
