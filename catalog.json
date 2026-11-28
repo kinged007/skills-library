@@ -5410,6 +5410,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-build-size"
     },
     {
+      "id": "gamedev-skills-unity-csharp-scripting",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unity/unity-csharp-scripting",
+      "skill": "unity-csharp-scripting",
+      "ref": "main",
+      "title": "Unity C# Scripting",
+      "summary": "MonoBehaviour lifecycle, serialization, .meta/GUID discipline, command-line compile and test checks",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unity",
+        "csharp",
+        "scripting",
+        "debugging",
+        "testing",
+        "architecture"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unity-csharp-scripting",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unity/unity-csharp-scripting"
+    },
+    {
       "id": "gamedev-skills-visual-novel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
