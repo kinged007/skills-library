@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:24:32Z",
+  "generated_at": "2026-11-28T22:24:44Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3982,6 +3982,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-feel",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-feel",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/game-feel/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-game-ui-ux",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/game-ui-ux",
+      "ref": "main",
+      "skill": "game-ui-ux",
+      "title": "Game UI and UX (gamedev-skills)",
+      "summary": "Designs game HUDs and menus with anchors, scaling, safe areas, gamepad focus and accessibility minimums.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "ui",
+        "ux",
+        "accessibility"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-ui-ux",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-ui-ux",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/game-ui-ux/SKILL.md"
     },
     {
       "id": "gamedev-skills-router",

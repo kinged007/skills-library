@@ -1,0 +1,19 @@
+id: gamedev-skills-game-ui-ux
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/disciplines/game-ui-ux
+ref: main
+skill: game-ui-ux
+title: 'Game UI and UX (gamedev-skills)'
+summary: 'Designs game HUDs and menus with anchors, scaling, safe areas, gamepad focus and accessibility minimums.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- ui
+- ux
+- accessibility
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
