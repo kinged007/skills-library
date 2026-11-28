@@ -1,0 +1,20 @@
+id: gamedev-skills-godot-physics
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/godot/godot-physics
+skill: godot-physics
+ref: main
+title: 'Godot Physics'
+summary: 'Body and Area types (2D+3D), collision layers/masks, raycasts, Jolt'
+category: development
+tags:
+- gamedev-skills
+- godot
+- physics
+- collision
+- gameplay
+- debugging
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.'
