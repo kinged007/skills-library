@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:21Z",
+  "generated_at": "2026-11-28T22:31:25Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4595,6 +4595,34 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill roblox-physics",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/other-engines/roblox-physics",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/other-engines/roblox-physics/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-roblox-simulator-economy",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/other-engines/roblox-simulator-economy",
+      "ref": "main",
+      "skill": "roblox-simulator-economy",
+      "title": "Roblox Simulator Economy (gamedev-skills)",
+      "summary": "Balances Roblox simulator and idle economies: upgrade curves, income rates, rebirths, number formats and drop odds.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "roblox",
+        "luau",
+        "economy",
+        "game-design",
+        "progression"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill roblox-simulator-economy",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/other-engines/roblox-simulator-economy",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/other-engines/roblox-simulator-economy/SKILL.md"
     },
     {
       "id": "gamedev-skills-roguelike",
