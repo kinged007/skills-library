@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:34:08Z",
+  "generated_at": "2026-11-28T22:34:11Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -5800,6 +5800,33 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unreal-behavior-trees",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unreal/unreal-behavior-trees",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/unreal/unreal-behavior-trees/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-unreal-blueprints",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unreal/unreal-blueprints",
+      "skill": "unreal-blueprints",
+      "ref": "main",
+      "title": "Unreal Blueprints",
+      "summary": "Blueprint Classes vs the Level Blueprint, Event Graph, Cast, Interfaces, Event Dispatchers",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unreal",
+        "blueprints",
+        "visual-scripting",
+        "architecture",
+        "game-development"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unreal-blueprints",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unreal/unreal-blueprints",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/unreal/unreal-blueprints/SKILL.md"
     },
     {
       "id": "gamedev-skills-visual-novel",
