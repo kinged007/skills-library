@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:28:00Z",
+  "generated_at": "2026-11-28T22:28:06Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4060,6 +4060,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-feel",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/game-feel",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/game-feel/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-game-jam",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/workflows/game-jam",
+      "ref": "main",
+      "skill": "game-jam",
+      "title": "Game Jam (gamedev-skills)",
+      "summary": "Scopes and ships a jam entry against a fixed deadline with a cut list and pre-submission build checks.",
+      "category": "project",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "planning",
+        "delivery",
+        "workflow"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-jam",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/workflows/game-jam",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/workflows/game-jam/SKILL.md"
     },
     {
       "id": "gamedev-skills-game-ui-ux",

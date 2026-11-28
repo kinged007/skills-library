@@ -1,0 +1,19 @@
+id: gamedev-skills-game-jam
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/workflows/game-jam
+ref: main
+skill: game-jam
+title: 'Game Jam (gamedev-skills)'
+summary: 'Scopes and ships a jam entry against a fixed deadline with a cut list and pre-submission build checks.'
+category: project
+tags:
+- gamedev-skills
+- game-development
+- planning
+- delivery
+- workflow
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'
