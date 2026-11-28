@@ -5649,6 +5649,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unreal/unreal-cpp-gameplay"
     },
     {
+      "id": "gamedev-skills-unreal-enhanced-input",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unreal/unreal-enhanced-input",
+      "skill": "unreal-enhanced-input",
+      "ref": "main",
+      "title": "Unreal Enhanced Input",
+      "summary": "Input Actions, Mapping Contexts, ETriggerEvent bindings, remappable keys",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unreal",
+        "input",
+        "gameplay",
+        "controls",
+        "blueprints",
+        "cpp"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unreal-enhanced-input",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unreal/unreal-enhanced-input"
+    },
+    {
       "id": "gamedev-skills-visual-novel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
