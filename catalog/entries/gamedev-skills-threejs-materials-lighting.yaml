@@ -1,0 +1,21 @@
+id: gamedev-skills-threejs-materials-lighting
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/web-engines/threejs-materials-lighting
+ref: main
+skill: threejs-materials-lighting
+title: Three.js Materials and Lighting (gamedev-skills)
+summary: 'Shades three.js r187 scenes: materials, lights, shadows, HDR environments and tone mapping.'
+category: development
+tags:
+- gamedev-skills
+- game-development
+- threejs
+- javascript
+- materials
+- lighting
+- shadows
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.'
