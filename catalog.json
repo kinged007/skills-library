@@ -3945,6 +3945,31 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/performance-optimization"
     },
     {
+      "id": "gamedev-skills-physics-tuning",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/disciplines/physics-tuning",
+      "ref": "main",
+      "skill": "physics-tuning",
+      "title": "Physics Tuning (gamedev-skills)",
+      "summary": "Tunes game physics: fixed timestep, interpolation, CCD, damping and collision layer matrices.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "physics",
+        "simulation",
+        "tuning"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill physics-tuning",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/physics-tuning"
+    },
+    {
       "id": "gamedev-skills-router",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
