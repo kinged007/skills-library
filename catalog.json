@@ -4409,6 +4409,32 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/other-engines/roblox-networking"
     },
     {
+      "id": "gamedev-skills-roblox-physics",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/other-engines/roblox-physics",
+      "ref": "main",
+      "skill": "roblox-physics",
+      "title": "Roblox Physics (gamedev-skills)",
+      "summary": "Diagnoses Roblox physics and spatial queries: assemblies, constraints, collision groups, raycasts and ownership.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "roblox",
+        "luau",
+        "physics",
+        "raycasting"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill roblox-physics",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/other-engines/roblox-physics"
+    },
+    {
       "id": "gamedev-skills-roguelike",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
