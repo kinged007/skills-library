@@ -5622,6 +5622,33 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unreal/unreal-blueprints"
     },
     {
+      "id": "gamedev-skills-unreal-cpp-gameplay",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/unreal/unreal-cpp-gameplay",
+      "skill": "unreal-cpp-gameplay",
+      "ref": "main",
+      "title": "Unreal C++ Gameplay",
+      "summary": "C++ reflection (UCLASS/UPROPERTY), Gameplay Framework, GC-safe pointers, command-line builds",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "unreal",
+        "cpp",
+        "gameplay",
+        "architecture",
+        "debugging",
+        "build"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder. Upstream folder and SKILL.md verified on main via gh api and raw URL; skill body not read, so score 3 is a placeholder, not a rating.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill unreal-cpp-gameplay",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/unreal/unreal-cpp-gameplay"
+    },
+    {
       "id": "gamedev-skills-visual-novel",
       "type": "external",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
