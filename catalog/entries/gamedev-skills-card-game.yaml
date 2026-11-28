@@ -1,0 +1,19 @@
+id: gamedev-skills-card-game
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/genres/card-game
+ref: main
+skill: card-game
+title: 'Card Game (gamedev-skills)'
+summary: 'Designs card games and deckbuilders with data-driven cards, one effect interpreter, zones and seeded shuffles.'
+category: design
+tags:
+- gamedev-skills
+- game-development
+- game-design
+- card-game
+- deckbuilding
+rating:
+  score: 3
+  reviewed: null
+notes: 'NOT REVIEWED: neutral placeholder'

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:26:07Z",
+  "generated_at": "2026-11-28T22:26:19Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -3877,6 +3877,32 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill camera-systems",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/camera-systems",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/camera-systems/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-card-game",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/genres/card-game",
+      "ref": "main",
+      "skill": "card-game",
+      "title": "Card Game (gamedev-skills)",
+      "summary": "Designs card games and deckbuilders with data-driven cards, one effect interpreter, zones and seeded shuffles.",
+      "category": "design",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "game-design",
+        "card-game",
+        "deckbuilding"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "NOT REVIEWED: neutral placeholder",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill card-game",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/genres/card-game",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/genres/card-game/SKILL.md"
     },
     {
       "id": "gamedev-skills-create-game-assets",
