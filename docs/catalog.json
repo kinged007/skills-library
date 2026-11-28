@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:30:43Z",
+  "generated_at": "2026-11-28T22:30:52Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -4245,6 +4245,33 @@
       "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill level-design",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/disciplines/level-design",
       "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/disciplines/level-design/SKILL.md"
+    },
+    {
+      "id": "gamedev-skills-love2d-core",
+      "type": "external",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "path": "skills/other-engines/love2d-core",
+      "ref": "main",
+      "skill": "love2d-core",
+      "title": "Love2D Core (gamedev-skills)",
+      "summary": "Supports Love2D 11.x Lua games: main.lua callbacks, fixed-step timing, pixel-art scaling, saves and scripted runs.",
+      "category": "development",
+      "tags": [
+        "gamedev-skills",
+        "game-development",
+        "love2d",
+        "lua",
+        "pixel-art",
+        "debugging"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill love2d-core",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/other-engines/love2d-core",
+      "rawUrl": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/skills/other-engines/love2d-core/SKILL.md"
     },
     {
       "id": "gamedev-skills-performance-optimization",
