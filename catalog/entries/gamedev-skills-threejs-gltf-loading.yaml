@@ -1,0 +1,21 @@
+id: gamedev-skills-threejs-gltf-loading
+type: external
+source: gamedev-skills/awesome-gamedev-agent-skills
+path: skills/web-engines/threejs-gltf-loading
+ref: main
+skill: threejs-gltf-loading
+title: Three.js glTF Loading (gamedev-skills)
+summary: Loads glTF and GLB assets in three.js r187 with compressed decoders, animation mixing and skeleton-safe clones.
+category: development
+tags:
+- gamedev-skills
+- game-development
+- threejs
+- javascript
+- gltf
+- animation
+- asset-loading
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (Apache-2.0); always installs the latest upstream version. NOT REVIEWED: folder and SKILL.md verified via GitHub API and raw URL on 2026-11-28; score 3 is a neutral placeholder, not a verdict.'
