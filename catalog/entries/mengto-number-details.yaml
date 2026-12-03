@@ -1,0 +1,18 @@
+id: mengto-number-details
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/number-details
+ref: main
+skill: number-details
+title: Number Details (MengTo)
+summary: 'MengTo skill: "Add decorative 01, 02, 03 numeric detail markers."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

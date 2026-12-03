@@ -1,0 +1,18 @@
+id: mengto-workflow-progress-screenshots
+type: external
+source: MengTo/Skills
+path: agent-skills/workflow/workflow-progress-screenshots
+ref: main
+skill: workflow-progress-screenshots
+title: Workflow Progress Screenshots (MengTo)
+summary: 'MengTo skill: Show the user real screenshots of the work as it progresses, without being asked. Capture the start, the key moment and the result of every visual change, send them as files with.'
+category: productivity
+tags:
+- mengto
+- workflow
+- automation
+- productivity
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

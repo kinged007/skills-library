@@ -1,0 +1,18 @@
+id: mengto-illustration-isometric-mono
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-isometric-mono
+ref: main
+skill: illustration-isometric-mono
+title: Illustration Isometric Mono (MengTo)
+summary: 'MengTo skill: Draws true-isometric diorama illustrations of developer and design workspaces in one green ramp, generated as SVG with a bundled scene kit. Traits: one rounded off-white slab with a.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

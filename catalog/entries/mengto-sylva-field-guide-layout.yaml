@@ -1,0 +1,18 @@
+id: mengto-sylva-field-guide-layout
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/sylva-field-guide-layout
+ref: main
+skill: sylva-field-guide-layout
+title: Sylva Field Guide Layout (MengTo)
+summary: 'MengTo skill: "Lay out a botanical editorial UI with continuous vertical rules, sparse diagonal guides, large lightweight typography and aligned chapter labels and specimen captions."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

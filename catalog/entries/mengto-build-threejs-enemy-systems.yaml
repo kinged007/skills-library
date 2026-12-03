@@ -1,0 +1,18 @@
+id: mengto-build-threejs-enemy-systems
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-threejs-enemy-systems
+ref: main
+skill: build-threejs-enemy-systems
+title: Build Threejs Enemy Systems (MengTo)
+summary: 'MengTo skill: Build or refactor reusable, data-driven enemy archetype and moveset systems for Three.js action games. Use for enemy content schemas, model and rig conventions, combat move timing and.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-digital-twin
+type: external
+source: MengTo/Skills
+path: agent-skills/media/digital-twin
+ref: main
+skill: digital-twin
+title: Digital Twin (MengTo)
+summary: 'MengTo skill: Build a digital twin of yourself, meaning photoreal stills of you in your own real room, talking video clips of you, and lines in your own cloned voice, that people who know you accept.'
+category: design
+tags:
+- mengto
+- media
+- assets
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

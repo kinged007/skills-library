@@ -1,0 +1,18 @@
+id: mengto-fire-smoke-skill-vfx
+type: external
+source: MengTo/Skills
+path: agent-skills/game-combat/fire-smoke-skill-vfx
+ref: main
+skill: fire-smoke-skill-vfx
+title: Fire Smoke Skill Vfx (MengTo)
+summary: 'MengTo skill: Build the effects of a fire skill as one visual language in Three.js. Flames that read as fire, not as orange fog or cones: ray-marched flame volumes whose turbulence rises with.'
+category: design
+tags:
+- mengto
+- gamedev
+- vfx
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

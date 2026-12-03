@@ -1,0 +1,18 @@
+id: mengto-stitched-full-page-capture
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/stitched-full-page-capture
+ref: main
+skill: stitched-full-page-capture
+title: Stitched Full Page Capture (MengTo)
+summary: 'MengTo skill: Capture or repair reliable full-page screenshots for lazy-loaded, scroll-animated, Framer, WebGL/canvas, or reveal-heavy web pages. Use when full-page screenshots are blank, gray,.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

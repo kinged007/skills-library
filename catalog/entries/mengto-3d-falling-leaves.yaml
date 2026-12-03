@@ -1,0 +1,18 @@
+id: mengto-3d-falling-leaves
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-falling-leaves
+ref: main
+skill: 3d-falling-leaves
+title: 3d Falling Leaves (MengTo)
+summary: 'MengTo skill: Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind, scene occlusion, and camera-aware recycling. Use for.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

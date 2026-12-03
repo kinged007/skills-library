@@ -1,0 +1,18 @@
+id: mengto-illustration-teal-spot
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-teal-spot
+ref: main
+skill: illustration-teal-spot
+title: Illustration Teal Spot (MengTo)
+summary: 'MengTo skill: Draws original spot illustrations of one hero object as SVG cards (480x360) in a teal-on-white style. Identifying traits are a single object in a fixed oblique 3/4 view showing top,.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

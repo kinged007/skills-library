@@ -1,0 +1,18 @@
+id: mengto-build-daily-inspiration-sites
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/build-daily-inspiration-sites
+ref: main
+skill: build-daily-inspiration-sites
+title: Build Daily Inspiration Sites (MengTo)
+summary: 'MengTo skill: Turn a completed daily UI inspiration capture into exactly five original landing-page builds, one per separate Codex task, using Sites. Use when the user asks to turn the daily.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

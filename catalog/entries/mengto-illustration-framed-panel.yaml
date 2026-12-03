@@ -1,0 +1,18 @@
+id: mengto-illustration-framed-panel
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-framed-panel
+ref: main
+skill: illustration-framed-panel
+title: Illustration Framed Panel (MengTo)
+summary: 'MengTo skill: Draws original design-and-coding scenes as SVG cards (480x360) in a framed-panel cartoon style. Identifying traits are a soft pastel card with a periwinkle-violet panel framed in thin.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

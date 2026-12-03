@@ -1,0 +1,18 @@
+id: mengto-compose-a-woodland-landing-page
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/compose-a-woodland-landing-page
+ref: main
+skill: compose-a-woodland-landing-page
+title: Compose A Woodland Landing Page (MengTo)
+summary: 'MengTo skill: "Compose a Sylva-style botanical landing page as a six-chapter field guide, alternating light editorial spreads, dark participation cards and live woodland views."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

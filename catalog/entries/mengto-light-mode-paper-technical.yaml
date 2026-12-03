@@ -1,0 +1,18 @@
+id: mengto-light-mode-paper-technical
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/light-mode-paper-technical
+ref: main
+skill: light-mode-paper-technical
+title: Light Mode Paper Technical (MengTo)
+summary: 'MengTo skill: "Create a light-mode technical design system with warm paper surfaces, dark outer framing, subtle diagonal texture, precise bracketed geometry, and restrained accent signals."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

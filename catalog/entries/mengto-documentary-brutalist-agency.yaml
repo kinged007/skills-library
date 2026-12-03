@@ -1,0 +1,18 @@
+id: mengto-documentary-brutalist-agency
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/documentary-brutalist-agency
+ref: main
+skill: documentary-brutalist-agency
+title: Documentary Brutalist Agency (MengTo)
+summary: 'MengTo skill: Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography, hard black-and-white chapters, exposed grids, documentary.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

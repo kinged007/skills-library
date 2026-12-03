@@ -1,0 +1,18 @@
+id: mengto-animate-3d-construction
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/animate-3d-construction
+ref: main
+skill: animate-3d-construction
+title: Animate 3d Construction (MengTo)
+summary: 'MengTo skill: Animate the assembly of placeable structures and upgrades in a 3D game. Use for construction sequences, scaffolding, staged mesh reveals and time-lapses that must finish in the exact.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

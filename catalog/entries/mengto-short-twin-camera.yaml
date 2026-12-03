@@ -1,0 +1,18 @@
+id: mengto-short-twin-camera
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/short-twin-camera
+ref: main
+skill: short-twin-camera
+title: Short Twin Camera (MengTo)
+summary: 'MengTo skill: Recut a finished vertical short with the creator’s trained HeyGen Avatar 6 twin below the demo. Use when replacing on-camera scenes, choosing a half, third or full camera layout, or.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

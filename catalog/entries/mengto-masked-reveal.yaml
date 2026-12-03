@@ -1,0 +1,18 @@
+id: mengto-masked-reveal
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/masked-reveal
+ref: main
+skill: masked-reveal
+title: Masked Reveal (MengTo)
+summary: 'MengTo skill: Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, or editorial text should reveal word-by-word through an overflow.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

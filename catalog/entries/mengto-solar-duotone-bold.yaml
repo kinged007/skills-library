@@ -1,0 +1,18 @@
+id: mengto-solar-duotone-bold
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/solar-duotone-bold
+ref: main
+skill: solar-duotone-bold
+title: Solar Duotone Bold (MengTo)
+summary: 'MengTo skill: "Use Iconify Solar Duotone Bold icon style."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-cobejs
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/cobejs
+ref: main
+skill: cobejs
+title: Cobejs (MengTo)
+summary: 'MengTo skill: Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React/Next.js).'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

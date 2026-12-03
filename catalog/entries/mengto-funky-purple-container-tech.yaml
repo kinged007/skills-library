@@ -1,0 +1,18 @@
+id: mengto-funky-purple-container-tech
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/funky-purple-container-tech
+ref: main
+skill: funky-purple-container-tech
+title: Funky Purple Container Tech (MengTo)
+summary: 'MengTo skill: "Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame lines, and playful futuristic focal objects."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

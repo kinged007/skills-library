@@ -1,0 +1,18 @@
+id: mengto-tech-green-dark-mode-modern
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/tech-green-dark-mode-modern
+ref: main
+skill: tech-green-dark-mode-modern
+title: Tech Green Dark Mode Modern (MengTo)
+summary: 'MengTo skill: "Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labeling, framed dashboard cards, and restrained glow."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

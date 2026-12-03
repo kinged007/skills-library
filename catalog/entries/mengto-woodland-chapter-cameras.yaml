@@ -1,0 +1,18 @@
+id: mengto-woodland-chapter-cameras
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/woodland-chapter-cameras
+ref: main
+skill: woodland-chapter-cameras
+title: Woodland Chapter Cameras (MengTo)
+summary: 'MengTo skill: "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses."'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

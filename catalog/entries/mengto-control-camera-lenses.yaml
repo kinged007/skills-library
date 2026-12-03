@@ -1,0 +1,18 @@
+id: mengto-control-camera-lenses
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/control-camera-lenses
+ref: main
+skill: control-camera-lenses
+title: Control Camera Lenses (MengTo)
+summary: 'MengTo skill: Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-3d-wood-material
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-wood-material
+ref: main
+skill: 3d-wood-material
+title: 3d Wood Material (MengTo)
+summary: 'MengTo skill: Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

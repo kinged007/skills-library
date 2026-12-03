@@ -1,0 +1,18 @@
+id: mengto-neoclassical-ledger-ui
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/neoclassical-ledger-ui
+ref: main
+skill: neoclassical-ledger-ui
+title: Neoclassical Ledger Ui (MengTo)
+summary: 'MengTo skill: Design parchment editorial interfaces with neoclassical object paintings, ledger typography and printed rules. Use for art-directed portfolios, finance showcases, or studio case studies.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

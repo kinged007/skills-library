@@ -1,0 +1,18 @@
+id: mengto-3d-high-poly-models
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-high-poly-models
+ref: main
+skill: 3d-high-poly-models
+title: 3d High Poly Models (MengTo)
+summary: 'MengTo skill: Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up geometry, then prepare suitable runtime LODs and loading. Use.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

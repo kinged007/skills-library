@@ -1,0 +1,18 @@
+id: mengto-build-hybrid-game-assets
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-hybrid-game-assets
+ref: main
+skill: build-hybrid-game-assets
+title: Build Hybrid Game Assets (MengTo)
+summary: 'MengTo skill: Plan, create, integrate, or audit a hybrid asset pipeline for a Three.js or web game. Use when choosing among imported meshes, procedural 3D geometry, AI-generated reference art, 2D UI.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

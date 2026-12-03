@@ -1,0 +1,18 @@
+id: mengto-html-reel
+type: external
+source: MengTo/Skills
+path: agent-skills/media/html-reel
+ref: main
+skill: html-reel
+title: Html Reel (MengTo)
+summary: 'MengTo skill: Turn a tweet, a video, a YouTube video or a landing page into a 9:16 reel (Instagram Reels, TikTok, Shorts) that says what the source says and looks like it, with every cut on a word..'
+category: design
+tags:
+- mengto
+- media
+- assets
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

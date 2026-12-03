@@ -1,0 +1,18 @@
+id: mengto-release-threeui-demo
+type: external
+source: MengTo/Skills
+path: agent-skills/workflow/release-threeui-demo
+ref: main
+skill: release-threeui-demo
+title: Release Threeui Demo (MengTo)
+summary: 'MengTo skill: Release an interactive web project on ThreeUI with a direct HTML preview, a verified 4K60 MP4, open-source technique skills, and one Fil post with platform variants for X, Threads and.'
+category: productivity
+tags:
+- mengto
+- workflow
+- automation
+- productivity
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

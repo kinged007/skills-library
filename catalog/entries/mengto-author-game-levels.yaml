@@ -1,0 +1,18 @@
+id: mengto-author-game-levels
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/author-game-levels
+ref: main
+skill: author-game-levels
+title: Author Game Levels (MengTo)
+summary: 'MengTo skill: Author or revise readable, flat-world Three.js game levels. Use for movement and camera routes, collision and navigation, encounter zones, landmarks, objectives, pickups, motivated.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

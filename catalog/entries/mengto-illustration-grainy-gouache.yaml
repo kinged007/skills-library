@@ -1,0 +1,18 @@
+id: mengto-illustration-grainy-gouache
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-grainy-gouache
+ref: main
+skill: illustration-grainy-gouache
+title: Illustration Grainy Gouache (MengTo)
+summary: 'MengTo skill: Draws original cosy animal scenes as hand-authored SVG cards (480x360) in a grainy gouache, risograph-like style. Identifying traits are flat shapes with no outlines on a hot-pink card;.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

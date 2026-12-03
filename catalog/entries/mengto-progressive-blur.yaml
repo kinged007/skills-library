@@ -1,0 +1,18 @@
+id: mengto-progressive-blur
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/progressive-blur
+ref: main
+skill: progressive-blur
+title: Progressive Blur (MengTo)
+summary: 'MengTo skill: Create a layered CSS progressive blur (top or bottom) using multiple backdrop-filter masks for depth and softness. Use when asked for “progressive blur”, “gradient blur overlay”, or.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

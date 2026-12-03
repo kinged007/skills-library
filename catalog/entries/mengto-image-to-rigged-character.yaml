@@ -1,0 +1,18 @@
+id: mengto-image-to-rigged-character
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/image-to-rigged-character
+ref: main
+skill: image-to-rigged-character
+title: Image To Rigged Character (MengTo)
+summary: 'MengTo skill: Turn a character''s front (and back) view into a textured, rigged, animated 3D model that plays idle, walk and run in three.js. Covers choosing the route (Tripo Studio''s H3.5 Preview for.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

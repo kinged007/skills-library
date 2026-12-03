@@ -1,0 +1,18 @@
+id: mengto-dither-laser-dark-mode
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/dither-laser-dark-mode
+ref: main
+skill: dither-laser-dark-mode
+title: Dither Laser Dark Mode (MengTo)
+summary: 'MengTo skill: "Create a dark premium design system that combines near-black surfaces, subtle ordered-dither texture, and a thin accent-colored laser atmosphere."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-rig-modular-characters
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/rig-modular-characters
+ref: main
+skill: rig-modular-characters
+title: Rig Modular Characters (MengTo)
+summary: 'MengTo skill: Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

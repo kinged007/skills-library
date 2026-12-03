@@ -1,0 +1,18 @@
+id: mengto-write-like-meng-on-x
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/write-like-meng-on-x
+ref: main
+skill: write-like-meng-on-x
+title: Write Like Meng On X (MengTo)
+summary: 'MengTo skill: Write, rewrite, review, or continuously refine X/Twitter posts in Meng To''s current voice using his deduplicated authored-post corpus, personal and product context, shared resources,.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

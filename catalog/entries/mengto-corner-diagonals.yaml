@@ -1,0 +1,18 @@
+id: mengto-corner-diagonals
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/corner-diagonals
+ref: main
+skill: corner-diagonals
+title: Corner Diagonals (MengTo)
+summary: 'MengTo skill: Apply diagonal-cut corners and chamfered edges to buttons, cards, panels, and container shells. Use when a design needs precise geometric framing, sci-fi UI surfaces, clipped-corner.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-dark-blue-contrasting-clean
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/dark-blue-contrasting-clean
+ref: main
+skill: dark-blue-contrasting-clean
+title: Dark Blue Contrasting Clean (MengTo)
+summary: 'MengTo skill: "Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, and restrained premium glow."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

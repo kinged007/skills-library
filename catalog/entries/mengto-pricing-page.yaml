@@ -1,0 +1,18 @@
+id: mengto-pricing-page
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/pricing-page
+ref: main
+skill: pricing-page
+title: Pricing Page (MengTo)
+summary: 'MengTo skill: Use when designing or rewriting a high-converting SaaS pricing page (structure, plan design, copywriting, SEO/AEO, FAQs, layout patterns, experiments). Includes checklists, templates,.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

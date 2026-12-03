@@ -1,0 +1,18 @@
+id: mengto-illustration-flat-with-black
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-flat-with-black
+ref: main
+skill: illustration-flat-with-black
+title: Illustration Flat With Black (MengTo)
+summary: 'MengTo skill: Draws flat vector spot illustrations of tall, long-legged people doing design and coding things, with solid black as a main colour. Traits: no outlines on coloured fills; black as big.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

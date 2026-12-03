@@ -1,0 +1,18 @@
+id: mengto-threejs
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/threejs
+ref: main
+skill: threejs
+title: Threejs (MengTo)
+summary: 'MengTo skill: Use when building or debugging interactive 3D scenes on the web with Three.js (scene/camera/renderer, lights/materials, GLTF loading, controls, performance). Helpful for designers.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

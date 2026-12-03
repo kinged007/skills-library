@@ -1,0 +1,18 @@
+id: mengto-design-neoclassical-pages
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/design-neoclassical-pages
+ref: main
+skill: design-neoclassical-pages
+title: Design Neoclassical Pages (MengTo)
+summary: 'MengTo skill: Translate painted and engraved references into responsive neoclassical landing pages with paper surfaces, editorial type and working HTML controls.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

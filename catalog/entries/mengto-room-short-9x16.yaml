@@ -1,0 +1,18 @@
+id: mengto-room-short-9x16
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/room-short-9x16
+ref: main
+skill: room-short-9x16
+title: Room Short 9x16 (MengTo)
+summary: 'MengTo skill: Make a 60-second 9:16 short from a finished long video, set in the creator''s own 3D room. About 60% is the product demo playing on their real devices, rendered in Blender on a rented.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

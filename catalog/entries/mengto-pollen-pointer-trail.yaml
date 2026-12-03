@@ -1,0 +1,18 @@
+id: mengto-pollen-pointer-trail
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/pollen-pointer-trail
+ref: main
+skill: pollen-pointer-trail
+title: Pollen Pointer Trail (MengTo)
+summary: 'MengTo skill: "Emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short lives and bounded particles."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

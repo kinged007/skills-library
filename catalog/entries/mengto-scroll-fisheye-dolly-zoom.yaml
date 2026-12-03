@@ -1,0 +1,18 @@
+id: mengto-scroll-fisheye-dolly-zoom
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/scroll-fisheye-dolly-zoom
+ref: main
+skill: scroll-fisheye-dolly-zoom
+title: Scroll Fisheye Dolly Zoom (MengTo)
+summary: 'MengTo skill: Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays framed.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

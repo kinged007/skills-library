@@ -1,0 +1,18 @@
+id: mengto-optimize-threejs-games
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/optimize-threejs-games
+ref: main
+skill: optimize-threejs-games
+title: Optimize Threejs Games (MengTo)
+summary: 'MengTo skill: Profile, diagnose, and improve Three.js or WebGL game performance without regressing gameplay. Use for frame-time drops, CPU/GPU pressure, draw calls, texture and geometry budgets,.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

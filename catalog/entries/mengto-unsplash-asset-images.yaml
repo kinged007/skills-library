@@ -1,0 +1,18 @@
+id: mengto-unsplash-asset-images
+type: external
+source: MengTo/Skills
+path: agent-skills/media/unsplash-asset-images
+ref: main
+skill: unsplash-asset-images
+title: Unsplash Asset Images (MengTo)
+summary: 'MengTo skill: Use when you need to pick high-quality Unsplash images for product/design assets (avatars, headshots, portraits, large website backgrounds, and abstract wallpapers) and output real.'
+category: design
+tags:
+- mengto
+- media
+- assets
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

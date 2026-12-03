@@ -1,0 +1,18 @@
+id: mengto-split-layout-technical
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/split-layout-technical
+ref: main
+skill: split-layout-technical
+title: Split Layout Technical (MengTo)
+summary: 'MengTo skill: "Create a technical split-screen design system with dual panels, fine frame lines, mono metadata, quiet editorial typography, and premium inset surfaces."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

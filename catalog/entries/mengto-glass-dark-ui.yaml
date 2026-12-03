@@ -1,0 +1,18 @@
+id: mengto-glass-dark-ui
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/glass-dark-ui
+ref: main
+skill: glass-dark-ui
+title: Glass Dark Ui (MengTo)
+summary: 'MengTo skill: Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-element mask. Use when asked for glass cards, frosted dark hero.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

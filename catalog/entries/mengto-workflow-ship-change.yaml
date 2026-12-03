@@ -1,0 +1,18 @@
+id: mengto-workflow-ship-change
+type: external
+source: MengTo/Skills
+path: agent-skills/workflow/workflow-ship-change
+ref: main
+skill: workflow-ship-change
+title: Workflow Ship Change (MengTo)
+summary: 'MengTo skill: Ship every change the way the user requires, with the guardrails. Take screenshots of the start, the key moment and the result; give the change its own changelog version with pictures;.'
+category: productivity
+tags:
+- mengto
+- workflow
+- automation
+- productivity
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

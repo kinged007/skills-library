@@ -1,0 +1,18 @@
+id: mengto-globe-particles
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/globe-particles
+ref: main
+skill: globe-particles
+title: Globe Particles (MengTo)
+summary: 'MengTo skill: Create a globe-like 3D particle visualization with a dense luminous spherical core and thinner orbital ring or flattened disc. Use when a design needs a premium planetary, orbital,.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

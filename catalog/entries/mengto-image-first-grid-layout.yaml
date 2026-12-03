@@ -1,0 +1,18 @@
+id: mengto-image-first-grid-layout
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/image-first-grid-layout
+ref: main
+skill: image-first-grid-layout
+title: Image First Grid Layout (MengTo)
+summary: 'MengTo skill: "Create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, and restrained technical overlays."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

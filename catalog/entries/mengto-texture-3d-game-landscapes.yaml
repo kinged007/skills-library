@@ -1,0 +1,18 @@
+id: mengto-texture-3d-game-landscapes
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/texture-3d-game-landscapes
+ref: main
+skill: texture-3d-game-landscapes
+title: Texture 3d Game Landscapes (MengTo)
+summary: 'MengTo skill: Texture navigable 3D landscapes with grounded transitions between meadow, gravel, rock, water margins and snow. Use when terrain tiles repeat visibly, biome edges look painted on or.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

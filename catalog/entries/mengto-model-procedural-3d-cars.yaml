@@ -1,0 +1,18 @@
+id: mengto-model-procedural-3d-cars
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/model-procedural-3d-cars
+ref: main
+skill: model-procedural-3d-cars
+title: Model Procedural 3d Cars (MengTo)
+summary: 'MengTo skill: Model a playable fleet directly in Three.js from front, side and rear references. Fit body panels, wheel arches, glazing, lamps, cockpit and traffic detail levels on one measured.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

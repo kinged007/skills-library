@@ -1,0 +1,18 @@
+id: mengto-build-game-monster-system
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-game-monster-system
+ref: main
+skill: build-game-monster-system
+title: Build Game Monster System (MengTo)
+summary: 'MengTo skill: Build, integrate, audit, or refactor rigged monsters for Three.js and web action games. Use for monster asset contracts, procedural or imported creature rigs, semantic joints and.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

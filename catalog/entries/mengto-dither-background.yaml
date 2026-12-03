@@ -1,0 +1,18 @@
+id: mengto-dither-background
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/dither-background
+ref: main
+skill: dither-background
+title: Dither Background (MengTo)
+summary: 'MengTo skill: Create a dark monochrome procedural background with enlarged square pixels and visible Bayer-style ordered dithering. Use when a page needs an atmospheric near-black dither field, broad.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

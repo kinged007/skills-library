@@ -1,0 +1,18 @@
+id: mengto-tiktok-post
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/tiktok-post
+ref: main
+skill: tiktok-post
+title: Tiktok Post (MengTo)
+summary: 'MengTo skill: Post or schedule a video on TikTok through TikTok Studio on the web, in the built-in browser pane, so it goes out public with its caption, the AI-generated label and the right settings..'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

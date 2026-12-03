@@ -1,0 +1,18 @@
+id: mengto-segmented-field-menu
+type: external
+source: MengTo/Skills
+path: agent-skills/ui/segmented-field-menu
+ref: main
+skill: segmented-field-menu
+title: Segmented Field Menu (MengTo)
+summary: 'MengTo skill: "Create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matching footer dock for an editorial landing page."'
+category: design
+tags:
+- mengto
+- ui
+- design-system
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

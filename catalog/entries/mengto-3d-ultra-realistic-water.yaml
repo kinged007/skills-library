@@ -1,0 +1,18 @@
+id: mengto-3d-ultra-realistic-water
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-ultra-realistic-water
+ref: main
+skill: 3d-ultra-realistic-water
+title: 3d Ultra Realistic Water (MengTo)
+summary: 'MengTo skill: Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

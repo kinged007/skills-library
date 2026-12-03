@@ -1,0 +1,18 @@
+id: mengto-staggered-word-reveal
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/staggered-word-reveal
+ref: main
+skill: staggered-word-reveal
+title: Staggered Word Reveal (MengTo)
+summary: 'MengTo skill: Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters the viewport. Use for premium portfolio headlines, hero copy,.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

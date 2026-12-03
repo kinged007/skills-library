@@ -1,0 +1,18 @@
+id: mengto-character-turnaround-sheet
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/character-turnaround-sheet
+ref: main
+skill: character-turnaround-sheet
+title: Character Turnaround Sheet (MengTo)
+summary: 'MengTo skill: Design an original game or web character and make the pictures a 3D model is built from - a written brief, a mood board made from words, a few concepts, a clean turnaround sheet (front,.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-design-game-encounters
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/design-game-encounters
+ref: main
+skill: design-game-encounters
+title: Design Game Encounters (MengTo)
+summary: 'MengTo skill: Design, implement, tune, or test Three.js action-game encounters. Use for arena layout, enemy composition, spawn pacing, objectives, boss phases, reward cadence, encounter fixtures, and.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-container-lines
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/container-lines
+ref: main
+skill: container-lines
+title: Container Lines (MengTo)
+summary: 'MengTo skill: Add vertical container-size guide lines with mini corner squares for precise, structured web layouts. Use when asked for container lines, measured layout guides, vertical boundary.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

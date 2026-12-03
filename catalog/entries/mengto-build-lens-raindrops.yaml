@@ -1,0 +1,18 @@
+id: mengto-build-lens-raindrops
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-lens-raindrops
+ref: main
+skill: build-lens-raindrops
+title: Build Lens Raindrops (MengTo)
+summary: 'MengTo skill: Add camera-space water drops, rain on glass and windshield beads that bend the live scene. Use for a rain-soaked driving camera, a wet intro lens, speed-responsive runoff or a.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

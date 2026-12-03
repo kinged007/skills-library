@@ -1,0 +1,18 @@
+id: mengto-x-bookmark-quote-posts
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/x-bookmark-quote-posts
+ref: main
+skill: x-bookmark-quote-posts
+title: X Bookmark Quote Posts (MengTo)
+summary: 'MengTo skill: Check a user''s latest X/Twitter bookmarks and turn recent saved posts into source-backed quote-post drafts calibrated against the user''s latest 100 authored posts. Use when asked to.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-build-vesperfall-review-assets
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-vesperfall-review-assets
+ref: main
+skill: build-vesperfall-review-assets
+title: Build Vesperfall Review Assets (MengTo)
+summary: 'MengTo skill: Build truthful Vesperfall asset-library review pairs from transparent PNG references and live Three.js, FBX, or img2threejs models. Use when adding a character, enemy, prop, or.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

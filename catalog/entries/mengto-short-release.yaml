@@ -1,0 +1,18 @@
+id: mengto-short-release
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/short-release
+ref: main
+skill: short-release
+title: Short Release (MengTo)
+summary: 'MengTo skill: Release a finished 9:16 short on Instagram, YouTube Shorts and TikTok and close the release out. One Fil post node with a variant per platform, the Instagram comment-keyword Auto-DM set.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

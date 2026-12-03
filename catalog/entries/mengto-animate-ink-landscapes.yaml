@@ -1,0 +1,18 @@
+id: mengto-animate-ink-landscapes
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/animate-ink-landscapes
+ref: main
+skill: animate-ink-landscapes
+title: Animate Ink Landscapes (MengTo)
+summary: 'MengTo skill: Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash. Use for illustrated hero and footer backgrounds.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

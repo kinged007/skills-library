@@ -1,0 +1,18 @@
+id: mengto-build-interactive-particle-trail
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/build-interactive-particle-trail
+ref: main
+skill: build-interactive-particle-trail
+title: Build Interactive Particle Trail (MengTo)
+summary: 'MengTo skill: Build a cursor or touch particle interaction that emits by distance along the traveled segment into a recycled GPU point pool, with optional keyboard-triggered bursts. Use for.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

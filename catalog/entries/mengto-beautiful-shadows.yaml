@@ -1,0 +1,18 @@
+id: mengto-beautiful-shadows
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/beautiful-shadows
+ref: main
+skill: beautiful-shadows
+title: Beautiful Shadows (MengTo)
+summary: 'MengTo skill: Apply exact Tailwind arbitrary shadow utilities for polished, layered neutral elevation. Use when compact cards, controls, panels, popovers, hero media, feature callouts, or modal-like.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

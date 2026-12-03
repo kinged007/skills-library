@@ -1,0 +1,18 @@
+id: mengto-3d-sky-background
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-sky-background
+ref: main
+skill: 3d-sky-background
+title: 3d Sky Background (MengTo)
+summary: 'MengTo skill: Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, and coherent environment lighting. Use for architectural.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

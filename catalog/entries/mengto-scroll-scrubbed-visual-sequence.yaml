@@ -1,0 +1,18 @@
+id: mengto-scroll-scrubbed-visual-sequence
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/scroll-scrubbed-visual-sequence
+ref: main
+skill: scroll-scrubbed-visual-sequence
+title: Scroll Scrubbed Visual Sequence (MengTo)
+summary: 'MengTo skill: Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video, image-sequence, canvas, SVG, or DOM renderers. Use for hero.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

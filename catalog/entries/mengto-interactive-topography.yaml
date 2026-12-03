@@ -1,0 +1,18 @@
+id: mengto-interactive-topography
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/interactive-topography
+ref: main
+skill: interactive-topography
+title: Interactive Topography (MengTo)
+summary: 'MengTo skill: Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover highlights and a press-triggered seismic particle wave. Use for.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

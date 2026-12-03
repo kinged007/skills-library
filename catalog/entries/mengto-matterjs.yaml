@@ -1,0 +1,18 @@
+id: mengto-matterjs
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/matterjs
+ref: main
+skill: matterjs
+title: Matterjs (MengTo)
+summary: 'MengTo skill: Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration, adding bodies and constraints, and scroll/interaction-friendly.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

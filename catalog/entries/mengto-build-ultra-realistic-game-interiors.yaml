@@ -1,0 +1,18 @@
+id: mengto-build-ultra-realistic-game-interiors
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-ultra-realistic-game-interiors
+ref: main
+skill: build-ultra-realistic-game-interiors
+title: Build Ultra Realistic Game Interiors (MengTo)
+summary: 'MengTo skill: Build or refine photoreal, walkable first-person interiors in Three.js. Use for the worn cyberpunk look of Nocturne Hotel, for rooms that lose realism when the camera moves, or for a.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

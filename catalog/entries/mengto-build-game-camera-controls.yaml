@@ -1,0 +1,18 @@
+id: mengto-build-game-camera-controls
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-game-camera-controls
+ref: main
+skill: build-game-camera-controls
+title: Build Game Camera Controls (MengTo)
+summary: 'MengTo skill: Implement or tune Three.js game cameras. Use for isometric framing, follow behavior, orbit/zoom limits, occlusion, lock-on, camera shake, touch camera controls, and camera regression.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-design-glass-game-hud
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/design-glass-game-hud
+ref: main
+skill: design-glass-game-hud
+title: Design Glass Game Hud (MengTo)
+summary: 'MengTo skill: Design translucent toolbars, anchored inspectors and upgrade menus over moving 3D gameplay. Use when controls need to feel like glass while labels, focus and the action underneath stay.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

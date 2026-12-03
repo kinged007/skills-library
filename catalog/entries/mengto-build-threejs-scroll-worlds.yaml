@@ -1,0 +1,18 @@
+id: mengto-build-threejs-scroll-worlds
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/build-threejs-scroll-worlds
+ref: main
+skill: build-threejs-scroll-worlds
+title: Build Threejs Scroll Worlds (MengTo)
+summary: 'MengTo skill: Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and interactions evolve across.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-landing-page-to-tutorial
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/landing-page-to-tutorial
+ref: main
+skill: landing-page-to-tutorial
+title: Landing Page To Tutorial (MengTo)
+summary: 'MengTo skill: Run the whole chain for a long YouTube tutorial (15 to 25 minutes) that starts by designing and building landing pages with a coding model and ends with the released video, its free.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

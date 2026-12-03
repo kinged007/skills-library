@@ -1,0 +1,18 @@
+id: mengto-illustration-vintage-emblem
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-vintage-emblem
+ref: main
+skill: illustration-vintage-emblem
+title: Illustration Vintage Emblem (MengTo)
+summary: 'MengTo skill: Draws original hand-authored SVG badge illustrations in a vintage emblem style for design and coding subjects. Identifying traits: a seven-colour screen-print palette (green-black ink,.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

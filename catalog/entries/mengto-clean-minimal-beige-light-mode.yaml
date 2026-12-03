@@ -1,0 +1,18 @@
+id: mengto-clean-minimal-beige-light-mode
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/clean-minimal-beige-light-mode
+ref: main
+skill: clean-minimal-beige-light-mode
+title: Clean Minimal Beige Light Mode (MengTo)
+summary: 'MengTo skill: "Create a clean minimal beige light-mode design system with warm neutral shells, quiet process grids, restrained accent color, and elegant low-contrast structure."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

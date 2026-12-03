@@ -1,0 +1,18 @@
+id: mengto-nested-container-clean-agency
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/nested-container-clean-agency
+ref: main
+skill: nested-container-clean-agency
+title: Nested Container Clean Agency (MengTo)
+summary: 'MengTo skill: "Create a clean agency design system built from nested containers, with an outer editorial shell, inset dark feature blocks, rounded premium cards, and restrained accent color."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

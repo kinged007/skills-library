@@ -1,0 +1,18 @@
+id: mengto-model-threejs-control-icons
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/model-threejs-control-icons
+ref: main
+skill: model-threejs-control-icons
+title: Model Threejs Control Icons (MengTo)
+summary: 'MengTo skill: Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

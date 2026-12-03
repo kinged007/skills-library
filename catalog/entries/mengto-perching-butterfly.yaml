@@ -1,0 +1,18 @@
+id: mengto-perching-butterfly
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/perching-butterfly
+ref: main
+skill: perching-butterfly
+title: Perching Butterfly (MengTo)
+summary: 'MengTo skill: "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed."'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

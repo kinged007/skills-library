@@ -1,0 +1,18 @@
+id: mengto-orange-clean-paper-saas
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/orange-clean-paper-saas
+ref: main
+skill: orange-clean-paper-saas
+title: Orange Clean Paper Saas (MengTo)
+summary: 'MengTo skill: "Create a clean paper-toned SaaS design system with warm neutrals, orange accent signals, rounded premium forms, and polished product illustration surfaces."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-aura-asset-images
+type: external
+source: MengTo/Skills
+path: agent-skills/media/aura-asset-images
+ref: main
+skill: aura-asset-images
+title: Aura Asset Images (MengTo)
+summary: 'MengTo skill: "Use when you need high-quality stock-style images from Aura Assets (aura.build/assets) similar to Unsplash for design mockups and marketing: backgrounds, abstract wallpapers,.'
+category: design
+tags:
+- mengto
+- media
+- assets
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-3d-modular-buildings
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-modular-buildings
+ref: main
+skill: 3d-modular-buildings
+title: 3d Modular Buildings (MengTo)
+summary: 'MengTo skill: Model human-scale buildings for a real-time 3D environment. Use for believable streets, waterfront districts, modular facades, entrances and rooftops that need to work from a distant.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

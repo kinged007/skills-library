@@ -1,0 +1,18 @@
+id: mengto-refract-liquid-glass
+type: external
+source: MengTo/Skills
+path: agent-skills/ui/refract-liquid-glass
+ref: main
+skill: refract-liquid-glass
+title: Refract Liquid Glass (MengTo)
+summary: 'MengTo skill: Build sharp, draggable liquid-glass panels that bend a live backdrop through a rounded glass lip. Use for scene-aware refraction, responsive rim reflections, and elastic panel motion.'
+category: design
+tags:
+- mengto
+- ui
+- design-system
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

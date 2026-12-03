@@ -1,0 +1,18 @@
+id: mengto-pointer-trail-emitter
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/pointer-trail-emitter
+ref: main
+skill: pointer-trail-emitter
+title: Pointer Trail Emitter (MengTo)
+summary: 'MengTo skill: Build a cursor trail whose spacing stays constant at any hand speed, by emitting motes per unit of distance travelled rather than on a timer, so a flick draws the same continuous ribbon.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

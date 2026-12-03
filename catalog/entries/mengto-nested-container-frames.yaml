@@ -1,0 +1,18 @@
+id: mengto-nested-container-frames
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/nested-container-frames
+ref: main
+skill: nested-container-frames
+title: Nested Container Frames (MengTo)
+summary: 'MengTo skill: "Create a container-in-container layout system using nested frames. Use an outer centered container with visible vertical boundary lines and corner markers. Inside, place inner.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

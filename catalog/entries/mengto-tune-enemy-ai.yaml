@@ -1,0 +1,18 @@
+id: mengto-tune-enemy-ai
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/tune-enemy-ai
+ref: main
+skill: tune-enemy-ai
+title: Tune Enemy Ai (MengTo)
+summary: 'MengTo skill: Build, debug, balance, or test combat enemy AI for playable action games. Use for aggro, target selection, navigation, spacing, attack choices, telegraphs, retreats, boss behavior,.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

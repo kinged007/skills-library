@@ -1,0 +1,18 @@
+id: mengto-add-mouse-driven-orbit
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/add-mouse-driven-orbit
+ref: main
+skill: add-mouse-driven-orbit
+title: Add Mouse Driven Orbit (MengTo)
+summary: 'MengTo skill: Add restrained mouse-driven orbit and parallax depth to a Three.js hero by damping one pointer target and splitting it across camera translation, look-at, and small object rotations..'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

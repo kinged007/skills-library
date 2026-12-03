@@ -1,0 +1,18 @@
+id: mengto-animation-on-scroll
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/animation-on-scroll
+ref: main
+skill: animation-on-scroll
+title: Animation On Scroll (MengTo)
+summary: 'MengTo skill: Create an on-scroll animation trigger using IntersectionObserver with Tailwind-friendly animation classes and keyframes. Use when asked for scroll-reveal, animate-on-scroll, or.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

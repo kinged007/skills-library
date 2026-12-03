@@ -1,0 +1,18 @@
+id: mengto-forest-floor-specimen
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/forest-floor-specimen
+ref: main
+skill: forest-floor-specimen
+title: Forest Floor Specimen (MengTo)
+summary: 'MengTo skill: "Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section."'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

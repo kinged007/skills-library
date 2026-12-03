@@ -1,0 +1,18 @@
+id: mengto-tailwindcss
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/tailwindcss
+ref: main
+skill: tailwindcss
+title: Tailwindcss (MengTo)
+summary: 'MengTo skill: Use when designing/implementing UI with Tailwind CSS (layout, typography, responsive, theming, component patterns). Includes quick recipes and conventions for clean, consistent web.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

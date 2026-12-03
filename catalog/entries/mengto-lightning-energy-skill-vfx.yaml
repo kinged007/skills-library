@@ -1,0 +1,18 @@
+id: mengto-lightning-energy-skill-vfx
+type: external
+source: MengTo/Skills
+path: agent-skills/game-combat/lightning-energy-skill-vfx
+ref: main
+skill: lightning-energy-skill-vfx
+title: Lightning Energy Skill Vfx (MengTo)
+summary: 'MengTo skill: Build the effects of a close-combat energy skill as one visual language in Three.js. Lightning that reads as lightning, dynamic but never in your face: trees of strips (trunk, forks of.'
+category: design
+tags:
+- mengto
+- gamedev
+- vfx
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

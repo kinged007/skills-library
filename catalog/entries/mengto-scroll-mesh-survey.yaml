@@ -1,0 +1,18 @@
+id: mengto-scroll-mesh-survey
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/scroll-mesh-survey
+ref: main
+skill: scroll-mesh-survey
+title: Scroll Mesh Survey (MengTo)
+summary: 'MengTo skill: "Scrub a narrow topology scan across a visible 3D object and its companion editorial figures. Use when a scroll gesture should disclose surface structure in both directions."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

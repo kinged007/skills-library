@@ -1,0 +1,18 @@
+id: mengto-gooey-blob-system
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/gooey-blob-system
+ref: main
+skill: gooey-blob-system
+title: Gooey Blob System (MengTo)
+summary: 'MengTo skill: "Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form. Use overlapping circles combined with a Gaussian blur and color matrix filter to.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

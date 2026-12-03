@@ -1,0 +1,18 @@
+id: mengto-illustration-line-interior
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-line-interior
+ref: main
+skill: illustration-line-interior
+title: Illustration Line Interior (MengTo)
+summary: 'MengTo skill: Draws original hand-written SVG spot scenes in the Line interior style, wide airy rooms or terraces where slim, realistic people do design and coding work. A thin uniform indigo outline.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

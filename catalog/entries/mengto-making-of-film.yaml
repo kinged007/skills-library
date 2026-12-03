@@ -1,0 +1,18 @@
+id: mengto-making-of-film
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/making-of-film
+ref: main
+skill: making-of-film
+title: Making Of Film (MengTo)
+summary: 'MengTo skill: Make Meng To''s 4–5 minute "how I made X" YouTube film from a finished project or a brief, as the Greymourn Castle tutorial was made (Nov 2026) and as he ruled after it (19–23 Nov). A.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

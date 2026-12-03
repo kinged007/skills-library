@@ -1,0 +1,18 @@
+id: mengto-beam-glow-states
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/beam-glow-states
+ref: main
+skill: beam-glow-states
+title: Beam Glow States (MengTo)
+summary: 'MengTo skill: Create React loading, processing, selected, current, focus, and pressed states with the border-beam package''s animated edge glow. Use when a card, button, input, tab, option, task.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-audit-ai-design-slop
+type: external
+source: MengTo/Skills
+path: agent-skills/ui/audit-ai-design-slop
+ref: main
+skill: audit-ai-design-slop
+title: Audit Ai Design Slop (MengTo)
+summary: 'MengTo skill: Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, and established UI defects. Use when the user wants.'
+category: design
+tags:
+- mengto
+- ui
+- design-system
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

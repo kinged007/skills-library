@@ -1,0 +1,18 @@
+id: mengto-3d-feature-objects
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-feature-objects
+ref: main
+skill: 3d-feature-objects
+title: 3d Feature Objects (MengTo)
+summary: 'MengTo skill: Build a responsive feature grid with individual lit 3D objects that turn on hover and ease back into their composed poses. Use for product instruments, tools, or other small interactive.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

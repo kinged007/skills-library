@@ -1,0 +1,18 @@
+id: mengto-css-alpha-masking
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/css-alpha-masking
+ref: main
+skill: css-alpha-masking
+title: Css Alpha Masking (MengTo)
+summary: 'MengTo skill: Apply CSS alpha masking with linear-gradient for horizontal or vertical edge fades (mask-image and -webkit-mask-image). Use when asked for alpha masks, fade edges, or CSS mask gradients.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

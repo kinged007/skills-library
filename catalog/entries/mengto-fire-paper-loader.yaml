@@ -1,0 +1,18 @@
+id: mengto-fire-paper-loader
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/fire-paper-loader
+ref: main
+skill: fire-paper-loader
+title: Fire Paper Loader (MengTo)
+summary: 'MengTo skill: Build a burning-paper ring loader whose GLSL flame is drawn by a Worker on an OffscreenCanvas started from the head, so a main thread blocked by the page build cannot freeze it, with a.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

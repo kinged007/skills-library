@@ -1,0 +1,18 @@
+id: mengto-generate-ledger-logo-register
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/generate-ledger-logo-register
+ref: main
+skill: generate-ledger-logo-register
+title: Generate Ledger Logo Register (MengTo)
+summary: 'MengTo skill: Generate a family of original fictional wordmarks on a Seedream contact sheet, extract transparent assets, and present them as a partner or studio logo register.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-audit-verify-explain-grade-5
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/audit-verify-explain-grade-5
+ref: main
+skill: audit-verify-explain-grade-5
+title: Audit Verify Explain Grade 5 (MengTo)
+summary: 'MengTo skill: Audit work, verify claims with concrete evidence, and explain the result in simple grade-5 language. Use when the user asks to review, audit, check, verify, explain a change, explain a.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

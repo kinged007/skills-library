@@ -1,0 +1,18 @@
+id: mengto-build-game-changelog
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-game-changelog
+ref: main
+skill: build-game-changelog
+title: Build Game Changelog (MengTo)
+summary: 'MengTo skill: Design, implement, backfill, audit, and release in-game changelogs with contiguous versioning, deployment provenance, menu-state navigation, accessible toggle, close, and Escape.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

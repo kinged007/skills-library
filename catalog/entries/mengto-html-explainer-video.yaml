@@ -1,0 +1,18 @@
+id: mengto-html-explainer-video
+type: external
+source: MengTo/Skills
+path: agent-skills/media/html-explainer-video
+ref: main
+skill: html-explainer-video
+title: Html Explainer Video (MengTo)
+summary: 'MengTo skill: "Turn a product, a feature or an idea into a finished one-minute explainer video in any look: a script (hook, benefit, quick tutorial, try it), a voice whose words are the clock, HTML.'
+category: design
+tags:
+- mengto
+- media
+- assets
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

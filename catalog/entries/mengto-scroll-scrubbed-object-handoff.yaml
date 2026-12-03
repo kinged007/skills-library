@@ -1,0 +1,18 @@
+id: mengto-scroll-scrubbed-object-handoff
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/scroll-scrubbed-object-handoff
+ref: main
+skill: scroll-scrubbed-object-handoff
+title: Scroll Scrubbed Object Handoff (MengTo)
+summary: 'MengTo skill: Choreograph a reversible scroll handoff between layered illustrations, transforming a held object into multiple moving pieces that land in a second scene.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

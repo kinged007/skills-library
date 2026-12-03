@@ -1,0 +1,18 @@
+id: mengto-image-to-3d-character
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/image-to-3d-character
+ref: main
+skill: image-to-3d-character
+title: Image To 3d Character (MengTo)
+summary: 'MengTo skill: Turn an approved character image into a consistent multiview reference, a textured Tripo master, and a grounded, rigged character with a verified idle for a Three.js game.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

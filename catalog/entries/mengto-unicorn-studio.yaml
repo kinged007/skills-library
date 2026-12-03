@@ -1,0 +1,18 @@
+id: mengto-unicorn-studio
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/unicorn-studio
+ref: main
+skill: unicorn-studio
+title: Unicorn Studio (MengTo)
+summary: 'MengTo skill: Use when embedding and customizing Unicorn Studio interactive animations on the web (embed, responsive sizing, performance, layering with UI, fallbacks).'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

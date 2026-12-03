@@ -1,0 +1,18 @@
+id: mengto-blue-laser-clean-glass-layout
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/blue-laser-clean-glass-layout
+ref: main
+skill: blue-laser-clean-glass-layout
+title: Blue Laser Clean Glass Layout (MengTo)
+summary: 'MengTo skill: "Create a clean dark glass layout system with a thin blue laser atmosphere, frosted premium shells, and polished dashboard structure."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

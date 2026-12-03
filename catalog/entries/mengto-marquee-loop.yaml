@@ -1,0 +1,18 @@
+id: mengto-marquee-loop
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/marquee-loop
+ref: main
+skill: marquee-loop
+title: Marquee Loop (MengTo)
+summary: 'MengTo skill: "Apply seamless infinite marquee loops using duplicated items."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

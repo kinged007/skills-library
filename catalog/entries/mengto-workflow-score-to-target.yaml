@@ -1,0 +1,18 @@
+id: mengto-workflow-score-to-target
+type: external
+source: MengTo/Skills
+path: agent-skills/workflow/workflow-score-to-target
+ref: main
+skill: workflow-score-to-target
+title: Workflow Score To Target (MengTo)
+summary: 'MengTo skill: Score work out of 10 against a clear rubric, then improve it round by round until every item reaches the target score the user named (for example "get it to 8 out of 10", "bring.'
+category: productivity
+tags:
+- mengto
+- workflow
+- automation
+- productivity
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

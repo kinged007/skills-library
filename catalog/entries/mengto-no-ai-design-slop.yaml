@@ -1,0 +1,18 @@
+id: mengto-no-ai-design-slop
+type: external
+source: MengTo/Skills
+path: agent-skills/ui/no-ai-design-slop
+ref: main
+skill: no-ai-design-slop
+title: No Ai Design Slop (MengTo)
+summary: 'MengTo skill: Prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while creating, revising, or reviewing websites, apps, screenshots,.'
+category: design
+tags:
+- mengto
+- ui
+- design-system
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

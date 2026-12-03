@@ -1,0 +1,18 @@
+id: mengto-gsap
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/gsap
+ref: main
+skill: gsap
+title: Gsap (MengTo)
+summary: 'MengTo skill: Use when you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms) in HTML/CSS/JS/React. Includes patterns for smooth motion,.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

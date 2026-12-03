@@ -1,0 +1,18 @@
+id: mengto-publish-project-to-github
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/publish-project-to-github
+ref: main
+skill: publish-project-to-github
+title: Publish Project To Github (MengTo)
+summary: 'MengTo skill: Package a finished local project into an intentional GitHub repository, create a strong README and visual preview, push it safely, configure a public GitHub Pages URL when the project.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

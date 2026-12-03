@@ -1,0 +1,18 @@
+id: mengto-build-isometric-arpg
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-isometric-arpg
+ref: main
+skill: build-isometric-arpg
+title: Build Isometric Arpg (MengTo)
+summary: 'MengTo skill: Build or extend a playable isometric action RPG in Three.js, React, or similar web technology. Use for game-loop architecture, camera and movement, zones, combat integration, content.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

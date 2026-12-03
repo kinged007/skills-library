@@ -1,0 +1,18 @@
+id: mengto-paper-cinder-transition
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/paper-cinder-transition
+ref: main
+skill: paper-cinder-transition
+title: Paper Cinder Transition (MengTo)
+summary: 'MengTo skill: Change between pages, chapters or scenes with a paper-burn transition, a ragged ember line that sweeps across the frame, chars the old page ahead of it and reveals the next scene live.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-dither-ascii-ink-hover
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/dither-ascii-ink-hover
+ref: main
+skill: dither-ascii-ink-hover
+title: Dither Ascii Ink Hover (MengTo)
+summary: 'MengTo skill: Reveal warm dither dots and ASCII marks beneath the pointer on an illustration using intersecting CSS masks. Use for a printed, holographic inspection effect with a one-pass scan.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

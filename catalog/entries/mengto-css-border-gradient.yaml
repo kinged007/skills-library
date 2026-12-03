@@ -1,0 +1,18 @@
+id: mengto-css-border-gradient
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/css-border-gradient
+ref: main
+skill: css-border-gradient
+title: Css Border Gradient (MengTo)
+summary: 'MengTo skill: Apply subtle gradient-border treatments for premium web surfaces. Use when cards, pricing panels, nav bars, modals, buttons, or hero surfaces need a refined edge highlight without a.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

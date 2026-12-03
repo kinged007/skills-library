@@ -1,0 +1,18 @@
+id: mengto-illustration-bold-pop
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-bold-pop
+ref: main
+skill: illustration-bold-pop
+title: Illustration Bold Pop (MengTo)
+summary: 'MengTo skill: Draws hand-authored SVG spot illustrations in a bold pop-geometric style for design and coding scenes. Identifying traits: a thick navy outline on every shape, solid navy extrusions.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

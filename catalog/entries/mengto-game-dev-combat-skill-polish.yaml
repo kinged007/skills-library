@@ -1,0 +1,18 @@
+id: mengto-game-dev-combat-skill-polish
+type: external
+source: MengTo/Skills
+path: agent-skills/game-combat/game-dev-combat-skill-polish
+ref: main
+skill: game-dev-combat-skill-polish
+title: Game Dev Combat Skill Polish (MengTo)
+summary: 'MengTo skill: Score a game''s combat skills and spells out of 10 with blind judges, then raise the weakest to a bar, for timing and readability (does a skill read as itself, does the blow land when it.'
+category: design
+tags:
+- mengto
+- gamedev
+- vfx
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-implement-fog-of-war
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/implement-fog-of-war
+ref: main
+skill: implement-fog-of-war
+title: Implement Fog Of War (MengTo)
+summary: 'MengTo skill: Implement, tune, debug, or validate soft wall-aware fog of war and gameplay perception in Three.js action games. Use for orthographic or isometric visibility masks, obstacle-aware line.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

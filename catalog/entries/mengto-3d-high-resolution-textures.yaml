@@ -1,0 +1,18 @@
+id: mengto-3d-high-resolution-textures
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-high-resolution-textures
+ref: main
+skill: 3d-high-resolution-textures
+title: 3d High Resolution Textures (MengTo)
+summary: 'MengTo skill: Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction, mipmaps, anisotropic filtering, and progressive asset.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

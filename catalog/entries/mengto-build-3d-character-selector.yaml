@@ -1,0 +1,18 @@
+id: mengto-build-3d-character-selector
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-3d-character-selector
+ref: main
+skill: build-3d-character-selector
+title: Build 3d Character Selector (MengTo)
+summary: 'MengTo skill: Make an original 3D cast from identity and full-body references, prepare textured GLBs for the browser, and build a full-body character selection screen with rotation, material lighting.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-shade-glass-button-press
+type: external
+source: MengTo/Skills
+path: agent-skills/ui/shade-glass-button-press
+ref: main
+skill: shade-glass-button-press
+title: Shade Glass Button Press (MengTo)
+summary: 'MengTo skill: Add fingertip-local press deformation and a refractive release wave to a glass button. Use for taps, held presses, rim shimmer, and synchronized icon or text response.'
+category: design
+tags:
+- mengto
+- ui
+- design-system
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

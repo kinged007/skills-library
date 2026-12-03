@@ -1,0 +1,18 @@
+id: mengto-test-playable-web-games
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/test-playable-web-games
+ref: main
+skill: test-playable-web-games
+title: Test Playable Web Games (MengTo)
+summary: 'MengTo skill: Test a playable browser game end to end with deterministic fixtures and real browser evidence. Use for gameplay QA, regression testing, controls, accessibility, responsive/mobile.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

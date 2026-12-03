@@ -1,0 +1,18 @@
+id: mengto-create-ai-avatar
+type: external
+source: MengTo/Skills
+path: agent-skills/media/create-ai-avatar
+ref: main
+skill: create-ai-avatar
+title: Create Ai Avatar (MengTo)
+summary: 'MengTo skill: Make an AI avatar of yourself that looks and sounds like you. A HeyGen digital twin trained on a couple of minutes of your own footage says lines you never recorded, in your own.'
+category: design
+tags:
+- mengto
+- media
+- assets
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

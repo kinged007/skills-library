@@ -1,0 +1,18 @@
+id: mengto-dark-glass-clean-layout
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/dark-glass-clean-layout
+ref: main
+skill: dark-glass-clean-layout
+title: Dark Glass Clean Layout (MengTo)
+summary: 'MengTo skill: "Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards, and restrained atmospheric depth."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

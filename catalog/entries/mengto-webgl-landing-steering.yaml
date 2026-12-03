@@ -1,0 +1,18 @@
+id: mengto-webgl-landing-steering
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/webgl-landing-steering
+ref: main
+skill: webgl-landing-steering
+title: Webgl Landing Steering (MengTo)
+summary: 'MengTo skill: Use when creating or refining WebGL-heavy landing pages and you need to steer toward a specific visual outcome (premium, technical, playful, cinematic) while balancing conversion.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

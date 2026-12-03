@@ -1,0 +1,18 @@
+id: mengto-generate-reference-inspired-brand-worlds
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/generate-reference-inspired-brand-worlds
+ref: main
+skill: generate-reference-inspired-brand-worlds
+title: Generate Reference Inspired Brand Worlds (MengTo)
+summary: 'MengTo skill: Generate multiple original brand campaign worlds from a supplied visual reference while controlling how close the new work feels without copying protected signature elements. Use when a.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-image-to-code
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/image-to-code
+ref: main
+skill: image-to-code
+title: Image To Code (MengTo)
+summary: 'MengTo skill: Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

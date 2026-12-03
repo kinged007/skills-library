@@ -1,0 +1,18 @@
+id: mengto-3d-orbit-inspect-demo
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-orbit-inspect-demo
+ref: main
+skill: 3d-orbit-inspect-demo
+title: 3d Orbit Inspect Demo (MengTo)
+summary: 'MengTo skill: Make a 3D object lean around on hover and open a full inspect view on click. Hover is a damped, bounded camera lean; click lifts the piece off its bench into the hand, where you drag to.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

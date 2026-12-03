@@ -1,0 +1,18 @@
+id: mengto-illustration-flat
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-flat
+ref: main
+skill: illustration-flat
+title: Illustration Flat (MengTo)
+summary: 'MengTo skill: Draws flat vector illustrations as SVG cards (480x360): slim, long-limbed people acting out one design or coding moment with one hero prop. Identified by no outlines on big shapes, thin.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

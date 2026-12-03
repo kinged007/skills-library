@@ -1,0 +1,18 @@
+id: mengto-game-dev-character-model
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/game-dev-character-model
+ref: main
+skill: game-dev-character-model
+title: Game Dev Character Model (MengTo)
+summary: 'MengTo skill: Create a realistic, AAA-looking 3D character model for a game or web scene, from a description or a reference video/image, as a textured, rigged GLB standing in a relaxed pose in a lit.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

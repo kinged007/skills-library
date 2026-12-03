@@ -1,0 +1,18 @@
+id: mengto-build-retrofuturistic-3d-worlds
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-retrofuturistic-3d-worlds
+ref: main
+skill: build-retrofuturistic-3d-worlds
+title: Build Retrofuturistic 3d Worlds (MengTo)
+summary: 'MengTo skill: Build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, wet materials, lighting, cockpit presentation and repeatable.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

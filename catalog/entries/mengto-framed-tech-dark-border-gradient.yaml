@@ -1,0 +1,18 @@
+id: mengto-framed-tech-dark-border-gradient
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/framed-tech-dark-border-gradient
+ref: main
+skill: framed-tech-dark-border-gradient
+title: Framed Tech Dark Border Gradient (MengTo)
+summary: 'MengTo skill: "Create a framed dark technical design system with border-gradient shells, asymmetrical grid panels, mono utility labeling, and restrained monochrome atmosphere."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

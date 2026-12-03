@@ -1,0 +1,18 @@
+id: mengto-hover-particle-dissolve
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/hover-particle-dissolve
+ref: main
+skill: hover-particle-dissolve
+title: Hover Particle Dissolve (MengTo)
+summary: 'MengTo skill: Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

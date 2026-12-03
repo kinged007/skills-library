@@ -1,0 +1,18 @@
+id: mengto-illustration-two-colour-brush
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-two-colour-brush
+ref: main
+skill: illustration-two-colour-brush
+title: Illustration Two Colour Brush (MengTo)
+summary: 'MengTo skill: Draws original design and coding scenes as hand-authored SVG cards (480x360) in a two-colour brush-marker style. Identifying traits: thick wobbly black marker lines with blobby ends,.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

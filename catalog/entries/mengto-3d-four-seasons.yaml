@@ -1,0 +1,18 @@
+id: mengto-3d-four-seasons
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-four-seasons
+ref: main
+skill: 3d-four-seasons
+title: 3d Four Seasons (MengTo)
+summary: 'MengTo skill: Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground materials, snow, and particles without rebuilding the world. Use for.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

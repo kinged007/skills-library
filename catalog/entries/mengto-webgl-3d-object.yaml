@@ -1,0 +1,18 @@
+id: mengto-webgl-3d-object
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/webgl-3d-object
+ref: main
+skill: webgl-3d-object
+title: Webgl 3d Object (MengTo)
+summary: 'MengTo skill: Create a real 3D WebGL object with geometric mesh depth, physically based material, directional and ambient lighting, perspective camera, subtle rotation, and floating motion. Use when.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

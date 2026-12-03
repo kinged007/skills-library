@@ -1,0 +1,18 @@
+id: mengto-reveal-ink-on-hover
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/reveal-ink-on-hover
+ref: main
+skill: reveal-ink-on-hover
+title: Reveal Ink On Hover (MengTo)
+summary: 'MengTo skill: Build a local ink-proof reveal under the pointer on a painting or transparent cutout, with aligned artwork, soft brush edges, touch interaction and a keyboard alternative.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

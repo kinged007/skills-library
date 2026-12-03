@@ -1,0 +1,18 @@
+id: mengto-liquid-metal-border
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/liquid-metal-border
+ref: main
+skill: liquid-metal-border
+title: Liquid Metal Border (MengTo)
+summary: 'MengTo skill: Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, chips, tabs, cards, or selected surfaces need a metallic active,.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

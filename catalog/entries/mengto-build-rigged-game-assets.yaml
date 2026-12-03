@@ -1,0 +1,18 @@
+id: mengto-build-rigged-game-assets
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-rigged-game-assets
+ref: main
+skill: build-rigged-game-assets
+title: Build Rigged Game Assets (MengTo)
+summary: 'MengTo skill: Create, integrate, or audit production-ready rigged 3D characters and monsters with a main model, skeleton, animation library, sockets, collision contracts, separate character.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

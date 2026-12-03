@@ -1,0 +1,18 @@
+id: mengto-illustration-outlined-cartoon
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-outlined-cartoon
+ref: main
+skill: illustration-outlined-cartoon
+title: Illustration Outlined Cartoon (MengTo)
+summary: 'MengTo skill: Draws original hand-authored SVG spot illustrations in an outlined cartoon style for design and coding subjects. Identifying traits: a warm near-black ink outline on every flat fill in.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-workflow-threads-manager
+type: external
+source: MengTo/Skills
+path: agent-skills/workflow/workflow-threads-manager
+ref: main
+skill: workflow-threads-manager
+title: Workflow Threads Manager (MengTo)
+summary: 'MengTo skill: Oversee the other Claude threads (sessions) working on the same project. Check what each is doing, confirm finished work is merged to main, has its changelog entry with screenshots, and.'
+category: productivity
+tags:
+- mengto
+- workflow
+- automation
+- productivity
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

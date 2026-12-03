@@ -1,0 +1,18 @@
+id: mengto-3d-kasumidera-ultra-realism
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-kasumidera-ultra-realism
+ref: main
+skill: 3d-kasumidera-ultra-realism
+title: 3d Kasumidera Ultra Realism (MengTo)
+summary: 'MengTo skill: Build or art-direct walkable Three.js environments in Kasumidera’s painterly ultra-realism style. Use for warm weathered architecture, layered mountain scenery, volumetric light, and.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

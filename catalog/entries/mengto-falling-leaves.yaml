@@ -1,0 +1,18 @@
+id: mengto-falling-leaves
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/falling-leaves
+ref: main
+skill: falling-leaves
+title: Falling Leaves (MengTo)
+summary: 'MengTo skill: Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edge, and opens out again, and with its sideways slip driven by that.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

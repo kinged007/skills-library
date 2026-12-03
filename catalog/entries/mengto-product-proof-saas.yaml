@@ -1,0 +1,18 @@
+id: mengto-product-proof-saas
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/product-proof-saas
+ref: main
+skill: product-proof-saas
+title: Product Proof Saas (MengTo)
+summary: 'MengTo skill: Create or redesign SaaS and AI product landing pages where a real workflow, interface, or deterministic demo is the central proof. Use for pale atmospheric shells, product UI in the.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-3d-sky-rays
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-sky-rays
+ref: main
+skill: 3d-sky-rays
+title: 3d Sky Rays (MengTo)
+summary: 'MengTo skill: Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

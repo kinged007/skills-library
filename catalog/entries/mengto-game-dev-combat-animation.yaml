@@ -1,0 +1,18 @@
+id: mengto-game-dev-combat-animation
+type: external
+source: MengTo/Skills
+path: agent-skills/game-combat/game-dev-combat-animation
+ref: main
+skill: game-dev-combat-animation
+title: Game Dev Combat Animation (MengTo)
+summary: 'MengTo skill: Build, fix and review character combat animations (melee strikes, bow shots, spell casts, skills, monster attacks, whole move sets) so they read like Diablo IV, Baldur''s Gate 3 or Elden.'
+category: design
+tags:
+- mengto
+- gamedev
+- vfx
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-light-a-threejs-workspace
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/light-a-threejs-workspace
+ref: main
+skill: light-a-threejs-workspace
+title: Light A Threejs Workspace (MengTo)
+summary: 'MengTo skill: Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coupled lighting presets.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

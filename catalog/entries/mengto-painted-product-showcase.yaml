@@ -1,0 +1,18 @@
+id: mengto-painted-product-showcase
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/painted-product-showcase
+ref: main
+skill: painted-product-showcase
+title: Painted Product Showcase (MengTo)
+summary: 'MengTo skill: Build interactive HTML product demos over expansive painted landscapes, with translucent neutral panels, sample data, and stateful charts, invoices or budgets.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

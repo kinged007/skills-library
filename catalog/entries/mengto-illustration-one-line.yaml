@@ -1,0 +1,18 @@
+id: mengto-illustration-one-line
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-one-line
+ref: main
+skill: illustration-one-line
+title: Illustration One Line (MengTo)
+summary: 'MengTo skill: Draws original hand-written SVG spot illustrations in the One-line style, joyful action figures doing design and coding work. One continuous uniform black line (2.3 px at 480 wide).'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-iterate-until-verified
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/iterate-until-verified
+ref: main
+skill: iterate-until-verified
+title: Iterate Until Verified (MengTo)
+summary: 'MengTo skill: Apply a prompt-agnostic execution and verification loop to any substantial task while preserving the original request. Use when the user asks to fan out work, use subagents or.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

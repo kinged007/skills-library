@@ -1,0 +1,18 @@
+id: mengto-sponsored-tutorial-film
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/sponsored-tutorial-film
+ref: main
+skill: sponsored-tutorial-film
+title: Sponsored Tutorial Film (MengTo)
+summary: 'MengTo skill: Make a long-form sponsored YouTube tutorial (20 to 30 minutes, 4K60) the way Meng To made "Andon x Base Code" (Base44''s Base Code, video 1 of 3, Nov to Dec 2026). The film is HTML drawn.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

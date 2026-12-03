@@ -1,0 +1,18 @@
+id: mengto-build-awwwards-quality-sites
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/build-awwwards-quality-sites
+ref: main
+skill: build-awwwards-quality-sites
+title: Build Awwwards Quality Sites (MengTo)
+summary: 'MengTo skill: Art-direct and implement distinctive, motion-rich marketing, editorial, portfolio, and landing websites with original reference-inspired imagery, standout heroes, GSAP choreography, one.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

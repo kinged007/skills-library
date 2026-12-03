@@ -1,0 +1,18 @@
+id: mengto-3d-paper-material
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-paper-material
+ref: main
+skill: 3d-paper-material
+title: 3d Paper Material (MengTo)
+summary: 'MengTo skill: Build a paper sheet in Three.js that reads as paper up close — washi, cotton rag or kraft with baked fibre and tooth relief, laid and chain lines, a torn deckle edge with frayed fibres,.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

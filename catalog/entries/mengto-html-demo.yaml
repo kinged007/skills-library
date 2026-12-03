@@ -1,0 +1,18 @@
+id: mengto-html-demo
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/html-demo
+ref: main
+skill: html-demo
+title: Html Demo (MengTo)
+summary: 'MengTo skill: Show an app working on a web page by drawing it live in HTML instead of recording it. A Mac-style window plays the app step by step, and every frame is a pure function of one clock,.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

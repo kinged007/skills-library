@@ -1,0 +1,18 @@
+id: mengto-daily-ui-inspiration-capture
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/daily-ui-inspiration-capture
+ref: main
+skill: daily-ui-inspiration-capture
+title: Daily Ui Inspiration Capture (MengTo)
+summary: 'MengTo skill: Create a recurring daily UI inspiration capture. Use when the user asks to run, refresh, package, or validate dated UI inspiration bundles, especially for.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

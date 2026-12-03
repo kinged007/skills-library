@@ -1,0 +1,18 @@
+id: mengto-ice-frost-skill-vfx
+type: external
+source: MengTo/Skills
+path: agent-skills/game-combat/ice-frost-skill-vfx
+ref: main
+skill: ice-frost-skill-vfx
+title: Ice Frost Skill Vfx (MengTo)
+summary: 'MengTo skill: Build the effects of an ice and frost skill as one visual language in Three.js. Frost that grows like real frost, not a painted fern: a dendritic tree grown on the CPU from a seed.'
+category: design
+tags:
+- mengto
+- gamedev
+- vfx
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

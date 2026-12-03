@@ -1,0 +1,18 @@
+id: mengto-horizontal-scroll-scenes
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/horizontal-scroll-scenes
+ref: main
+skill: horizontal-scroll-scenes
+title: Horizontal Scroll Scenes (MengTo)
+summary: 'MengTo skill: Build scene-by-scene chapters that advance left to right on one fixed stage while the user scrolls vertically, with native scroll as the only input. One pure function turns scrollY into.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

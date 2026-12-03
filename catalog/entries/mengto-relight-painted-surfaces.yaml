@@ -1,0 +1,18 @@
+id: mengto-relight-painted-surfaces
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/relight-painted-surfaces
+ref: main
+skill: relight-painted-surfaces
+title: Relight Painted Surfaces (MengTo)
+summary: 'MengTo skill: Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth,.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

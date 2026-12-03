@@ -1,0 +1,18 @@
+id: mengto-corner-lasers
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/corner-lasers
+ref: main
+skill: corner-lasers
+title: Corner Lasers (MengTo)
+summary: 'MengTo skill: "Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

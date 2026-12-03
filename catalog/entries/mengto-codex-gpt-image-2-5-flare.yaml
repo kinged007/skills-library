@@ -1,0 +1,18 @@
+id: mengto-codex-gpt-image-2-5-flare
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/codex-gpt-image-2-5-flare
+ref: main
+skill: codex-gpt-image-2-5-flare
+title: Codex Gpt Image 2 5 Flare (MengTo)
+summary: 'MengTo skill: "Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, and UI graphics. Use when the user requests GPT 2.5 Flare,.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

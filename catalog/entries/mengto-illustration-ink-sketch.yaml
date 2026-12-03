@@ -1,0 +1,18 @@
+id: mengto-illustration-ink-sketch
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-ink-sketch
+ref: main
+skill: illustration-ink-sketch
+title: Illustration Ink Sketch (MengTo)
+summary: 'MengTo skill: Draws hand-inked cartoon critters and living objects as SVG cards (480x360), each acting out a coding or design idea. Identified by thick black brush-pen outlines that swell and taper.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

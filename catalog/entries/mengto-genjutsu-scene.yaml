@@ -1,0 +1,18 @@
+id: mengto-genjutsu-scene
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/genjutsu-scene
+ref: main
+skill: genjutsu-scene
+title: Genjutsu Scene (MengTo)
+summary: 'MengTo skill: Make a scene of Meng To himself inside any world, saying his line with his own face, voice and mouth, from his HeyGen Avatar 6 twin to Genjutsu. The world comes from the video''s own.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

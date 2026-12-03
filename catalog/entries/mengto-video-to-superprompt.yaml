@@ -1,0 +1,18 @@
+id: mengto-video-to-superprompt
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/video-to-superprompt
+ref: main
+skill: video-to-superprompt
+title: Video To Superprompt (MengTo)
+summary: 'MengTo skill: Turn a reference video into a super detailed recreation or inspiration prompt. Use when the user provides, mentions, uploads, links, or points to a video and asks to analyze the design,.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

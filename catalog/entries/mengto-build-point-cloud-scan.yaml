@@ -1,0 +1,18 @@
+id: mengto-build-point-cloud-scan
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-point-cloud-scan
+ref: main
+skill: build-point-cloud-scan
+title: Build Point Cloud Scan (MengTo)
+summary: 'MengTo skill: Build animated 3D scans from actual mesh topology in Three.js or WebGL. Use for a city survey pulse, a staged construction reveal, or a character swap where dots and wireframe travel.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

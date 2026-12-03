@@ -1,0 +1,18 @@
+id: mengto-water-crystal-skill-vfx
+type: external
+source: MengTo/Skills
+path: agent-skills/game-combat/water-crystal-skill-vfx
+ref: main
+skill: water-crystal-skill-vfx
+title: Water Crystal Skill Vfx (MengTo)
+summary: 'MengTo skill: Build the effects of a water and crystal skill as one visual language in Three.js. Water that reads as clear water, never a teal fill or a textured ball. A ray-marched water orb whose.'
+category: design
+tags:
+- mengto
+- gamedev
+- vfx
+- combat
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

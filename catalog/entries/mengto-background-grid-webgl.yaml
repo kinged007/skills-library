@@ -1,0 +1,18 @@
+id: mengto-background-grid-webgl
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/background-grid-webgl
+ref: main
+skill: background-grid-webgl
+title: Background Grid Webgl (MengTo)
+summary: 'MengTo skill: "Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

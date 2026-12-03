@@ -1,0 +1,18 @@
+id: mengto-site-3d-game-structures
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/site-3d-game-structures
+ref: main
+skill: site-3d-game-structures
+title: Site 3d Game Structures (MengTo)
+summary: 'MengTo skill: Build placeable houses, castles, walls and bridges for a 3D game. Use for a modular building kit, terrain fitting, upgrades or a structure whose visual footprint needs to match its.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

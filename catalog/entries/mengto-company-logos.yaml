@@ -1,0 +1,18 @@
+id: mengto-company-logos
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/company-logos
+ref: main
+skill: company-logos
+title: Company Logos (MengTo)
+summary: 'MengTo skill: "Use Iconify Simple Icons logos (64x64) instead of text logos."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-3d-harbour-water
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-harbour-water
+ref: main
+skill: 3d-harbour-water
+title: 3d Harbour Water (MengTo)
+summary: 'MengTo skill: Build sheltered waterfronts in Three.js with depth-aware reflections of docks and signs, rain rings, boats that ride the swell, and wakes that follow turns. Use for night harbours,.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

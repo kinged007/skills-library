@@ -1,0 +1,18 @@
+id: mengto-gradient-border-flashlight
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/gradient-border-flashlight
+ref: main
+skill: gradient-border-flashlight
+title: Gradient Border Flashlight (MengTo)
+summary: 'MengTo skill: Add a pointer-driven flashlight across card groups that lights both the surface and the nearest segment of each gradient border, including adjacent cards across gutters. Use for subtle.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

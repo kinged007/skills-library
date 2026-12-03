@@ -1,0 +1,18 @@
+id: mengto-moss-glass-controls
+type: external
+source: MengTo/Skills
+path: agent-skills/ui/moss-glass-controls
+ref: main
+skill: moss-glass-controls
+title: Moss Glass Controls (MengTo)
+summary: 'MengTo skill: "Build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that travels around the edge on hover."'
+category: design
+tags:
+- mengto
+- ui
+- design-system
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-3d-retina-resolution
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-retina-resolution
+ref: main
+skill: 3d-retina-resolution
+title: 3d Retina Resolution (MengTo)
+summary: 'MengTo skill: Render a 3D canvas sharply on Retina and HiDPI displays, including explicit 200 percent resolution, synchronized renderer and post-processing sizes, correct pointer coordinates, and.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

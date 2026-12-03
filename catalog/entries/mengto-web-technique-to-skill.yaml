@@ -1,0 +1,18 @@
+id: mengto-web-technique-to-skill
+type: external
+source: MengTo/Skills
+path: agent-skills/codex/web-technique-to-skill
+ref: main
+skill: web-technique-to-skill
+title: Web Technique To Skill (MengTo)
+summary: 'MengTo skill: Turn a visual or interaction technique you already built into a reusable web-design skill, by isolating the one mechanism that makes it work while reproducing its approved reference.'
+category: development
+tags:
+- mengto
+- codex
+- automation
+- development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

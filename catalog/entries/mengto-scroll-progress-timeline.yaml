@@ -1,0 +1,18 @@
+id: mengto-scroll-progress-timeline
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/scroll-progress-timeline
+ref: main
+skill: scroll-progress-timeline
+title: Scroll Progress Timeline (MengTo)
+summary: 'MengTo skill: Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active step states, responsive collapse, semantic fallback, and.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

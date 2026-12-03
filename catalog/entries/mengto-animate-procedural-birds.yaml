@@ -1,0 +1,18 @@
+id: mengto-animate-procedural-birds
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/animate-procedural-birds
+ref: main
+skill: animate-procedural-birds
+title: Animate Procedural Birds (MengTo)
+summary: 'MengTo skill: Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

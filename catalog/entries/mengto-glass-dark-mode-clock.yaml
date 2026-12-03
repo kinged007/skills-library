@@ -1,0 +1,18 @@
+id: mengto-glass-dark-mode-clock
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/glass-dark-mode-clock
+ref: main
+skill: glass-dark-mode-clock
+title: Glass Dark Mode Clock (MengTo)
+summary: 'MengTo skill: "Create a dark glass design system with frosted shells, soft beam grids, circular clock-like calibration dials, and precise sci-fi instrument framing."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

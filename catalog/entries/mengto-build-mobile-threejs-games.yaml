@@ -1,0 +1,18 @@
+id: mengto-build-mobile-threejs-games
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-mobile-threejs-games
+ref: main
+skill: build-mobile-threejs-games
+title: Build Mobile Threejs Games (MengTo)
+summary: 'MengTo skill: Build, tune, or test a Three.js game for mobile web. Use for touch movement, action controls, target selection, touch inventory, safe areas, portrait/landscape layouts, responsive HUD,.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

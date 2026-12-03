@@ -1,0 +1,18 @@
+id: mengto-long-video-to-short
+type: external
+source: MengTo/Skills
+path: agent-skills/video-editing/long-video-to-short
+ref: main
+skill: long-video-to-short
+title: Long Video To Short (MengTo)
+summary: 'MengTo skill: Turn a finished long video (a tutorial, a making-of, a first impression) into a 60-second 9:16 short for Instagram Reels, YouTube Shorts and TikTok, at 1080 × 1920, 60 fps and under 30.'
+category: design
+tags:
+- mengto
+- video
+- editing
+- media
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

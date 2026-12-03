@@ -1,0 +1,18 @@
+id: mengto-cinematic-scroll-storytelling
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/cinematic-scroll-storytelling
+ref: main
+skill: cinematic-scroll-storytelling
+title: Cinematic Scroll Storytelling (MengTo)
+summary: 'MengTo skill: Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked progression, staggered text reveals, sticky card stacks, parallax.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

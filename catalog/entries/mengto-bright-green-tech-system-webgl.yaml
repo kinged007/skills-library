@@ -1,0 +1,18 @@
+id: mengto-bright-green-tech-system-webgl
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/bright-green-tech-system-webgl
+ref: main
+skill: bright-green-tech-system-webgl
+title: Bright Green Tech System Webgl (MengTo)
+summary: 'MengTo skill: "Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility labels, and a prominent WebGL visualization zone."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

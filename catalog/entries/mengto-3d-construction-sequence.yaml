@@ -1,0 +1,18 @@
+id: mengto-3d-construction-sequence
+type: external
+source: MengTo/Skills
+path: agent-skills/3d/3d-construction-sequence
+ref: main
+skill: 3d-construction-sequence
+title: 3d Construction Sequence (MengTo)
+summary: 'MengTo skill: Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabrication sequence or staged.'
+category: design
+tags:
+- mengto
+- threejs
+- 3d
+- webgl
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

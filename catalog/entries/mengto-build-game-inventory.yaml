@@ -1,0 +1,18 @@
+id: mengto-build-game-inventory
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-game-inventory
+ref: main
+skill: build-game-inventory
+title: Build Game Inventory (MengTo)
+summary: 'MengTo skill: Build or repair game inventory, loot, equipment, tooltips, drag-and-drop, persistence, and progression systems. Use for item schemas, pickup flows, stack rules, equipment slots, atomic.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

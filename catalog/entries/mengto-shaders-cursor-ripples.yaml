@@ -1,0 +1,18 @@
+id: mengto-shaders-cursor-ripples
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/shaders-cursor-ripples
+ref: main
+skill: shaders-cursor-ripples
+title: Shaders Cursor Ripples (MengTo)
+summary: 'MengTo skill: Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library''s ImageTexture and CursorRipples components. Use when a hero, gallery, or media panel needs.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

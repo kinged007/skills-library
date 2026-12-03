@@ -1,0 +1,18 @@
+id: mengto-illustration-halftone-line
+type: external
+source: MengTo/Skills
+path: agent-skills/illustration/illustration-halftone-line
+ref: main
+skill: illustration-halftone-line
+title: Illustration Halftone Line (MengTo)
+summary: 'MengTo skill: Draws hand-authored SVG spot illustrations in a halftone line style for design and coding scenes. Identifying traits are a confident black line with a slight hand wobble and contours.'
+category: design
+tags:
+- mengto
+- illustration
+- svg
+- design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

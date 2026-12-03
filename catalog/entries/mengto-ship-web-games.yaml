@@ -1,0 +1,18 @@
+id: mengto-ship-web-games
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/ship-web-games
+ref: main
+skill: ship-web-games
+title: Ship Web Games (MengTo)
+summary: 'MengTo skill: Package, deploy, and verify a playable Three.js or web game. Use for release builds, asset delivery, private/public deployment, production smoke tests, browser proof, release notes,.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

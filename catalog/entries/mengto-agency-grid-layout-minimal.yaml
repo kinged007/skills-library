@@ -1,0 +1,18 @@
+id: mengto-agency-grid-layout-minimal
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/agency-grid-layout-minimal
+ref: main
+skill: agency-grid-layout-minimal
+title: Agency Grid Layout Minimal (MengTo)
+summary: 'MengTo skill: "Create a minimal agency design system with a disciplined editorial grid, oversized typography, quiet uppercase utility labels, restrained image blocks, and subtle structural detail."'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

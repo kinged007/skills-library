@@ -1,0 +1,18 @@
+id: mengto-build-game-audio-feedback
+type: external
+source: MengTo/Skills
+path: agent-skills/game-development/build-game-audio-feedback
+ref: main
+skill: build-game-audio-feedback
+title: Build Game Audio Feedback (MengTo)
+summary: 'MengTo skill: Design or implement responsive audio feedback for a Three.js or web game. Use for action sounds, combat layers, music states, spatial audio, mix priorities, mute controls,.'
+category: design
+tags:
+- mengto
+- gamedev
+- threejs
+- game-design
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

@@ -1,0 +1,18 @@
+id: mengto-scroll-world-storytelling
+type: external
+source: MengTo/Skills
+path: agent-skills/web-design/scroll-world-storytelling
+ref: main
+skill: scroll-world-storytelling
+title: Scroll World Storytelling (MengTo)
+summary: 'MengTo skill: "Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landing page using one of three renderers: scrubbed video, a real-time.'
+category: design
+tags:
+- mengto
+- web-design
+- frontend
+- ui
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'
