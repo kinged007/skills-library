@@ -1,0 +1,21 @@
+id: martinfrancois-build-a-skill
+type: external
+source: martinfrancois/build-a-skill
+path: skills/build-a-skill
+ref: main
+skill: build-a-skill
+title: Build a Skill (Martin Francois)
+summary: Turns a corrected conversation into a tested skill with evals by capturing corrections and scaffolding a repo.
+category: meta
+tags:
+- martinfrancois
+- meta
+- skill-building
+- evals
+- agents
+- workflow
+- automation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.'

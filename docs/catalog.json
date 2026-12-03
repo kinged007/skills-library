@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:34:31Z",
+  "generated_at": "2026-12-03T11:43:00Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -6747,6 +6747,34 @@
       "install": "npx skills add coreyhaines31/marketingskills --skill schema",
       "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema",
       "rawUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/schema/SKILL.md"
+    },
+    {
+      "id": "martinfrancois-build-a-skill",
+      "type": "external",
+      "source": "martinfrancois/build-a-skill",
+      "path": "skills/build-a-skill",
+      "ref": "main",
+      "skill": "build-a-skill",
+      "title": "Build a Skill (Martin Francois)",
+      "summary": "Turns a corrected conversation into a tested skill with evals by capturing corrections and scaffolding a repo.",
+      "category": "meta",
+      "tags": [
+        "martinfrancois",
+        "meta",
+        "skill-building",
+        "evals",
+        "agents",
+        "workflow",
+        "automation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.",
+      "install": "npx skills add martinfrancois/build-a-skill --skill build-a-skill",
+      "url": "https://github.com/martinfrancois/build-a-skill/tree/main/skills/build-a-skill",
+      "rawUrl": "https://raw.githubusercontent.com/martinfrancois/build-a-skill/main/skills/build-a-skill/SKILL.md"
     },
     {
       "id": "mattpocock-ask-matt",
