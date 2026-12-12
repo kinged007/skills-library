@@ -2504,6 +2504,35 @@
       "url": "https://github.com/backnotprop/pstack/tree/main/skills/why"
     },
     {
+      "id": "blader-humanizer",
+      "type": "external",
+      "source": "blader/humanizer",
+      "path": ".",
+      "ref": "main",
+      "skill": "humanizer",
+      "title": "Humanizer",
+      "summary": "Rewrites AI-sounding text so it reads like the writer, removing staged contrasts, closers, triads and other tells.",
+      "category": "writing",
+      "tags": [
+        "blader",
+        "writing",
+        "editing",
+        "humanizer",
+        "prose",
+        "style"
+      ],
+      "rating": {
+        "score": 5,
+        "quality": 5,
+        "usefulness": 5,
+        "maturity": 5,
+        "reviewed": "2026-12-12"
+      },
+      "notes": "Reference to blader/humanizer (MIT, 79k stars, v4.0.0); skill at repo root. Reviewed 2026-12-12 - thorough pattern catalog, strong against verbatim AI tells.",
+      "install": "npx skills add blader/humanizer --skill humanizer",
+      "url": "https://github.com/blader/humanizer/tree/main/."
+    },
+    {
       "id": "cathrynlavery-diagram-design",
       "type": "external",
       "source": "cathrynlavery/diagram-design",
