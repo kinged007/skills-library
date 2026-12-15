@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:50:07Z",
+  "generated_at": "2026-12-15T17:01:25Z",
   "categories": {
     "meta": "Skills about skills, agents and workflows",
     "documents": "PDF, Word, Excel, slides and other documents",
@@ -17196,6 +17196,40 @@
       "install": "npx skills add kinged007/skills-library --skill routine-setup",
       "url": "https://github.com/kinged007/skills-library/tree/main/skills/routine-setup",
       "body": "---\nname: routine-setup\ndescription: \"When the user wants to automate a recurring PM task, set up a scheduled workflow, or configure routine triggers (weekly reports, triage) - keywords: routine, automate, schedule, recurring task. Force with /setup-routine.\"\nmetadata:\n  source: pm-os\n  source_repo: https://github.com/agentmart/pm-os\n  source_path: skills/routine-setup/SKILL.md\n  license: MIT\n  original_author: AgentMart\n  adapted_for: product-manager\n---\n\n# Routine Setup\n\n## What This Skill Does\n\nGuides you through creating a custom PM routine \u2014 a recurring autonomous task that your AI partner can run on a schedule, in response to events, or via API. Use `/schedule` in Claude Code, or any scheduler that can run a prompt (for example a GitHub Actions workflow). Either way this skill produces a ready-to-deploy routine.\n\n---\n\n## When to Use This\n\nUse this skill when:\n- You want to automate a recurring PM task (weekly reports, daily triage, etc.)\n- You need to set up a scheduled workflow for your AI partner\n- You want a custom routine beyond the built-in ones\n- You're configuring routine triggers (schedule, API, GitHub events)\n\nDo NOT use this skill when:\n- You want to run a routine one-time (just reference the routine file directly)\n- You're looking for a one-off analysis (use the appropriate skill instead)\n- The task requires real-time human judgment at every step\n\n---\n\n## The Framework\n\n### Step 1: Define the Task\nIdentify the recurring PM work you want to automate.\n\n**Questions to ask:**\n1. What specific output should this routine produce?\n2. Who is the audience for the output?\n3. How often does this need to run?\n4. What context does the routine need to read?\n5. Where should the output go (Slack, document, PR, issue)?\n\n### Step 2: Choose Triggers\nSelect how the routine starts:\n\n| Trigger Type | Best For | Setup |\n|-------------|---------|-------|\n| **Schedule** | Regular cadence (daily, weekly, monthly) | Cron expression or natural language |\n| **API** | Event-driven from external systems (alerts, deploys) | HTTP POST endpoint |\n| **GitHub Event** | Repository events (PR opened, issue created, release) | Event type + filters |\n\nYou can combine multiple triggers on the same routine.\n\n### Step 3: Define Context Sources\nList which reference files and other data the routine needs:\n- Include the most relevant files the project already keeps (specs, a context library, a decision log)\n- Add older decisions if the routine has to stay consistent with them\n- Add MCP connectors for external data (Jira, Slack, analytics)\n\n### Step 4: Write the Prompt\nThe routine's prompt must be self-contained and explicit:\n- State the task clearly (the routine runs autonomously \u2014 no clarifying questions)\n- Define the steps in order\n- Specify the exact output format with a template\n- Include quality checks the routine should self-verify against\n\n### Step 5: Configure Enforcement\nChoose enforcement mode:\n- `advisory` (default) \u2014 Output is a draft for PM review\n- `blocking` \u2014 Output must pass quality checks before delivery\n\n### Step 6: Set Up Execution\nDeploy the routine in your preferred tool:\n\n**Claude Code:**\n```\n/schedule [description] [cadence]\n```\nOr create at [claude.ai/code/routines](https://claude.ai/code/routines).\n\n**Scheduled workflow (GitHub Actions example):**\nCreate a GitHub Actions workflow in `.github/workflows/` with the appropriate trigger and reference the routine's prompt.\n\n---\n\n## Output Template\n\n```markdown\n# Routine: [Name]\n> [One-line description of what this routine does]\n\n---\n\n## Configuration\n\n\\```yaml\ntrigger: [schedule | api | github-event]\nschedule: \"[cron expression]\"  # If schedule trigger\nevent: \"[event type]\"          # If github-event trigger\ncontext_sources:\n  - [path/to/file1.md]\n  - [path/to/file2.md]\noutput: [where results go]\nenforcement: advisory  # or blocking\n\\```\n\n---\n\n## Claude Code Setup\n\\```\n/schedule [natural language description and cadence]\n\\```\n\n## Scheduled Workflow Setup\n\\```yaml\nname: [Routine Name]\non:\n  schedule:\n    - cron: '[cron expression]'\n  workflow_dispatch:\n\\```\n\n---\n\n## Prompt\n\n[Self-contained prompt with steps, output format, and quality checks]\n\n---\n\n## Quality Checks\n- [ ] [Check 1]\n- [ ] [Check 2]\n- [ ] [Check 3]\n```\n\n---\n\n## Quality Signals\n\nA good routine:\n- [ ] Has a self-contained prompt that works without human clarification\n- [ ] Specifies exact output format (not \"generate a summary\")\n- [ ] Includes quality checks the routine validates against\n- [ ] References specific source files by path, not \"read the context\"\n- [ ] Gives setup instructions for the runtime it targets\n\nA bad routine:\n- Vague prompt that could produce wildly different outputs each run\n- No quality checks \u2014 how do you know the output is good?\n- Requires human input mid-execution (defeats the purpose of automation)\n\n---\n\n## Related Skills\n- `skills/stakeholder-communication/SKILL.md` \u2014 For stakeholder update routines\n- `skills/north-star/SKILL.md` \u2014 For metrics digest routines\n- `skills/competitive-research/SKILL.md` \u2014 For competitive pulse routines\n\n---\n\n*Adapted from pm-os (skills/automation/SKILL-routine-setup.md) under the MIT licence. Original by AgentMart. Repackaged from a flat SKILL-*.md file into a discoverable skill folder with YAML frontmatter; cross-references and workspace-specific paths were adjusted.*\n"
+    },
+    {
+      "id": "sagargupta16-animated-svg",
+      "type": "external",
+      "source": "Sagargupta16/svg-forge",
+      "path": "skills/animated-svg",
+      "ref": "main",
+      "skill": "animated-svg",
+      "title": "Animated SVG",
+      "summary": "Designs, validates and optimizes self-contained animated SVG files (CSS/SMIL, five timing presets, 23 kinds, phone+desktop) for READMEs, sites and docs.",
+      "category": "design",
+      "tags": [
+        "sagargupta16",
+        "svg",
+        "animated-svg",
+        "design",
+        "readme",
+        "animation",
+        "visualization",
+        "smil",
+        "css",
+        "svg-forge"
+      ],
+      "rating": {
+        "score": 5,
+        "quality": 5,
+        "usefulness": 5,
+        "maturity": 5,
+        "reviewed": "2026-12-12"
+      },
+      "notes": "Reference to Sagargupta16/svg-forge (MIT, 4 stars); skill at skills/animated-svg. Reviewed 2026-12-12 - self-contained SMIL/CSS, 23 kinds, 15 themes, validator with WCAG checks.",
+      "install": "npx skills add Sagargupta16/svg-forge --skill animated-svg",
+      "url": "https://github.com/Sagargupta16/svg-forge/tree/main/skills/animated-svg",
+      "rawUrl": "https://raw.githubusercontent.com/Sagargupta16/svg-forge/main/skills/animated-svg/SKILL.md"
     },
     {
       "id": "seo-audit",

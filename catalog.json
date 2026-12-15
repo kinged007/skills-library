@@ -16565,6 +16565,39 @@
       "url": "https://github.com/kinged007/skills-library/tree/main/skills/routine-setup"
     },
     {
+      "id": "sagargupta16-animated-svg",
+      "type": "external",
+      "source": "Sagargupta16/svg-forge",
+      "path": "skills/animated-svg",
+      "ref": "main",
+      "skill": "animated-svg",
+      "title": "Animated SVG",
+      "summary": "Designs, validates and optimizes self-contained animated SVG files (CSS/SMIL, five timing presets, 23 kinds, phone+desktop) for READMEs, sites and docs.",
+      "category": "design",
+      "tags": [
+        "sagargupta16",
+        "svg",
+        "animated-svg",
+        "design",
+        "readme",
+        "animation",
+        "visualization",
+        "smil",
+        "css",
+        "svg-forge"
+      ],
+      "rating": {
+        "score": 5,
+        "quality": 5,
+        "usefulness": 5,
+        "maturity": 5,
+        "reviewed": "2026-12-12"
+      },
+      "notes": "Reference to Sagargupta16/svg-forge (MIT, 4 stars); skill at skills/animated-svg. Reviewed 2026-12-12 - self-contained SMIL/CSS, 23 kinds, 15 themes, validator with WCAG checks.",
+      "install": "npx skills add Sagargupta16/svg-forge --skill animated-svg",
+      "url": "https://github.com/Sagargupta16/svg-forge/tree/main/skills/animated-svg"
+    },
+    {
       "id": "seo-audit",
       "type": "external",
       "source": "coreyhaines31/marketingskills",
