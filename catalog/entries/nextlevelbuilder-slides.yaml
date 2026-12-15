@@ -1,0 +1,21 @@
+id: nextlevelbuilder-slides
+type: external
+source: nextlevelbuilder/ui-ux-pro-max-skill
+path: .claude/skills/slides
+ref: main
+skill: slides
+title: Slides
+summary: Create strategic HTML presentations with Chart.js, design tokens, responsive
+  layouts, copywriting formulas, and contextual slide strategies.
+category: design
+tags:
+- nextlevelbuilder
+- slides
+- presentations
+- chartjs
+rating:
+  score: 3
+  reviewed: null
+notes: "Reference to nextlevelbuilder/ui-ux-pro-max-skill (164k\u2605, MIT, v2.15.0).\
+  \ Skill at .claude/skills/slides/SKILL.md. Installs via npx skills add nextlevelbuilder/ui-ux-pro-max-skill\
+  \ --skill slides. NOT REVIEWED: score 3 is a neutral placeholder."

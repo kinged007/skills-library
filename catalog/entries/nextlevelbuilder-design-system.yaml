@@ -1,0 +1,23 @@
+id: nextlevelbuilder-design-system
+type: external
+source: nextlevelbuilder/ui-ux-pro-max-skill
+path: .claude/skills/design-system
+ref: main
+skill: design-system
+title: Design System
+summary: "Token architecture, component specifications, and slide generation. Three-layer\
+  \ tokens (primitive\u2192semantic\u2192component), CSS variables, spacing/typography\
+  \ scales, component specs, strategic slide creation. Use for design tokens, systematic\
+  \ design, brand-compliant presentations."
+category: design
+tags:
+- nextlevelbuilder
+- design-system
+- tokens
+- components
+rating:
+  score: 3
+  reviewed: null
+notes: "Reference to nextlevelbuilder/ui-ux-pro-max-skill (164k\u2605, MIT, v2.15.0).\
+  \ Skill at .claude/skills/design-system/SKILL.md. Installs via npx skills add nextlevelbuilder/ui-ux-pro-max-skill\
+  \ --skill design-system. NOT REVIEWED: score 3 is a neutral placeholder."

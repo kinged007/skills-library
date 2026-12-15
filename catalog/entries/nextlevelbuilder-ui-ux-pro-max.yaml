@@ -1,0 +1,26 @@
+id: nextlevelbuilder-ui-ux-pro-max
+type: external
+source: nextlevelbuilder/ui-ux-pro-max-skill
+path: .claude/skills/ui-ux-pro-max
+ref: main
+skill: ui-ux-pro-max
+title: UI/UX Pro Max - Design Intelligence
+summary: 'UI/UX design intelligence for web, mobile, and desktop. This skill should
+  be used when designing, building, reviewing, or fixing interfaces, including pages,
+  components, design systems, accessibility, interaction, responsive layout, typography,
+  color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable
+  styles (51 active), 194 product palettes a...'
+category: design
+tags:
+- nextlevelbuilder
+- ui-ux-pro-max
+- ui-ux
+- design
+- styles
+- palettes
+rating:
+  score: 3
+  reviewed: null
+notes: "Reference to nextlevelbuilder/ui-ux-pro-max-skill (164k\u2605, MIT, v2.15.0).\
+  \ Skill at .claude/skills/ui-ux-pro-max/SKILL.md. Installs via npx skills add nextlevelbuilder/ui-ux-pro-max-skill\
+  \ --skill ui-ux-pro-max. NOT REVIEWED: score 3 is a neutral placeholder."

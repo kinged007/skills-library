@@ -1,0 +1,23 @@
+id: nextlevelbuilder-brand
+type: external
+source: nextlevelbuilder/ui-ux-pro-max-skill
+path: .claude/skills/brand
+ref: main
+skill: brand
+title: Brand
+summary: Brand voice, visual identity, messaging frameworks, asset management, brand
+  consistency. Activate for branded content, tone of voice, marketing assets, brand
+  compliance, style guides.
+category: marketing
+tags:
+- nextlevelbuilder
+- brand
+- branding
+- identity
+- messaging
+rating:
+  score: 3
+  reviewed: null
+notes: "Reference to nextlevelbuilder/ui-ux-pro-max-skill (164k\u2605, MIT, v2.15.0).\
+  \ Skill at .claude/skills/brand/SKILL.md. Installs via npx skills add nextlevelbuilder/ui-ux-pro-max-skill\
+  \ --skill brand. NOT REVIEWED: score 3 is a neutral placeholder."
