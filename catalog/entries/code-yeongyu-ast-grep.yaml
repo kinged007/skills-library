@@ -1,0 +1,24 @@
+id: code-yeongyu-ast-grep
+type: external
+source: code-yeongyu/ast-grep-skill
+path: .
+ref: main
+skill: ast-grep
+title: ast-grep
+summary: AST-aware structural code search and rewrite via ast-grep.
+category: development
+tags:
+- code-yeongyu
+- ast
+- codemod
+- refactoring
+- structural-search
+- code-search
+- rewrite
+- tree-sitter
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to code-yeongyu/ast-grep-skill (via hermes-agent optional-skills/software-development/ast-grep);
+  installs from upstream via npx skills add code-yeongyu/ast-grep-skill --skill ast-grep.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

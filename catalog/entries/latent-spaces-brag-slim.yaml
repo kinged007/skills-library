@@ -1,0 +1,22 @@
+id: latent-spaces-brag-slim
+type: external
+source: latent-spaces/brag
+path: skills/brag-slim
+ref: main
+skill: brag-slim
+title: Brag Slim (upstream-maintained)
+summary: Launch video from a project or URL, upstream-maintained.
+category: design
+tags:
+- latent-spaces
+- video
+- launch-video
+- marketing
+- motion-graphics
+- share-copy
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to latent-spaces/brag (via hermes-agent optional-skills/creative/brag-slim);
+  installs from upstream via npx skills add latent-spaces/brag --skill brag-slim.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

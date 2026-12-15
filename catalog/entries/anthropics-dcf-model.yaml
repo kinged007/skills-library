@@ -1,0 +1,24 @@
+id: anthropics-dcf-model
+type: external
+source: anthropics/financial-services
+path: plugins/agent-plugins/model-builder/skills/dcf-model
+ref: main
+skill: dcf-model
+title: DCF Model Builder
+summary: Build discounted cash flow valuation workbooks in Excel.
+category: finance
+tags:
+- anthropics
+- finance
+- valuation
+- dcf
+- excel
+- openpyxl
+- modeling
+- investment-banking
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/dcf-model);
+  installs from upstream via npx skills add anthropics/financial-services --skill
+  dcf-model. NOT REVIEWED: score 3 is a neutral placeholder.'

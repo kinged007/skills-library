@@ -1,0 +1,22 @@
+id: hermes-openhue
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/smart-home/openhue
+ref: main
+skill: openhue
+title: OpenHue CLI
+summary: Control Philips Hue lights, scenes, rooms via OpenHue CLI.
+category: other
+tags:
+- nousresearch
+- smart-home
+- hue
+- lights
+- iot
+- automation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/smart-home/openhue;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

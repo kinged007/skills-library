@@ -1,0 +1,22 @@
+id: hermes-hermes-s6-container-supervision
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/devops/hermes-s6-container-supervision
+ref: main
+skill: hermes-s6-container-supervision
+title: Hermes s6-overlay Container Supervision
+summary: Modify or debug s6 services in the Hermes Docker image.
+category: devops
+tags:
+- nousresearch
+- docker
+- s6
+- supervision
+- gateway
+- profiles
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/devops/hermes-s6-container-supervision;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

@@ -1,0 +1,18 @@
+id: hermes-pokemon-player
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/gaming/pokemon-player
+ref: main
+skill: pokemon-player
+title: Pokemon Player
+summary: Play Pokemon via headless emulator + RAM reads.
+category: other
+tags:
+- nousresearch
+- other
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/gaming/pokemon-player;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

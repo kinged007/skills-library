@@ -1,0 +1,20 @@
+id: jimliu-baoyu-article-illustrator
+type: external
+source: JimLiu/baoyu-skills
+path: baoyu-article-illustrator
+ref: main
+skill: baoyu-article-illustrator
+title: Article Illustrator
+summary: "Article illustrations: type \xD7 style \xD7 palette consistency."
+category: design
+tags:
+- jimliu
+- article-illustration
+- creative
+- image-generation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to JimLiu/baoyu-skills (via hermes-agent optional-skills/creative/baoyu-article-illustrator);
+  installs from upstream via npx skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

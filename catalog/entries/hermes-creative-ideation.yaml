@@ -1,0 +1,22 @@
+id: hermes-creative-ideation
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/creative-ideation
+ref: main
+skill: creative-ideation
+title: Creative Ideation
+summary: Generate ideas via named methods from creative practice.
+category: design
+tags:
+- nousresearch
+- creative
+- ideation
+- brainstorming
+- methods
+- inspiration
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/creative-ideation;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

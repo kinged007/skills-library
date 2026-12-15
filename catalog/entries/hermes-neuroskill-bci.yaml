@@ -1,0 +1,25 @@
+id: hermes-neuroskill-bci
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/health/neuroskill-bci
+ref: main
+skill: neuroskill-bci
+title: NeuroSkill BCI Integration
+summary: Use live BCI cognitive and mood state from NeuroSkill.
+category: other
+tags:
+- nousresearch
+- bci
+- neurofeedback
+- health
+- focus
+- eeg
+- cognitive-state
+- biometrics
+- neuroskill
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/health/neuroskill-bci;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

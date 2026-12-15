@@ -1,0 +1,24 @@
+id: cclank-ai-presenter-video
+type: external
+source: cclank/lanshu-create-ai-presenter-video
+path: .
+ref: main
+skill: ai-presenter-video
+title: AI Presenter Video
+summary: Make a verified AI presenter video from script + image.
+category: design
+tags:
+- cclank
+- video
+- presenter
+- avatar
+- lipsync
+- tts
+- captions
+- creative
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to cclank/lanshu-create-ai-presenter-video (via hermes-agent optional-skills/creative/ai-presenter-video);
+  installs from upstream via npx skills add cclank/lanshu-create-ai-presenter-video
+  --skill ai-presenter-video. NOT REVIEWED: score 3 is a neutral placeholder.'

@@ -1,0 +1,25 @@
+id: hermes-godmode
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/security/godmode
+ref: main
+skill: godmode
+title: G0DM0D3 Jailbreaking Skill
+summary: 'Jailbreak LLMs: Parseltongue, GODMODE, ULTRAPLINIAN.'
+category: development
+tags:
+- nousresearch
+- jailbreak
+- red-teaming
+- g0dm0d3
+- parseltongue
+- godmode
+- uncensoring
+- safety-bypass
+- prompt-engineering
+- l1b3rt4s
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/security/godmode; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

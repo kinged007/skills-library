@@ -1,0 +1,24 @@
+id: hermes-unbroker
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/security/unbroker
+ref: main
+skill: unbroker
+title: unbroker
+summary: Remove your info from data-broker sites, by name or phone.
+category: development
+tags:
+- nousresearch
+- privacy
+- data-broker
+- opt-out
+- ccpa
+- gdpr
+- security
+- doxxing
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/security/unbroker;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

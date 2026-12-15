@@ -1,0 +1,25 @@
+id: hermes-heartmula
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/heartmula
+ref: main
+skill: heartmula
+title: HeartMuLa - Open-Source Music Generation
+summary: 'HeartMuLa: Suno-like song generation from lyrics + tags.'
+category: design
+tags:
+- nousresearch
+- music
+- audio
+- generation
+- ai
+- heartmula
+- heartcodec
+- lyrics
+- songs
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/heartmula;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

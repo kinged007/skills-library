@@ -1,0 +1,23 @@
+id: latent-spaces-brag
+type: external
+source: latent-spaces/brag
+path: skills/brag
+ref: main
+skill: brag
+title: Brag (upstream-maintained)
+summary: Project launch video via Hyperframes, upstream-maintained.
+category: design
+tags:
+- latent-spaces
+- video
+- launch-video
+- marketing
+- hyperframes
+- motion-graphics
+- share-copy
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to latent-spaces/brag (via hermes-agent optional-skills/creative/brag);
+  installs from upstream via npx skills add latent-spaces/brag --skill brag. NOT REVIEWED:
+  score 3 is a neutral placeholder.'

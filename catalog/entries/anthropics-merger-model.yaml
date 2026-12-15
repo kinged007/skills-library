@@ -1,0 +1,25 @@
+id: anthropics-merger-model
+type: external
+source: anthropics/financial-services
+path: plugins/vertical-plugins/investment-banking/skills/merger-model
+ref: main
+skill: merger-model
+title: Merger Model
+summary: Build M&A accretion/dilution workbooks in Excel.
+category: finance
+tags:
+- anthropics
+- finance
+- m-and-a
+- merger
+- accretion-dilution
+- excel
+- openpyxl
+- modeling
+- investment-banking
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/merger-model);
+  installs from upstream via npx skills add anthropics/financial-services --skill
+  merger-model. NOT REVIEWED: score 3 is a neutral placeholder.'

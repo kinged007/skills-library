@@ -1,0 +1,23 @@
+id: hermes-memento-flashcards
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/memento-flashcards
+ref: main
+skill: memento-flashcards
+title: "Memento Flashcards \u2014 Spaced-Repetition Flashcard Skill"
+summary: 'Spaced-repetition flashcards: create, review, quiz, export.'
+category: productivity
+tags:
+- nousresearch
+- education
+- flashcards
+- spaced-repetition
+- learning
+- quiz
+- youtube
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/memento-flashcards;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

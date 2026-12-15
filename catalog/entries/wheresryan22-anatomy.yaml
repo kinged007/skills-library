@@ -1,0 +1,26 @@
+id: wheresryan22-anatomy
+type: external
+source: wheresryan22/anatomy
+path: .
+ref: main
+skill: anatomy
+title: Anatomy
+summary: Explain an idea as an interactive isometric machine figure.
+category: design
+tags:
+- wheresryan22
+- isometric
+- svg
+- webgl
+- 3d
+- diagram
+- explainer
+- illustration
+- docs
+- html
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to wheresryan22/anatomy (via hermes-agent optional-skills/creative/anatomy);
+  installs from upstream via npx skills add wheresryan22/anatomy --skill anatomy.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

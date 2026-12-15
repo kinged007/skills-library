@@ -1,0 +1,23 @@
+id: hermes-scrapling
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/scrapling
+ref: main
+skill: scrapling
+title: Scrapling
+summary: Scrape sites with stealth browsing and Cloudflare bypass.
+category: data
+tags:
+- nousresearch
+- web-scraping
+- browser
+- cloudflare
+- stealth
+- crawling
+- spider
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/scrapling;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

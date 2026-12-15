@@ -1,0 +1,23 @@
+id: hermes-watchers
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/devops/watchers
+ref: main
+skill: watchers
+title: Watchers
+summary: Poll RSS, JSON APIs, and GitHub with watermark dedup.
+category: devops
+tags:
+- nousresearch
+- cron
+- polling
+- rss
+- github
+- http
+- automation
+- monitoring
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/devops/watchers; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

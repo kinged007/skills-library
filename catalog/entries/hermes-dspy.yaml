@@ -1,0 +1,26 @@
+id: hermes-dspy
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/research/dspy
+ref: main
+skill: dspy
+title: 'DSPy: Declarative Language Model Programming'
+summary: 'DSPy: declarative LM programs, auto-optimize prompts, RAG.'
+category: ai-ml
+tags:
+- nousresearch
+- prompt-engineering
+- dspy
+- declarative-programming
+- rag
+- agents
+- prompt-optimization
+- lm-programming
+- stanford-nlp
+- automatic-optimization
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/research/dspy;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

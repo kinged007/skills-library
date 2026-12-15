@@ -1,0 +1,25 @@
+id: hermes-cloudflare-temporary-deploy
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/web-development/cloudflare-temporary-deploy
+ref: main
+skill: cloudflare-temporary-deploy
+title: Cloudflare Temporary Deploy Skill
+summary: Deploy a Worker live, no account, via wrangler --temporary.
+category: development
+tags:
+- nousresearch
+- cloudflare
+- workers
+- wrangler
+- deploy
+- temporary
+- agent
+- serverless
+- web-development
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/web-development/cloudflare-temporary-deploy;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

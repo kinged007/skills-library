@@ -1,0 +1,25 @@
+id: hermes-accelerate
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/accelerate
+ref: main
+skill: accelerate
+title: HuggingFace Accelerate - Unified Distributed Training
+summary: Run PyTorch training across GPUs with minimal changes.
+category: ai-ml
+tags:
+- nousresearch
+- distributed-training
+- huggingface
+- accelerate
+- deepspeed
+- fsdp
+- mixed-precision
+- pytorch
+- ddp
+- unified-api
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/accelerate; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

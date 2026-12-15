@@ -1,0 +1,26 @@
+id: hermes-dynamic-workflow
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/autonomous-ai-agents/dynamic-workflow
+ref: main
+skill: dynamic-workflow
+title: Dynamic Workflow Skill
+summary: Plan-in-code fan-outs, adversarial verification, waves.
+category: ai-ml
+tags:
+- nousresearch
+- orchestration
+- fan-out
+- subagents
+- delegation
+- verification
+- migration
+- audit
+- research
+- campaign
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/dynamic-workflow;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

@@ -1,0 +1,24 @@
+id: anthropics-comps-analysis
+type: external
+source: anthropics/financial-services
+path: plugins/agent-plugins/market-researcher/skills/comps-analysis
+ref: main
+skill: comps-analysis
+title: Comparable Company Analysis
+summary: Build comparable-company valuation workbooks in Excel.
+category: finance
+tags:
+- anthropics
+- finance
+- valuation
+- comps
+- excel
+- openpyxl
+- modeling
+- investment-banking
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/comps-analysis);
+  installs from upstream via npx skills add anthropics/financial-services --skill
+  comps-analysis. NOT REVIEWED: score 3 is a neutral placeholder.'

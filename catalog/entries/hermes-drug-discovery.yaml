@@ -1,0 +1,22 @@
+id: hermes-drug-discovery
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/drug-discovery
+ref: main
+skill: drug-discovery
+title: Drug Discovery & Pharmaceutical Research
+summary: 'Drug discovery: ChEMBL search, drug-likeness, interactions.'
+category: data
+tags:
+- nousresearch
+- science
+- chemistry
+- pharmacology
+- research
+- health
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/drug-discovery;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

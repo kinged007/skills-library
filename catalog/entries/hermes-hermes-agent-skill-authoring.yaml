@@ -1,0 +1,22 @@
+id: hermes-hermes-agent-skill-authoring
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/software-development/hermes-agent-skill-authoring
+ref: main
+skill: hermes-agent-skill-authoring
+title: Authoring Hermes-Agent Skills (in-repo)
+summary: 'Author in-repo SKILL.md files: frontmatter and structure.'
+category: development
+tags:
+- nousresearch
+- skills
+- authoring
+- hermes-agent
+- conventions
+- skill-md
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/software-development/hermes-agent-skill-authoring;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

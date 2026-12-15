@@ -1,0 +1,26 @@
+id: hermes-axolotl
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/training/axolotl
+ref: main
+skill: axolotl
+title: Axolotl Skill
+summary: 'Axolotl: YAML LLM fine-tuning (LoRA, DPO, GRPO).'
+category: ai-ml
+tags:
+- nousresearch
+- fine-tuning
+- axolotl
+- llm
+- lora
+- qlora
+- dpo
+- kto
+- orpo
+- grpo
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/training/axolotl;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

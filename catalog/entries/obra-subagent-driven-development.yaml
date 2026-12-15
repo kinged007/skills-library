@@ -1,0 +1,22 @@
+id: obra-subagent-driven-development
+type: external
+source: obra/superpowers
+path: skills/subagent-driven-development
+ref: main
+skill: subagent-driven-development
+title: Subagent-Driven Development
+summary: Execute plans via delegate_task subagents (2-stage review).
+category: development
+tags:
+- obra
+- delegation
+- subagent
+- implementation
+- workflow
+- parallel
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to obra/superpowers (via hermes-agent optional-skills/software-development/subagent-driven-development);
+  installs from upstream via npx skills add obra/superpowers --skill subagent-driven-development.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

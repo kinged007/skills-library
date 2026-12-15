@@ -1,0 +1,26 @@
+id: hermes-page-agent
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/web-development/page-agent
+ref: main
+skill: page-agent
+title: page-agent
+summary: Embed an in-page natural-language GUI copilot in web apps.
+category: development
+tags:
+- nousresearch
+- web
+- javascript
+- agent
+- browser
+- gui
+- alibaba
+- embed
+- copilot
+- saas
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/web-development/page-agent;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

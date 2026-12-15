@@ -1,0 +1,20 @@
+id: hermes-agentmail
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/email/agentmail
+ref: main
+skill: agentmail
+title: AgentMail Skill
+summary: Use when an agent needs AgentMail CLI email inboxes.
+category: productivity
+tags:
+- nousresearch
+- email
+- cli
+- agentmail
+- communication
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/email/agentmail; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

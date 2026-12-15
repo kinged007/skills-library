@@ -1,0 +1,26 @@
+id: hermes-telephony
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/telephony
+ref: main
+skill: telephony
+title: "Telephony \u2014 Numbers, Calls, and Texts without Core Tool Changes"
+summary: Provision Twilio numbers, SMS/MMS, and AI outbound calls.
+category: productivity
+tags:
+- nousresearch
+- telephony
+- phone
+- sms
+- mms
+- voice
+- twilio
+- bland-ai
+- vapi
+- calling
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/telephony;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

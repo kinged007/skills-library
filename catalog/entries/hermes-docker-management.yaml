@@ -1,0 +1,26 @@
+id: hermes-docker-management
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/devops/docker-management
+ref: main
+skill: docker-management
+title: Docker Management
+summary: Manage Docker containers, images, volumes, and Compose.
+category: devops
+tags:
+- nousresearch
+- docker
+- containers
+- devops
+- infrastructure
+- compose
+- images
+- volumes
+- networks
+- debugging
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/devops/docker-management;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

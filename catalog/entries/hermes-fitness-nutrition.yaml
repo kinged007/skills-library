@@ -1,0 +1,24 @@
+id: hermes-fitness-nutrition
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/health/fitness-nutrition
+ref: main
+skill: fitness-nutrition
+title: Fitness & Nutrition
+summary: Workout planning, macros, and body metrics via wger/USDA.
+category: other
+tags:
+- nousresearch
+- health
+- fitness
+- nutrition
+- gym
+- workout
+- diet
+- exercise
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/health/fitness-nutrition;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

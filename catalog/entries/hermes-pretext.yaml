@@ -1,0 +1,24 @@
+id: hermes-pretext
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/pretext
+ref: main
+skill: pretext
+title: Pretext Creative Demos
+summary: Build creative browser demos with DOM-free text layout.
+category: design
+tags:
+- nousresearch
+- creative-coding
+- typography
+- pretext
+- ascii-art
+- canvas
+- generative
+- text-layout
+- kinetic-typography
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/pretext; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

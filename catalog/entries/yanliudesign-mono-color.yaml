@@ -1,0 +1,24 @@
+id: yanliudesign-mono-color
+type: external
+source: yanliudesign/mono-color-skill
+path: .
+ref: main
+skill: mono-color
+title: Mono-Color Editorial Print Skill
+summary: Generate one- or two-ink editorial print poster images.
+category: design
+tags:
+- yanliudesign
+- design
+- poster
+- print
+- duotone
+- risograph
+- editorial
+- image-generation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to yanliudesign/mono-color-skill (via hermes-agent optional-skills/creative/mono-color);
+  installs from upstream via npx skills add yanliudesign/mono-color-skill --skill
+  mono-color. NOT REVIEWED: score 3 is a neutral placeholder.'

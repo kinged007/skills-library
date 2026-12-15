@@ -1,0 +1,23 @@
+id: hermes-code-wiki
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/software-development/code-wiki
+ref: main
+skill: code-wiki
+title: Code Wiki Skill
+summary: Generate wiki docs + Mermaid diagrams for any codebase.
+category: development
+tags:
+- nousresearch
+- documentation
+- mermaid
+- architecture
+- diagrams
+- wiki
+- code-analysis
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/software-development/code-wiki;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

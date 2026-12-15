@@ -1,0 +1,21 @@
+id: jimliu-baoyu-comic
+type: external
+source: JimLiu/baoyu-skills
+path: baoyu-comic
+ref: main
+skill: baoyu-comic
+title: Knowledge Comic Creator
+summary: "Knowledge comics (\u77E5\u8BC6\u6F2B\u753B): educational, biography, tutorial."
+category: design
+tags:
+- jimliu
+- comic
+- knowledge-comic
+- creative
+- image-generation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to JimLiu/baoyu-skills (via hermes-agent optional-skills/creative/baoyu-comic);
+  installs from upstream via npx skills add JimLiu/baoyu-skills --skill baoyu-comic.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

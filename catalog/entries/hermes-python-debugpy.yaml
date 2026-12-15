@@ -1,0 +1,24 @@
+id: hermes-python-debugpy
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/software-development/python-debugpy
+ref: main
+skill: python-debugpy
+title: Python Debugger (pdb + debugpy)
+summary: 'Debug Python: pdb REPL + debugpy remote (DAP).'
+category: development
+tags:
+- nousresearch
+- debugging
+- python
+- pdb
+- debugpy
+- breakpoints
+- dap
+- post-mortem
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/software-development/python-debugpy;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

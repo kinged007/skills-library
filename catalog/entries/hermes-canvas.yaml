@@ -1,0 +1,22 @@
+id: hermes-canvas
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/canvas
+ref: main
+skill: canvas
+title: "Canvas LMS \u2014 Course & Assignment Access"
+summary: Fetch Canvas LMS courses and assignments via API token.
+category: productivity
+tags:
+- nousresearch
+- canvas
+- lms
+- education
+- courses
+- assignments
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/canvas;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

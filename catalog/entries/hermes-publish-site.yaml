@@ -1,0 +1,26 @@
+id: hermes-publish-site
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/web-development/publish-site
+ref: main
+skill: publish-site
+title: Publish Site
+summary: Versioned site deploys to GitHub/Cloudflare/Netlify Pages.
+category: development
+tags:
+- nousresearch
+- publish
+- deploy
+- hosting
+- github-pages
+- cloudflare-pages
+- netlify
+- static-site
+- versioning
+- rollback
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/web-development/publish-site;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

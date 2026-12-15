@@ -1,0 +1,22 @@
+id: anthropics-pptx-author
+type: external
+source: anthropics/financial-services
+path: plugins/agent-plugins/pitch-agent/skills/pptx-author
+ref: main
+skill: pptx-author
+title: pptx-author
+summary: Build PowerPoint decks headless with python-pptx.
+category: finance
+tags:
+- anthropics
+- powerpoint
+- pptx
+- python-pptx
+- presentation
+- finance
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/pptx-author);
+  installs from upstream via npx skills add anthropics/financial-services --skill
+  pptx-author. NOT REVIEWED: score 3 is a neutral placeholder.'

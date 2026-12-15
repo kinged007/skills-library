@@ -1,0 +1,26 @@
+id: hermes-unsloth
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/training/unsloth
+ref: main
+skill: unsloth
+title: Unsloth Skill
+summary: 'Unsloth: 2-5x faster LoRA/QLoRA fine-tuning, less VRAM.'
+category: ai-ml
+tags:
+- nousresearch
+- fine-tuning
+- unsloth
+- fast-training
+- lora
+- qlora
+- memory-efficient
+- optimization
+- llama
+- mistral
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/training/unsloth;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

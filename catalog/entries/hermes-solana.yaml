@@ -1,0 +1,24 @@
+id: hermes-solana
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/blockchain/solana
+ref: main
+skill: solana
+title: Solana Blockchain Skill
+summary: Query Solana wallets, tokens, txs, and NFTs in USD.
+category: devops
+tags:
+- nousresearch
+- solana
+- blockchain
+- crypto
+- web3
+- rpc
+- defi
+- nft
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/blockchain/solana;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

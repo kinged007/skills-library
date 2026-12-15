@@ -1,0 +1,22 @@
+id: hermes-modal
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/modal
+ref: main
+skill: modal
+title: Modal Serverless GPU
+summary: Serverless GPU cloud for ML jobs and model APIs.
+category: ai-ml
+tags:
+- nousresearch
+- infrastructure
+- serverless
+- gpu
+- cloud
+- deployment
+- modal
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/modal; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

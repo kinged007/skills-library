@@ -1,0 +1,25 @@
+id: hermes-peft
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/peft
+ref: main
+skill: peft
+title: PEFT (Parameter-Efficient Fine-Tuning)
+summary: Fine-tune large LLMs with LoRA on limited GPU memory.
+category: ai-ml
+tags:
+- nousresearch
+- fine-tuning
+- peft
+- lora
+- qlora
+- parameter-efficient
+- adapters
+- low-rank
+- memory-optimization
+- multi-adapter
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/peft; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

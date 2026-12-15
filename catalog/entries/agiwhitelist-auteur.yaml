@@ -1,0 +1,23 @@
+id: agiwhitelist-auteur
+type: external
+source: agiwhitelist/auteur
+path: .
+ref: main
+skill: auteur
+title: Auteur Skill
+summary: Design and build cinematic, award-level web pages.
+category: design
+tags:
+- agiwhitelist
+- web-design
+- cinematic
+- scroll-animation
+- design-system
+- anti-slop
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to agiwhitelist/auteur (via hermes-agent optional-skills/creative/auteur);
+  installs from upstream via npx skills add agiwhitelist/auteur --skill auteur. NOT
+  REVIEWED: score 3 is a neutral placeholder.'

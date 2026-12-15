@@ -1,0 +1,23 @@
+id: hermes-pinggy-tunnel
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/devops/pinggy-tunnel
+ref: main
+skill: pinggy-tunnel
+title: Pinggy Tunnel Skill
+summary: Zero-install localhost tunnels over SSH via Pinggy.
+category: devops
+tags:
+- nousresearch
+- pinggy
+- tunnel
+- networking
+- ssh
+- webhook
+- localhost
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/devops/pinggy-tunnel;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

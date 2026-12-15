@@ -1,0 +1,23 @@
+id: hermes-inspecting-hermes-desktop-dom
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/software-development/inspecting-hermes-desktop-dom
+ref: main
+skill: inspecting-hermes-desktop-dom
+title: Inspecting the live Hermes desktop DOM
+summary: Read the live Hermes desktop DOM/CSS over CDP.
+category: development
+tags:
+- nousresearch
+- desktop
+- electron
+- cdp
+- dom
+- ui-verification
+- self-inspection
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/software-development/inspecting-hermes-desktop-dom;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

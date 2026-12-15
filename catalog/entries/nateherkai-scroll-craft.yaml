@@ -1,0 +1,23 @@
+id: nateherkai-scroll-craft
+type: external
+source: nateherkai/scroll-craft
+path: plugins/nateherk-design/skills/scroll-craft
+ref: main
+skill: scroll-craft
+title: scrollcraft
+summary: Premium scroll-driven landing pages; scroll = timeline.
+category: development
+tags:
+- nateherkai
+- web-development
+- landing-page
+- scrollytelling
+- animation
+- design
+- frontend
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to nateherkai/scroll-craft (via hermes-agent optional-skills/web-development/scrollcraft);
+  installs from upstream via npx skills add nateherkai/scroll-craft --skill scroll-craft.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

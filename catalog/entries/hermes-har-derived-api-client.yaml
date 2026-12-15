@@ -1,0 +1,22 @@
+id: hermes-har-derived-api-client
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/web-development/har-derived-api-client
+ref: main
+skill: har-derived-api-client
+title: HAR-Derived API Client
+summary: Record a site's XHR into a HAR, derive an HTTP client.
+category: development
+tags:
+- nousresearch
+- browser
+- har
+- api
+- reverse-engineering
+- playwright
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/web-development/har-derived-api-client;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

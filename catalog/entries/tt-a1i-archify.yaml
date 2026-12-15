@@ -1,0 +1,26 @@
+id: tt-a1i-archify
+type: external
+source: tt-a1i/archify
+path: archify
+ref: main
+skill: archify
+title: Archify (upstream-maintained)
+summary: Validated interactive HTML diagrams, upstream-maintained.
+category: design
+tags:
+- tt-a1i
+- diagram
+- architecture
+- workflow
+- sequence
+- dataflow
+- state-machine
+- mermaid
+- html
+- svg
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to tt-a1i/archify (via hermes-agent optional-skills/creative/archify);
+  installs from upstream via npx skills add tt-a1i/archify --skill archify. NOT REVIEWED:
+  score 3 is a neutral placeholder.'

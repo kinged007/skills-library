@@ -1,0 +1,23 @@
+id: pbakaus-impeccable
+type: external
+source: pbakaus/impeccable
+path: .hermes/skills/impeccable
+ref: main
+skill: impeccable
+title: Impeccable (upstream-maintained)
+summary: Frontend design guidance, upstream-maintained (impeccable).
+category: design
+tags:
+- pbakaus
+- design
+- frontend
+- ui
+- ux
+- web-design
+- anti-slop
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to pbakaus/impeccable (via hermes-agent optional-skills/creative/impeccable);
+  installs from upstream via npx skills add pbakaus/impeccable --skill impeccable.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

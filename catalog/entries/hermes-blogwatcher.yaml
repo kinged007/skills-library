@@ -1,0 +1,21 @@
+id: hermes-blogwatcher
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/blogwatcher
+ref: main
+skill: blogwatcher
+title: Blogwatcher
+summary: Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.
+category: data
+tags:
+- nousresearch
+- rss
+- blogs
+- feed-reader
+- monitoring
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/blogwatcher;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

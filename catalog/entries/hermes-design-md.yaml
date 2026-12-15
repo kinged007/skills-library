@@ -1,0 +1,26 @@
+id: hermes-design-md
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/design-md
+ref: main
+skill: design-md
+title: DESIGN.md Skill
+summary: Author/validate/export Google's DESIGN.md token spec files.
+category: design
+tags:
+- nousresearch
+- design
+- design-system
+- tokens
+- ui
+- accessibility
+- wcag
+- tailwind
+- dtcg
+- google
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/design-md;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

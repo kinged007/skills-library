@@ -1,0 +1,22 @@
+id: hermes-segment-anything-model
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/models/segment-anything-model
+ref: main
+skill: segment-anything-model
+title: Segment Anything Model (SAM)
+summary: 'SAM: zero-shot image segmentation via points, boxes, masks.'
+category: ai-ml
+tags:
+- nousresearch
+- multimodal
+- image-segmentation
+- computer-vision
+- sam
+- zero-shot
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/models/segment-anything-model;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

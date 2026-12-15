@@ -1,0 +1,21 @@
+id: hermes-saelens
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/saelens
+ref: main
+skill: saelens
+title: 'SAELens: Sparse Autoencoders for Mechanistic Interpretability'
+summary: Train sparse autoencoders to interpret model features.
+category: ai-ml
+tags:
+- nousresearch
+- sparse-autoencoders
+- sae
+- mechanistic-interpretability
+- feature-discovery
+- superposition
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/saelens; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

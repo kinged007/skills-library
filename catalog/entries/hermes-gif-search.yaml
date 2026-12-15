@@ -1,0 +1,21 @@
+id: hermes-gif-search
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/media/gif-search
+ref: main
+skill: gif-search
+title: GIF Search (Tenor API)
+summary: Search/download GIFs from Tenor via curl + jq.
+category: design
+tags:
+- nousresearch
+- gif
+- media
+- search
+- tenor
+- api
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/media/gif-search; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

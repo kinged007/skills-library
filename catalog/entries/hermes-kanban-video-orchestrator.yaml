@@ -1,0 +1,22 @@
+id: hermes-kanban-video-orchestrator
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/kanban-video-orchestrator
+ref: main
+skill: kanban-video-orchestrator
+title: Kanban Video Orchestrator
+summary: Plan and run multi-agent video production pipelines.
+category: design
+tags:
+- nousresearch
+- video
+- kanban
+- multi-agent
+- orchestration
+- production-pipeline
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/kanban-video-orchestrator;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

@@ -1,0 +1,21 @@
+id: hermes-stocks
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/finance/stocks
+ref: main
+skill: stocks
+title: Stocks Skill
+summary: Stock quotes, history, search, compare, crypto via Yahoo.
+category: finance
+tags:
+- nousresearch
+- stocks
+- finance
+- market
+- crypto
+- investing
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/finance/stocks; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

@@ -1,0 +1,25 @@
+id: hermes-evm
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/blockchain/evm
+ref: main
+skill: evm
+title: EVM Blockchain Skill
+summary: 'Read-only EVM client: wallets, tokens, gas across 8 chains.'
+category: devops
+tags:
+- nousresearch
+- evm
+- ethereum
+- bnb
+- bsc
+- base
+- arbitrum
+- polygon
+- optimism
+- avalanche
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/blockchain/evm; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

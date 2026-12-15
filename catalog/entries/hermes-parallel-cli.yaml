@@ -1,0 +1,23 @@
+id: hermes-parallel-cli
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/parallel-cli
+ref: main
+skill: parallel-cli
+title: Parallel CLI
+summary: Agent-native web search, deep research, and enrichment.
+category: data
+tags:
+- nousresearch
+- research
+- web
+- search
+- deep-research
+- enrichment
+- cli
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/parallel-cli;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

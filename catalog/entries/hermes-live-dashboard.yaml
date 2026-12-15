@@ -1,0 +1,22 @@
+id: hermes-live-dashboard
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/live-dashboard
+ref: main
+skill: live-dashboard
+title: Live Dashboard
+summary: Build self-updating dashboards from live sources.
+category: productivity
+tags:
+- nousresearch
+- dashboards
+- monitoring
+- status
+- automation
+- reporting
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/live-dashboard;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

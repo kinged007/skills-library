@@ -1,0 +1,23 @@
+id: hermes-grok
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/autonomous-ai-agents/grok
+ref: main
+skill: grok
+title: "Grok Build CLI \u2014 Hermes Orchestration Guide"
+summary: Delegate coding to xAI Grok Build CLI (features, PRs).
+category: ai-ml
+tags:
+- nousresearch
+- coding-agent
+- grok
+- xai
+- code-review
+- refactoring
+- automation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/grok;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

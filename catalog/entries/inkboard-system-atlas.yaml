@@ -1,0 +1,21 @@
+id: inkboard-system-atlas
+type: external
+source: inkboard/system-atlas
+path: skills/system-atlas
+ref: main
+skill: system-atlas
+title: System Atlas Skill
+summary: Build explorable isometric architecture atlases as HTML.
+category: design
+tags:
+- inkboard
+- architecture
+- diagrams
+- isometric
+- documentation
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to inkboard/system-atlas (via hermes-agent optional-skills/creative/system-atlas);
+  installs from upstream via npx skills add inkboard/system-atlas --skill system-atlas.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

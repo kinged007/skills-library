@@ -1,0 +1,21 @@
+id: hermes-meme-generation
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/meme-generation
+ref: main
+skill: meme-generation
+title: Meme Generation
+summary: Create meme PNGs from templates with Pillow text overlay.
+category: design
+tags:
+- nousresearch
+- creative
+- memes
+- humor
+- images
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/meme-generation;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

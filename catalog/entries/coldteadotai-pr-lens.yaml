@@ -1,0 +1,21 @@
+id: coldteadotai-pr-lens
+type: external
+source: coldteadotai/pr-lens
+path: packages/agent-skill
+ref: main
+skill: pr-lens
+title: PR Lens Skill
+summary: Draw code changes as animated architecture/data-flow SVGs.
+category: development
+tags:
+- coldteadotai
+- diagrams
+- pull-requests
+- code-review
+- svg
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to coldteadotai/pr-lens (via hermes-agent optional-skills/software-development/pr-lens);
+  installs from upstream via npx skills add coldteadotai/pr-lens --skill pr-lens.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

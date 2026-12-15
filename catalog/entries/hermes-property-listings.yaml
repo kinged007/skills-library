@@ -1,0 +1,23 @@
+id: hermes-property-listings
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/property-listings
+ref: main
+skill: property-listings
+title: Property Listings Skill
+summary: Present property and rental listings as desktop cards.
+category: productivity
+tags:
+- nousresearch
+- property
+- rental
+- real-estate
+- listings
+- desktop
+- cards
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/property-listings;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

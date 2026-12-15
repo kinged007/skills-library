@@ -1,0 +1,26 @@
+id: hermes-evaluating-llms-harness
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/evaluation/evaluating-llms-harness
+ref: main
+skill: evaluating-llms-harness
+title: lm-evaluation-harness - LLM Benchmarking
+summary: 'lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).'
+category: ai-ml
+tags:
+- nousresearch
+- evaluation
+- lm-evaluation-harness
+- benchmarking
+- mmlu
+- humaneval
+- gsm8k
+- eleutherai
+- model-quality
+- academic-benchmarks
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/evaluation/evaluating-llms-harness;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

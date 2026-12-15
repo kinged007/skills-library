@@ -1,0 +1,26 @@
+id: hermes-here-now
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/here-now
+ref: main
+skill: here-now
+title: here.now
+summary: Publish sites to {slug}.here.now and store files in Drives.
+category: productivity
+tags:
+- nousresearch
+- here-now
+- herenow
+- publish
+- deploy
+- hosting
+- static-site
+- web
+- share
+- url
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/here-now;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

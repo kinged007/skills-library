@@ -1,0 +1,21 @@
+id: hermes-oss-forensics
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/security/oss-forensics
+ref: main
+skill: oss-forensics
+title: OSS Security Forensics Skill
+summary: 'GitHub supply-chain forensics: recovery, IOCs, reporting.'
+category: development
+tags:
+- nousresearch
+- security
+- forensics
+- github
+- supply-chain
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/security/oss-forensics;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

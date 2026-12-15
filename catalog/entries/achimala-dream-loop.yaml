@@ -1,0 +1,24 @@
+id: achimala-dream-loop
+type: external
+source: achimala/dream-loop
+path: .
+ref: main
+skill: dream-loop
+title: Dream Loop Skill
+summary: Build stunning 3D scenes via a concept-art fidelity loop.
+category: design
+tags:
+- achimala
+- 3d
+- games
+- webgl
+- threejs
+- image-generation
+- visual-fidelity
+- creative
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to achimala/dream-loop (via hermes-agent optional-skills/creative/dream-loop);
+  installs from upstream via npx skills add achimala/dream-loop --skill dream-loop.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

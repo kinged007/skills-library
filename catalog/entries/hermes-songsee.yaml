@@ -1,0 +1,21 @@
+id: hermes-songsee
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/media/songsee
+ref: main
+skill: songsee
+title: songsee
+summary: Audio spectrograms/features (mel, chroma, MFCC) via CLI.
+category: design
+tags:
+- nousresearch
+- audio
+- visualization
+- spectrogram
+- music
+- analysis
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/media/songsee; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

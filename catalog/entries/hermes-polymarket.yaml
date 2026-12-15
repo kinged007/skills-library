@@ -1,0 +1,18 @@
+id: hermes-polymarket
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/finance/polymarket
+ref: main
+skill: polymarket
+title: "Polymarket \u2014 Prediction Market Data"
+summary: 'Query Polymarket: markets, prices, orderbooks, history.'
+category: finance
+tags:
+- nousresearch
+- finance
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/finance/polymarket;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

@@ -1,0 +1,26 @@
+id: hermes-serving-llms-vllm
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/inference/serving-llms-vllm
+ref: main
+skill: serving-llms-vllm
+title: vLLM - High-Performance LLM Serving
+summary: 'vLLM: high-throughput LLM serving, OpenAI API, quantization.'
+category: ai-ml
+tags:
+- nousresearch
+- vllm
+- inference-serving
+- pagedattention
+- continuous-batching
+- high-throughput
+- production
+- openai-api
+- quantization
+- tensor-parallelism
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/inference/serving-llms-vllm;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

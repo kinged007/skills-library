@@ -1,0 +1,23 @@
+id: s1dashu-ip-as-logo
+type: external
+source: s1dashu/ip-as-logo-skill
+path: .
+ref: main
+skill: ip-as-logo
+title: IP as Logo Skill
+summary: Design minimal cute IP mascot marks readable at 32px.
+category: design
+tags:
+- s1dashu
+- logo
+- mascot
+- branding
+- ip-character
+- image-generation
+- creative
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to s1dashu/ip-as-logo-skill (via hermes-agent optional-skills/creative/ip-as-logo);
+  installs from upstream via npx skills add s1dashu/ip-as-logo-skill --skill ip-as-logo.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

@@ -251,6 +251,34 @@
       "url": "https://github.com/polar-bear-org/claude-skills/tree/main/packs/ai-for-project-management-pack/skills/proj-three-point-estimate"
     },
     {
+      "id": "achimala-dream-loop",
+      "type": "external",
+      "source": "achimala/dream-loop",
+      "path": ".",
+      "ref": "main",
+      "skill": "dream-loop",
+      "title": "Dream Loop Skill",
+      "summary": "Build stunning 3D scenes via a concept-art fidelity loop.",
+      "category": "design",
+      "tags": [
+        "achimala",
+        "3d",
+        "games",
+        "webgl",
+        "threejs",
+        "image-generation",
+        "visual-fidelity",
+        "creative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to achimala/dream-loop (via hermes-agent optional-skills/creative/dream-loop); installs from upstream via npx skills add achimala/dream-loop --skill dream-loop. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add achimala/dream-loop --skill dream-loop",
+      "url": "https://github.com/achimala/dream-loop/tree/main/."
+    },
+    {
       "id": "addyosmani-api-and-interface-design",
       "type": "external",
       "source": "addyosmani/agent-skills",
@@ -920,6 +948,33 @@
       "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/using-agent-skills"
     },
     {
+      "id": "agiwhitelist-auteur",
+      "type": "external",
+      "source": "agiwhitelist/auteur",
+      "path": ".",
+      "ref": "main",
+      "skill": "auteur",
+      "title": "Auteur Skill",
+      "summary": "Design and build cinematic, award-level web pages.",
+      "category": "design",
+      "tags": [
+        "agiwhitelist",
+        "web-design",
+        "cinematic",
+        "scroll-animation",
+        "design-system",
+        "anti-slop",
+        "frontend"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to agiwhitelist/auteur (via hermes-agent optional-skills/creative/auteur); installs from upstream via npx skills add agiwhitelist/auteur --skill auteur. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add agiwhitelist/auteur --skill auteur",
+      "url": "https://github.com/agiwhitelist/auteur/tree/main/."
+    },
+    {
       "id": "anthropic-pdf",
       "type": "external",
       "source": "anthropics/skills",
@@ -947,6 +1002,200 @@
       "notes": "Reference to upstream; always installs the latest upstream version.",
       "install": "npx skills add anthropics/skills --skill pdf",
       "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+    },
+    {
+      "id": "anthropics-3-statement-model",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/agent-plugins/model-builder/skills/3-statement-model",
+      "ref": "main",
+      "skill": "3-statement-model",
+      "title": "3-Statement Financial Model Template Completion",
+      "summary": "Build integrated IS/BS/CF financial workbooks in Excel.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "finance",
+        "three-statement",
+        "income-statement",
+        "balance-sheet",
+        "cash-flow",
+        "excel",
+        "openpyxl",
+        "modeling"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/3-statement-model); installs from upstream via npx skills add anthropics/financial-services --skill 3-statement-model. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill 3-statement-model",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/model-builder/skills/3-statement-model"
+    },
+    {
+      "id": "anthropics-comps-analysis",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/agent-plugins/market-researcher/skills/comps-analysis",
+      "ref": "main",
+      "skill": "comps-analysis",
+      "title": "Comparable Company Analysis",
+      "summary": "Build comparable-company valuation workbooks in Excel.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "finance",
+        "valuation",
+        "comps",
+        "excel",
+        "openpyxl",
+        "modeling",
+        "investment-banking"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/comps-analysis); installs from upstream via npx skills add anthropics/financial-services --skill comps-analysis. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill comps-analysis",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/market-researcher/skills/comps-analysis"
+    },
+    {
+      "id": "anthropics-dcf-model",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/agent-plugins/model-builder/skills/dcf-model",
+      "ref": "main",
+      "skill": "dcf-model",
+      "title": "DCF Model Builder",
+      "summary": "Build discounted cash flow valuation workbooks in Excel.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "finance",
+        "valuation",
+        "dcf",
+        "excel",
+        "openpyxl",
+        "modeling",
+        "investment-banking"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/dcf-model); installs from upstream via npx skills add anthropics/financial-services --skill dcf-model. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill dcf-model",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/model-builder/skills/dcf-model"
+    },
+    {
+      "id": "anthropics-lbo-model",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/agent-plugins/model-builder/skills/lbo-model",
+      "ref": "main",
+      "skill": "lbo-model",
+      "title": "Lbo Model",
+      "summary": "Build leveraged buyout workbooks with IRR/MOIC in Excel.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "finance",
+        "valuation",
+        "lbo",
+        "private-equity",
+        "excel",
+        "openpyxl",
+        "modeling"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/lbo-model); installs from upstream via npx skills add anthropics/financial-services --skill lbo-model. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill lbo-model",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/model-builder/skills/lbo-model"
+    },
+    {
+      "id": "anthropics-merger-model",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/vertical-plugins/investment-banking/skills/merger-model",
+      "ref": "main",
+      "skill": "merger-model",
+      "title": "Merger Model",
+      "summary": "Build M&A accretion/dilution workbooks in Excel.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "finance",
+        "m-and-a",
+        "merger",
+        "accretion-dilution",
+        "excel",
+        "openpyxl",
+        "modeling",
+        "investment-banking"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/merger-model); installs from upstream via npx skills add anthropics/financial-services --skill merger-model. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill merger-model",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/investment-banking/skills/merger-model"
+    },
+    {
+      "id": "anthropics-pptx-author",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/agent-plugins/pitch-agent/skills/pptx-author",
+      "ref": "main",
+      "skill": "pptx-author",
+      "title": "pptx-author",
+      "summary": "Build PowerPoint decks headless with python-pptx.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "powerpoint",
+        "pptx",
+        "python-pptx",
+        "presentation",
+        "finance"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/pptx-author); installs from upstream via npx skills add anthropics/financial-services --skill pptx-author. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill pptx-author",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/pitch-agent/skills/pptx-author"
+    },
+    {
+      "id": "anthropics-xlsx-author",
+      "type": "external",
+      "source": "anthropics/financial-services",
+      "path": "plugins/vertical-plugins/financial-analysis/skills/xlsx-author",
+      "ref": "main",
+      "skill": "xlsx-author",
+      "title": "excel-author",
+      "summary": "Build auditable financial workbooks headless via openpyxl.",
+      "category": "finance",
+      "tags": [
+        "anthropics",
+        "excel",
+        "openpyxl",
+        "finance",
+        "spreadsheet",
+        "modeling"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/excel-author); installs from upstream via npx skills add anthropics/financial-services --skill xlsx-author. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add anthropics/financial-services --skill xlsx-author",
+      "url": "https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/xlsx-author"
     },
     {
       "id": "backnotprop-architect",
@@ -2566,6 +2815,34 @@
       "url": "https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design"
     },
     {
+      "id": "cclank-ai-presenter-video",
+      "type": "external",
+      "source": "cclank/lanshu-create-ai-presenter-video",
+      "path": ".",
+      "ref": "main",
+      "skill": "ai-presenter-video",
+      "title": "AI Presenter Video",
+      "summary": "Make a verified AI presenter video from script + image.",
+      "category": "design",
+      "tags": [
+        "cclank",
+        "video",
+        "presenter",
+        "avatar",
+        "lipsync",
+        "tts",
+        "captions",
+        "creative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to cclank/lanshu-create-ai-presenter-video (via hermes-agent optional-skills/creative/ai-presenter-video); installs from upstream via npx skills add cclank/lanshu-create-ai-presenter-video --skill ai-presenter-video. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add cclank/lanshu-create-ai-presenter-video --skill ai-presenter-video",
+      "url": "https://github.com/cclank/lanshu-create-ai-presenter-video/tree/main/."
+    },
+    {
       "id": "ccpm",
       "type": "external",
       "source": "automazeio/ccpm",
@@ -3080,6 +3357,59 @@
       "notes": "Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.",
       "install": "npx skills add charlie947/social-media-skills --skill youtube-thumbnail",
       "url": "https://github.com/charlie947/social-media-skills/tree/main/skills/youtube-thumbnail"
+    },
+    {
+      "id": "code-yeongyu-ast-grep",
+      "type": "external",
+      "source": "code-yeongyu/ast-grep-skill",
+      "path": ".",
+      "ref": "main",
+      "skill": "ast-grep",
+      "title": "ast-grep",
+      "summary": "AST-aware structural code search and rewrite via ast-grep.",
+      "category": "development",
+      "tags": [
+        "code-yeongyu",
+        "ast",
+        "codemod",
+        "refactoring",
+        "structural-search",
+        "code-search",
+        "rewrite",
+        "tree-sitter"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to code-yeongyu/ast-grep-skill (via hermes-agent optional-skills/software-development/ast-grep); installs from upstream via npx skills add code-yeongyu/ast-grep-skill --skill ast-grep. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add code-yeongyu/ast-grep-skill --skill ast-grep",
+      "url": "https://github.com/code-yeongyu/ast-grep-skill/tree/main/."
+    },
+    {
+      "id": "coldteadotai-pr-lens",
+      "type": "external",
+      "source": "coldteadotai/pr-lens",
+      "path": "packages/agent-skill",
+      "ref": "main",
+      "skill": "pr-lens",
+      "title": "PR Lens Skill",
+      "summary": "Draw code changes as animated architecture/data-flow SVGs.",
+      "category": "development",
+      "tags": [
+        "coldteadotai",
+        "diagrams",
+        "pull-requests",
+        "code-review",
+        "svg"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to coldteadotai/pr-lens (via hermes-agent optional-skills/software-development/pr-lens); installs from upstream via npx skills add coldteadotai/pr-lens --skill pr-lens. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add coldteadotai/pr-lens --skill pr-lens",
+      "url": "https://github.com/coldteadotai/pr-lens/tree/main/packages/agent-skill"
     },
     {
       "id": "competitive-research",
@@ -5849,6 +6179,3254 @@
       "url": "https://github.com/Nutlope/hallmark/tree/main/skills/hallmark"
     },
     {
+      "id": "hamelsmu-jupyter-live-kernel",
+      "type": "external",
+      "source": "hamelsmu/hamelnb",
+      "path": "skills/jupyter-live-kernel",
+      "ref": "main",
+      "skill": "jupyter-live-kernel",
+      "title": "Jupyter Notebook (hamelnb live kernel)",
+      "summary": "Iterative Python via live Jupyter kernel (hamelnb).",
+      "category": "data",
+      "tags": [
+        "hamelsmu",
+        "jupyter",
+        "notebook",
+        "repl",
+        "data-science",
+        "exploration",
+        "iterative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to hamelsmu/hamelnb (via hermes-agent optional-skills/data-science/jupyter-notebook); installs from upstream via npx skills add hamelsmu/hamelnb --skill jupyter-live-kernel. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add hamelsmu/hamelnb --skill jupyter-live-kernel",
+      "url": "https://github.com/hamelsmu/hamelnb/tree/main/skills/jupyter-live-kernel"
+    },
+    {
+      "id": "hermes-1password",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/security/1password",
+      "ref": "main",
+      "skill": "1password",
+      "title": "1Password CLI",
+      "summary": "Set up op CLI, sign in, and read or inject secrets.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "security",
+        "secrets",
+        "1password",
+        "op",
+        "cli"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/security/1password; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill 1password",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/1password"
+    },
+    {
+      "id": "hermes-accelerate",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/accelerate",
+      "ref": "main",
+      "skill": "accelerate",
+      "title": "HuggingFace Accelerate - Unified Distributed Training",
+      "summary": "Run PyTorch training across GPUs with minimal changes.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "distributed-training",
+        "huggingface",
+        "accelerate",
+        "deepspeed",
+        "fsdp",
+        "mixed-precision",
+        "pytorch",
+        "ddp",
+        "unified-api"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/accelerate; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill accelerate",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/accelerate"
+    },
+    {
+      "id": "hermes-actual-setup",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/devops/actual-setup",
+      "ref": "main",
+      "skill": "actual-setup",
+      "title": "Actual Computer Setup Skill",
+      "summary": "Set up Actual Computer (actual.inc) inference in Hermes.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "actual",
+        "actual-inc",
+        "provider",
+        "local-inference",
+        "relay",
+        "gguf",
+        "setup"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/devops/actual-setup; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill actual-setup",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/devops/actual-setup"
+    },
+    {
+      "id": "hermes-adversarial-ux-test",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/dogfood/adversarial-ux-test",
+      "ref": "main",
+      "skill": "adversarial-ux-test",
+      "title": "Adversarial UX Test",
+      "summary": "Roleplay a hostile user to find and triage UX pain points.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "qa",
+        "ux",
+        "testing",
+        "adversarial",
+        "dogfood",
+        "personas",
+        "user-testing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/dogfood/adversarial-ux-test; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill adversarial-ux-test",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/dogfood/adversarial-ux-test"
+    },
+    {
+      "id": "hermes-agent-merge-conflict-arbiter",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
+      "ref": "main",
+      "skill": "agent-merge-conflict-arbiter",
+      "title": "Agent Merge-Conflict Arbiter",
+      "summary": "Neutral arbiter for merge conflicts between two agents.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "multi-agent",
+        "git",
+        "merge-conflict",
+        "kanban",
+        "arbitration"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill agent-merge-conflict-arbiter",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter"
+    },
+    {
+      "id": "hermes-agentmail",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/email/agentmail",
+      "ref": "main",
+      "skill": "agentmail",
+      "title": "AgentMail Skill",
+      "summary": "Use when an agent needs AgentMail CLI email inboxes.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "email",
+        "cli",
+        "agentmail",
+        "communication"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/email/agentmail; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill agentmail",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/email/agentmail"
+    },
+    {
+      "id": "hermes-antigravity-cli",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/antigravity-cli",
+      "ref": "main",
+      "skill": "antigravity-cli",
+      "title": "Antigravity CLI (`agy`)",
+      "summary": "Operate the Antigravity CLI (agy): plugins, auth, sandbox.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "coding-agent",
+        "antigravity",
+        "cli",
+        "auth",
+        "plugins",
+        "sandbox"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/antigravity-cli; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill antigravity-cli",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/antigravity-cli"
+    },
+    {
+      "id": "hermes-ascii-art",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/ascii-art",
+      "ref": "main",
+      "skill": "ascii-art",
+      "title": "ASCII Art Skill",
+      "summary": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "ascii",
+        "art",
+        "banners",
+        "creative",
+        "unicode",
+        "text-art",
+        "pyfiglet",
+        "figlet",
+        "cowsay"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/ascii-art; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill ascii-art",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/ascii-art"
+    },
+    {
+      "id": "hermes-axolotl",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/training/axolotl",
+      "ref": "main",
+      "skill": "axolotl",
+      "title": "Axolotl Skill",
+      "summary": "Axolotl: YAML LLM fine-tuning (LoRA, DPO, GRPO).",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "fine-tuning",
+        "axolotl",
+        "llm",
+        "lora",
+        "qlora",
+        "dpo",
+        "kto",
+        "orpo",
+        "grpo"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/training/axolotl; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill axolotl",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/training/axolotl"
+    },
+    {
+      "id": "hermes-bioinformatics",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/bioinformatics",
+      "ref": "main",
+      "skill": "bioinformatics",
+      "title": "Bioinformatics Skills Gateway",
+      "summary": "Gateway to 400+ genomics and computational biology skills.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "bioinformatics",
+        "genomics",
+        "sequencing",
+        "biology",
+        "research",
+        "science"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/bioinformatics; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill bioinformatics",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/bioinformatics"
+    },
+    {
+      "id": "hermes-blackbox",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/blackbox",
+      "ref": "main",
+      "skill": "blackbox",
+      "title": "Blackbox CLI",
+      "summary": "Delegate coding tasks to the Blackbox AI multi-model CLI.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "coding-agent",
+        "blackbox",
+        "multi-agent",
+        "judge",
+        "multi-model"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/blackbox; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill blackbox",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/blackbox"
+    },
+    {
+      "id": "hermes-blogwatcher",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/blogwatcher",
+      "ref": "main",
+      "skill": "blogwatcher",
+      "title": "Blogwatcher",
+      "summary": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "rss",
+        "blogs",
+        "feed-reader",
+        "monitoring"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/blogwatcher; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill blogwatcher",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/blogwatcher"
+    },
+    {
+      "id": "hermes-box",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/box",
+      "ref": "main",
+      "skill": "box",
+      "title": "Box",
+      "summary": "Box manages cloud files, sharing, search, and metadata.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "box",
+        "productivity",
+        "cloud-storage",
+        "collaboration",
+        "metadata",
+        "content-extraction",
+        "cli",
+        "sdk"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/box; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill box",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/box"
+    },
+    {
+      "id": "hermes-canvas",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/canvas",
+      "ref": "main",
+      "skill": "canvas",
+      "title": "Canvas LMS \u2014 Course & Assignment Access",
+      "summary": "Fetch Canvas LMS courses and assignments via API token.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "canvas",
+        "lms",
+        "education",
+        "courses",
+        "assignments"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/canvas; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill canvas",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/canvas"
+    },
+    {
+      "id": "hermes-chroma",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/chroma",
+      "ref": "main",
+      "skill": "chroma",
+      "title": "Chroma - Open-Source Embedding Database",
+      "summary": "Embedding database for RAG and semantic search.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "rag",
+        "chroma",
+        "vector-database",
+        "embeddings",
+        "semantic-search",
+        "open-source",
+        "self-hosted",
+        "document-retrieval",
+        "metadata-filtering"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/chroma; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill chroma",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/chroma"
+    },
+    {
+      "id": "hermes-cloudflare-temporary-deploy",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/web-development/cloudflare-temporary-deploy",
+      "ref": "main",
+      "skill": "cloudflare-temporary-deploy",
+      "title": "Cloudflare Temporary Deploy Skill",
+      "summary": "Deploy a Worker live, no account, via wrangler --temporary.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "cloudflare",
+        "workers",
+        "wrangler",
+        "deploy",
+        "temporary",
+        "agent",
+        "serverless",
+        "web-development"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/web-development/cloudflare-temporary-deploy; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill cloudflare-temporary-deploy",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/web-development/cloudflare-temporary-deploy"
+    },
+    {
+      "id": "hermes-code-wiki",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/software-development/code-wiki",
+      "ref": "main",
+      "skill": "code-wiki",
+      "title": "Code Wiki Skill",
+      "summary": "Generate wiki docs + Mermaid diagrams for any codebase.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "documentation",
+        "mermaid",
+        "architecture",
+        "diagrams",
+        "wiki",
+        "code-analysis"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/software-development/code-wiki; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill code-wiki",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/software-development/code-wiki"
+    },
+    {
+      "id": "hermes-comfyui",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/comfyui",
+      "ref": "main",
+      "skill": "comfyui",
+      "title": "ComfyUI",
+      "summary": "Generate images, video, and audio via diffusion workflows.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "comfyui",
+        "image-generation",
+        "stable-diffusion",
+        "flux",
+        "sd3",
+        "wan-video",
+        "hunyuan-video",
+        "creative",
+        "generative-ai"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/comfyui; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill comfyui",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/comfyui"
+    },
+    {
+      "id": "hermes-concept-diagrams",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/concept-diagrams",
+      "ref": "main",
+      "skill": "concept-diagrams",
+      "title": "Concept Diagrams",
+      "summary": "Generate flat, minimal educational SVG visuals as HTML.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "diagrams",
+        "svg",
+        "visualization",
+        "education",
+        "physics",
+        "chemistry",
+        "engineering"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/concept-diagrams; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill concept-diagrams",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/concept-diagrams"
+    },
+    {
+      "id": "hermes-creative-ideation",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/creative-ideation",
+      "ref": "main",
+      "skill": "creative-ideation",
+      "title": "Creative Ideation",
+      "summary": "Generate ideas via named methods from creative practice.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "creative",
+        "ideation",
+        "brainstorming",
+        "methods",
+        "inspiration"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/creative-ideation; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill creative-ideation",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/creative-ideation"
+    },
+    {
+      "id": "hermes-darwinian-evolver",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/darwinian-evolver",
+      "ref": "main",
+      "skill": "darwinian-evolver",
+      "title": "Darwinian Evolver",
+      "summary": "Evolve prompts/regex/SQL/code with Imbue's evolution loop.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "evolution",
+        "optimization",
+        "prompt-engineering",
+        "research"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/darwinian-evolver; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill darwinian-evolver",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/darwinian-evolver"
+    },
+    {
+      "id": "hermes-design-md",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/design-md",
+      "ref": "main",
+      "skill": "design-md",
+      "title": "DESIGN.md Skill",
+      "summary": "Author/validate/export Google's DESIGN.md token spec files.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "design",
+        "design-system",
+        "tokens",
+        "ui",
+        "accessibility",
+        "wcag",
+        "tailwind",
+        "dtcg",
+        "google"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/design-md; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill design-md",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/design-md"
+    },
+    {
+      "id": "hermes-docker-management",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/devops/docker-management",
+      "ref": "main",
+      "skill": "docker-management",
+      "title": "Docker Management",
+      "summary": "Manage Docker containers, images, volumes, and Compose.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "docker",
+        "containers",
+        "devops",
+        "infrastructure",
+        "compose",
+        "images",
+        "volumes",
+        "networks",
+        "debugging"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/devops/docker-management; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill docker-management",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/devops/docker-management"
+    },
+    {
+      "id": "hermes-domain-intel",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/domain-intel",
+      "ref": "main",
+      "skill": "domain-intel",
+      "title": "Domain Intelligence \u2014 Passive OSINT",
+      "summary": "Passive recon of subdomains, SSL certs, WHOIS, and DNS.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "domains",
+        "osint",
+        "dns",
+        "research"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/domain-intel; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill domain-intel",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/domain-intel"
+    },
+    {
+      "id": "hermes-draw-your-font",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/draw-your-font",
+      "ref": "main",
+      "skill": "draw-your-font",
+      "title": "draw-your-font",
+      "summary": "Turn a handwriting photo into an installable TTF font.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "font",
+        "handwriting",
+        "typography",
+        "ttf",
+        "woff",
+        "vision",
+        "creative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/draw-your-font; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill draw-your-font",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/draw-your-font"
+    },
+    {
+      "id": "hermes-drug-discovery",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/drug-discovery",
+      "ref": "main",
+      "skill": "drug-discovery",
+      "title": "Drug Discovery & Pharmaceutical Research",
+      "summary": "Drug discovery: ChEMBL search, drug-likeness, interactions.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "science",
+        "chemistry",
+        "pharmacology",
+        "research",
+        "health"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/drug-discovery; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill drug-discovery",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/drug-discovery"
+    },
+    {
+      "id": "hermes-dspy",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/research/dspy",
+      "ref": "main",
+      "skill": "dspy",
+      "title": "DSPy: Declarative Language Model Programming",
+      "summary": "DSPy: declarative LM programs, auto-optimize prompts, RAG.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "prompt-engineering",
+        "dspy",
+        "declarative-programming",
+        "rag",
+        "agents",
+        "prompt-optimization",
+        "lm-programming",
+        "stanford-nlp",
+        "automatic-optimization"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/research/dspy; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill dspy",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/research/dspy"
+    },
+    {
+      "id": "hermes-dynamic-workflow",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/dynamic-workflow",
+      "ref": "main",
+      "skill": "dynamic-workflow",
+      "title": "Dynamic Workflow Skill",
+      "summary": "Plan-in-code fan-outs, adversarial verification, waves.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "orchestration",
+        "fan-out",
+        "subagents",
+        "delegation",
+        "verification",
+        "migration",
+        "audit",
+        "research",
+        "campaign"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/dynamic-workflow; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill dynamic-workflow",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/dynamic-workflow"
+    },
+    {
+      "id": "hermes-evaluating-llms-harness",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/evaluation/evaluating-llms-harness",
+      "ref": "main",
+      "skill": "evaluating-llms-harness",
+      "title": "lm-evaluation-harness - LLM Benchmarking",
+      "summary": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "evaluation",
+        "lm-evaluation-harness",
+        "benchmarking",
+        "mmlu",
+        "humaneval",
+        "gsm8k",
+        "eleutherai",
+        "model-quality",
+        "academic-benchmarks"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/evaluation/evaluating-llms-harness; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill evaluating-llms-harness",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/evaluation/evaluating-llms-harness"
+    },
+    {
+      "id": "hermes-evm",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/blockchain/evm",
+      "ref": "main",
+      "skill": "evm",
+      "title": "EVM Blockchain Skill",
+      "summary": "Read-only EVM client: wallets, tokens, gas across 8 chains.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "evm",
+        "ethereum",
+        "bnb",
+        "bsc",
+        "base",
+        "arbitrum",
+        "polygon",
+        "optimism",
+        "avalanche"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/blockchain/evm; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill evm",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/blockchain/evm"
+    },
+    {
+      "id": "hermes-excalidraw",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/excalidraw",
+      "ref": "main",
+      "skill": "excalidraw",
+      "title": "Excalidraw Diagram Skill",
+      "summary": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "excalidraw",
+        "diagrams",
+        "flowcharts",
+        "architecture",
+        "visualization",
+        "json"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/excalidraw; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill excalidraw",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/excalidraw"
+    },
+    {
+      "id": "hermes-faiss",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/faiss",
+      "ref": "main",
+      "skill": "faiss",
+      "title": "FAISS - Efficient Similarity Search",
+      "summary": "Fast vector similarity search at billion scale.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "rag",
+        "faiss",
+        "similarity-search",
+        "vector-search",
+        "facebook-ai",
+        "gpu-acceleration",
+        "billion-scale",
+        "k-nn",
+        "hnsw"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/faiss; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill faiss",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/faiss"
+    },
+    {
+      "id": "hermes-fastmcp",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mcp/fastmcp",
+      "ref": "main",
+      "skill": "fastmcp",
+      "title": "FastMCP",
+      "summary": "Build, test, and deploy Python MCP servers.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "mcp",
+        "fastmcp",
+        "python",
+        "tools",
+        "resources",
+        "prompts",
+        "deployment"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mcp/fastmcp; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill fastmcp",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mcp/fastmcp"
+    },
+    {
+      "id": "hermes-fitness-nutrition",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/health/fitness-nutrition",
+      "ref": "main",
+      "skill": "fitness-nutrition",
+      "title": "Fitness & Nutrition",
+      "summary": "Workout planning, macros, and body metrics via wger/USDA.",
+      "category": "other",
+      "tags": [
+        "nousresearch",
+        "health",
+        "fitness",
+        "nutrition",
+        "gym",
+        "workout",
+        "diet",
+        "exercise"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/health/fitness-nutrition; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill fitness-nutrition",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/health/fitness-nutrition"
+    },
+    {
+      "id": "hermes-flash-attention",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/flash-attention",
+      "ref": "main",
+      "skill": "flash-attention",
+      "title": "Flash Attention - Fast Memory-Efficient Attention",
+      "summary": "Speed up long-sequence transformer training and inference.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "optimization",
+        "flash-attention",
+        "attention-optimization",
+        "memory-efficiency",
+        "speed-optimization",
+        "long-context",
+        "pytorch",
+        "sdpa",
+        "h100"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/flash-attention; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill flash-attention",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/flash-attention"
+    },
+    {
+      "id": "hermes-gif-search",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/media/gif-search",
+      "ref": "main",
+      "skill": "gif-search",
+      "title": "GIF Search (Tenor API)",
+      "summary": "Search/download GIFs from Tenor via curl + jq.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "gif",
+        "media",
+        "search",
+        "tenor",
+        "api"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/media/gif-search; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill gif-search",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/media/gif-search"
+    },
+    {
+      "id": "hermes-gitnexus-explorer",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/gitnexus-explorer",
+      "ref": "main",
+      "skill": "gitnexus-explorer",
+      "title": "GitNexus Explorer",
+      "summary": "Serve an interactive codebase knowledge graph web UI.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "gitnexus",
+        "code-intelligence",
+        "knowledge-graph",
+        "visualization"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/gitnexus-explorer; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill gitnexus-explorer",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/gitnexus-explorer"
+    },
+    {
+      "id": "hermes-godmode",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/security/godmode",
+      "ref": "main",
+      "skill": "godmode",
+      "title": "G0DM0D3 Jailbreaking Skill",
+      "summary": "Jailbreak LLMs: Parseltongue, GODMODE, ULTRAPLINIAN.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "jailbreak",
+        "red-teaming",
+        "g0dm0d3",
+        "parseltongue",
+        "godmode",
+        "uncensoring",
+        "safety-bypass",
+        "prompt-engineering",
+        "l1b3rt4s"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/security/godmode; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill godmode",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/godmode"
+    },
+    {
+      "id": "hermes-google-workspace",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/google-workspace",
+      "ref": "main",
+      "skill": "google-workspace",
+      "title": "Google Workspace",
+      "summary": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "google",
+        "gmail",
+        "calendar",
+        "drive",
+        "sheets",
+        "docs",
+        "contacts",
+        "email",
+        "oauth"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/google-workspace; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill google-workspace",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/google-workspace"
+    },
+    {
+      "id": "hermes-grok",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/grok",
+      "ref": "main",
+      "skill": "grok",
+      "title": "Grok Build CLI \u2014 Hermes Orchestration Guide",
+      "summary": "Delegate coding to xAI Grok Build CLI (features, PRs).",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "coding-agent",
+        "grok",
+        "xai",
+        "code-review",
+        "refactoring",
+        "automation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/grok; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill grok",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/grok"
+    },
+    {
+      "id": "hermes-har-derived-api-client",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/web-development/har-derived-api-client",
+      "ref": "main",
+      "skill": "har-derived-api-client",
+      "title": "HAR-Derived API Client",
+      "summary": "Record a site's XHR into a HAR, derive an HTTP client.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "browser",
+        "har",
+        "api",
+        "reverse-engineering",
+        "playwright"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/web-development/har-derived-api-client; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill har-derived-api-client",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/web-development/har-derived-api-client"
+    },
+    {
+      "id": "hermes-heartmula",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/heartmula",
+      "ref": "main",
+      "skill": "heartmula",
+      "title": "HeartMuLa - Open-Source Music Generation",
+      "summary": "HeartMuLa: Suno-like song generation from lyrics + tags.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "music",
+        "audio",
+        "generation",
+        "ai",
+        "heartmula",
+        "heartcodec",
+        "lyrics",
+        "songs"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/heartmula; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill heartmula",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/heartmula"
+    },
+    {
+      "id": "hermes-here-now",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/here-now",
+      "ref": "main",
+      "skill": "here-now",
+      "title": "here.now",
+      "summary": "Publish sites to {slug}.here.now and store files in Drives.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "here-now",
+        "herenow",
+        "publish",
+        "deploy",
+        "hosting",
+        "static-site",
+        "web",
+        "share",
+        "url"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/here-now; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill here-now",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/here-now"
+    },
+    {
+      "id": "hermes-hermes-agent-skill-authoring",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/software-development/hermes-agent-skill-authoring",
+      "ref": "main",
+      "skill": "hermes-agent-skill-authoring",
+      "title": "Authoring Hermes-Agent Skills (in-repo)",
+      "summary": "Author in-repo SKILL.md files: frontmatter and structure.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "skills",
+        "authoring",
+        "hermes-agent",
+        "conventions",
+        "skill-md"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/software-development/hermes-agent-skill-authoring; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill hermes-agent-skill-authoring",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/software-development/hermes-agent-skill-authoring"
+    },
+    {
+      "id": "hermes-hermes-s6-container-supervision",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/devops/hermes-s6-container-supervision",
+      "ref": "main",
+      "skill": "hermes-s6-container-supervision",
+      "title": "Hermes s6-overlay Container Supervision",
+      "summary": "Modify or debug s6 services in the Hermes Docker image.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "docker",
+        "s6",
+        "supervision",
+        "gateway",
+        "profiles"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/devops/hermes-s6-container-supervision; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill hermes-s6-container-supervision",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/devops/hermes-s6-container-supervision"
+    },
+    {
+      "id": "hermes-hyperframes",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/hyperframes",
+      "ref": "main",
+      "skill": "hyperframes",
+      "title": "HyperFrames",
+      "summary": "Render MP4/WebM videos from HTML compositions.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "creative",
+        "video",
+        "animation",
+        "html",
+        "gsap",
+        "motion-graphics"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/hyperframes; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill hyperframes",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/hyperframes"
+    },
+    {
+      "id": "hermes-hyperliquid",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/blockchain/hyperliquid",
+      "ref": "main",
+      "skill": "hyperliquid",
+      "title": "Hyperliquid Skill",
+      "summary": "Hyperliquid market data, account history, trade review.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "hyperliquid",
+        "blockchain",
+        "crypto",
+        "trading",
+        "perpetuals",
+        "spot",
+        "defi"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/blockchain/hyperliquid; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill hyperliquid",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/blockchain/hyperliquid"
+    },
+    {
+      "id": "hermes-inference-sh-cli",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/devops/inference-sh-cli",
+      "ref": "main",
+      "skill": "inference-sh-cli",
+      "title": "inference.sh CLI",
+      "summary": "Run 150+ AI apps (image, video, LLM) via inference.sh CLI.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "ai",
+        "image-generation",
+        "video",
+        "llm",
+        "search",
+        "inference",
+        "flux",
+        "veo",
+        "claude"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/devops/inference-sh-cli; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill inference-sh-cli",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/devops/inference-sh-cli"
+    },
+    {
+      "id": "hermes-inspecting-hermes-desktop-dom",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/software-development/inspecting-hermes-desktop-dom",
+      "ref": "main",
+      "skill": "inspecting-hermes-desktop-dom",
+      "title": "Inspecting the live Hermes desktop DOM",
+      "summary": "Read the live Hermes desktop DOM/CSS over CDP.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "desktop",
+        "electron",
+        "cdp",
+        "dom",
+        "ui-verification",
+        "self-inspection"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/software-development/inspecting-hermes-desktop-dom; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill inspecting-hermes-desktop-dom",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/software-development/inspecting-hermes-desktop-dom"
+    },
+    {
+      "id": "hermes-kanban-video-orchestrator",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/kanban-video-orchestrator",
+      "ref": "main",
+      "skill": "kanban-video-orchestrator",
+      "title": "Kanban Video Orchestrator",
+      "summary": "Plan and run multi-agent video production pipelines.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "video",
+        "kanban",
+        "multi-agent",
+        "orchestration",
+        "production-pipeline"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/kanban-video-orchestrator; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill kanban-video-orchestrator",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/kanban-video-orchestrator"
+    },
+    {
+      "id": "hermes-lambda-labs",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/lambda-labs",
+      "ref": "main",
+      "skill": "lambda-labs",
+      "title": "Lambda Labs GPU Cloud",
+      "summary": "On-demand GPU cloud instances for ML training.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "infrastructure",
+        "gpu-cloud",
+        "training",
+        "inference",
+        "lambda-labs"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/lambda-labs; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill lambda-labs",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/lambda-labs"
+    },
+    {
+      "id": "hermes-live-dashboard",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/live-dashboard",
+      "ref": "main",
+      "skill": "live-dashboard",
+      "title": "Live Dashboard",
+      "summary": "Build self-updating dashboards from live sources.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "dashboards",
+        "monitoring",
+        "status",
+        "automation",
+        "reporting"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/live-dashboard; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill live-dashboard",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/live-dashboard"
+    },
+    {
+      "id": "hermes-llama-cpp",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/inference/llama-cpp",
+      "ref": "main",
+      "skill": "llama-cpp",
+      "title": "llama.cpp + GGUF",
+      "summary": "llama.cpp local GGUF inference + HF Hub model discovery.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "llama-cpp",
+        "gguf",
+        "quantization",
+        "hugging-face-hub",
+        "cpu-inference",
+        "apple-silicon",
+        "edge-deployment",
+        "amd-gpus",
+        "intel-gpus"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/inference/llama-cpp; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill llama-cpp",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/inference/llama-cpp"
+    },
+    {
+      "id": "hermes-llm-wiki",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/llm-wiki",
+      "ref": "main",
+      "skill": "llm-wiki",
+      "title": "Karpathy's LLM Wiki",
+      "summary": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "wiki",
+        "knowledge-base",
+        "research",
+        "notes",
+        "markdown",
+        "rag-alternative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/llm-wiki; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill llm-wiki",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/llm-wiki"
+    },
+    {
+      "id": "hermes-mcp-oauth-remote-gateway",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mcp/mcp-oauth-remote-gateway",
+      "ref": "main",
+      "skill": "mcp-oauth-remote-gateway",
+      "title": "MCP OAuth on a Remote Hermes Gateway",
+      "summary": "Manual OAuth for remote MCP servers on headless gateways.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "mcp",
+        "oauth",
+        "pkce",
+        "remote-deployment"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mcp/mcp-oauth-remote-gateway; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill mcp-oauth-remote-gateway",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mcp/mcp-oauth-remote-gateway"
+    },
+    {
+      "id": "hermes-mcporter",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mcp/mcporter",
+      "ref": "main",
+      "skill": "mcporter",
+      "title": "mcporter",
+      "summary": "List, auth, and call MCP servers/tools from the terminal.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "mcp",
+        "tools",
+        "api",
+        "integrations",
+        "interop"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mcp/mcporter; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill mcporter",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mcp/mcporter"
+    },
+    {
+      "id": "hermes-meme-generation",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/meme-generation",
+      "ref": "main",
+      "skill": "meme-generation",
+      "title": "Meme Generation",
+      "summary": "Create meme PNGs from templates with Pillow text overlay.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "creative",
+        "memes",
+        "humor",
+        "images"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/meme-generation; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill meme-generation",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/meme-generation"
+    },
+    {
+      "id": "hermes-memento-flashcards",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/memento-flashcards",
+      "ref": "main",
+      "skill": "memento-flashcards",
+      "title": "Memento Flashcards \u2014 Spaced-Repetition Flashcard Skill",
+      "summary": "Spaced-repetition flashcards: create, review, quiz, export.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "education",
+        "flashcards",
+        "spaced-repetition",
+        "learning",
+        "quiz",
+        "youtube"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/memento-flashcards; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill memento-flashcards",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/memento-flashcards"
+    },
+    {
+      "id": "hermes-minecraft-modpack-server",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/gaming/minecraft-modpack-server",
+      "ref": "main",
+      "skill": "minecraft-modpack-server",
+      "title": "Minecraft Modpack Server Setup",
+      "summary": "Host modded Minecraft servers (CurseForge, Modrinth).",
+      "category": "other",
+      "tags": [
+        "nousresearch",
+        "other"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/gaming/minecraft-modpack-server; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill minecraft-modpack-server",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/gaming/minecraft-modpack-server"
+    },
+    {
+      "id": "hermes-modal",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/modal",
+      "ref": "main",
+      "skill": "modal",
+      "title": "Modal Serverless GPU",
+      "summary": "Serverless GPU cloud for ML jobs and model APIs.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "infrastructure",
+        "serverless",
+        "gpu",
+        "cloud",
+        "deployment",
+        "modal"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/modal; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill modal",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/modal"
+    },
+    {
+      "id": "hermes-nemo-curator",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/nemo-curator",
+      "ref": "main",
+      "skill": "nemo-curator",
+      "title": "NeMo Curator - GPU-Accelerated Data Curation",
+      "summary": "Curate LLM training data: dedupe, filter, PII redaction.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "data-processing",
+        "nemo-curator",
+        "data-curation",
+        "gpu-acceleration",
+        "deduplication",
+        "quality-filtering",
+        "nvidia",
+        "rapids",
+        "pii-redaction"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/nemo-curator; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill nemo-curator",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/nemo-curator"
+    },
+    {
+      "id": "hermes-neuroskill-bci",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/health/neuroskill-bci",
+      "ref": "main",
+      "skill": "neuroskill-bci",
+      "title": "NeuroSkill BCI Integration",
+      "summary": "Use live BCI cognitive and mood state from NeuroSkill.",
+      "category": "other",
+      "tags": [
+        "nousresearch",
+        "bci",
+        "neurofeedback",
+        "health",
+        "focus",
+        "eeg",
+        "cognitive-state",
+        "biometrics",
+        "neuroskill"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/health/neuroskill-bci; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill neuroskill-bci",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/health/neuroskill-bci"
+    },
+    {
+      "id": "hermes-node-inspect-debugger",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/software-development/node-inspect-debugger",
+      "ref": "main",
+      "skill": "node-inspect-debugger",
+      "title": "Node.js Inspect Debugger",
+      "summary": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "debugging",
+        "nodejs",
+        "node-inspect",
+        "cdp",
+        "breakpoints",
+        "ui-tui"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/software-development/node-inspect-debugger; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill node-inspect-debugger",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/software-development/node-inspect-debugger"
+    },
+    {
+      "id": "hermes-obliteratus",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/obliteratus",
+      "ref": "main",
+      "skill": "obliteratus",
+      "title": "OBLITERATUS Skill",
+      "summary": "OBLITERATUS: abliterate LLM refusals (diff-in-means).",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "abliteration",
+        "uncensoring",
+        "refusal-removal",
+        "llm",
+        "weight-projection",
+        "svd",
+        "mechanistic-interpretability",
+        "huggingface",
+        "model-surgery"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/obliteratus; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill obliteratus",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/obliteratus"
+    },
+    {
+      "id": "hermes-one-three-one-rule",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/communication/one-three-one-rule",
+      "ref": "main",
+      "skill": "one-three-one-rule",
+      "title": "1-3-1 Communication Rule",
+      "summary": "1-3-1 decision briefs: problem, three options, one pick.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "communication",
+        "decision-making",
+        "proposals",
+        "trade-offs"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/communication/one-three-one-rule; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill one-three-one-rule",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/communication/one-three-one-rule"
+    },
+    {
+      "id": "hermes-opencode",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/opencode",
+      "ref": "main",
+      "skill": "opencode",
+      "title": "OpenCode CLI",
+      "summary": "Delegate coding to OpenCode CLI (features, PR review).",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "coding-agent",
+        "opencode",
+        "autonomous",
+        "refactoring",
+        "code-review"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/opencode; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill opencode",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/opencode"
+    },
+    {
+      "id": "hermes-openhands",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/autonomous-ai-agents/openhands",
+      "ref": "main",
+      "skill": "openhands",
+      "title": "OpenHands CLI",
+      "summary": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM).",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "coding-agent",
+        "openhands",
+        "model-agnostic",
+        "litellm"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/openhands; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill openhands",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/autonomous-ai-agents/openhands"
+    },
+    {
+      "id": "hermes-openhue",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/smart-home/openhue",
+      "ref": "main",
+      "skill": "openhue",
+      "title": "OpenHue CLI",
+      "summary": "Control Philips Hue lights, scenes, rooms via OpenHue CLI.",
+      "category": "other",
+      "tags": [
+        "nousresearch",
+        "smart-home",
+        "hue",
+        "lights",
+        "iot",
+        "automation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/smart-home/openhue; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill openhue",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/smart-home/openhue"
+    },
+    {
+      "id": "hermes-osint-investigation",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/osint-investigation",
+      "ref": "main",
+      "skill": "osint-investigation",
+      "title": "OSINT Investigation \u2014 Public Records Cross-Reference",
+      "summary": "Follow the money via public records and sanctions data.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "osint",
+        "investigation",
+        "public-records",
+        "sec",
+        "sanctions",
+        "corporate-registry",
+        "property",
+        "courts",
+        "due-diligence"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/osint-investigation; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill osint-investigation",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/osint-investigation"
+    },
+    {
+      "id": "hermes-oss-forensics",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/security/oss-forensics",
+      "ref": "main",
+      "skill": "oss-forensics",
+      "title": "OSS Security Forensics Skill",
+      "summary": "GitHub supply-chain forensics: recovery, IOCs, reporting.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "security",
+        "forensics",
+        "github",
+        "supply-chain"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/security/oss-forensics; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill oss-forensics",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/oss-forensics"
+    },
+    {
+      "id": "hermes-page-agent",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/web-development/page-agent",
+      "ref": "main",
+      "skill": "page-agent",
+      "title": "page-agent",
+      "summary": "Embed an in-page natural-language GUI copilot in web apps.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "web",
+        "javascript",
+        "agent",
+        "browser",
+        "gui",
+        "alibaba",
+        "embed",
+        "copilot",
+        "saas"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/web-development/page-agent; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill page-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/web-development/page-agent"
+    },
+    {
+      "id": "hermes-parallel-cli",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/parallel-cli",
+      "ref": "main",
+      "skill": "parallel-cli",
+      "title": "Parallel CLI",
+      "summary": "Agent-native web search, deep research, and enrichment.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "research",
+        "web",
+        "search",
+        "deep-research",
+        "enrichment",
+        "cli"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/parallel-cli; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill parallel-cli",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/parallel-cli"
+    },
+    {
+      "id": "hermes-peft",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/peft",
+      "ref": "main",
+      "skill": "peft",
+      "title": "PEFT (Parameter-Efficient Fine-Tuning)",
+      "summary": "Fine-tune large LLMs with LoRA on limited GPU memory.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "fine-tuning",
+        "peft",
+        "lora",
+        "qlora",
+        "parameter-efficient",
+        "adapters",
+        "low-rank",
+        "memory-optimization",
+        "multi-adapter"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/peft; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill peft",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/peft"
+    },
+    {
+      "id": "hermes-pinggy-tunnel",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/devops/pinggy-tunnel",
+      "ref": "main",
+      "skill": "pinggy-tunnel",
+      "title": "Pinggy Tunnel Skill",
+      "summary": "Zero-install localhost tunnels over SSH via Pinggy.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "pinggy",
+        "tunnel",
+        "networking",
+        "ssh",
+        "webhook",
+        "localhost"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/devops/pinggy-tunnel; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill pinggy-tunnel",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/devops/pinggy-tunnel"
+    },
+    {
+      "id": "hermes-pixel-art",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/pixel-art",
+      "ref": "main",
+      "skill": "pixel-art",
+      "title": "Pixel Art",
+      "summary": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "creative",
+        "pixel-art",
+        "arcade",
+        "snes",
+        "nes",
+        "gameboy",
+        "retro",
+        "image",
+        "video"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/pixel-art; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill pixel-art",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/pixel-art"
+    },
+    {
+      "id": "hermes-pokemon-player",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/gaming/pokemon-player",
+      "ref": "main",
+      "skill": "pokemon-player",
+      "title": "Pokemon Player",
+      "summary": "Play Pokemon via headless emulator + RAM reads.",
+      "category": "other",
+      "tags": [
+        "nousresearch",
+        "other"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/gaming/pokemon-player; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill pokemon-player",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/gaming/pokemon-player"
+    },
+    {
+      "id": "hermes-polymarket",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/finance/polymarket",
+      "ref": "main",
+      "skill": "polymarket",
+      "title": "Polymarket \u2014 Prediction Market Data",
+      "summary": "Query Polymarket: markets, prices, orderbooks, history.",
+      "category": "finance",
+      "tags": [
+        "nousresearch",
+        "finance"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/finance/polymarket; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill polymarket",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/finance/polymarket"
+    },
+    {
+      "id": "hermes-pretext",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/pretext",
+      "ref": "main",
+      "skill": "pretext",
+      "title": "Pretext Creative Demos",
+      "summary": "Build creative browser demos with DOM-free text layout.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "creative-coding",
+        "typography",
+        "pretext",
+        "ascii-art",
+        "canvas",
+        "generative",
+        "text-layout",
+        "kinetic-typography"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/pretext; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill pretext",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/pretext"
+    },
+    {
+      "id": "hermes-property-listings",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/property-listings",
+      "ref": "main",
+      "skill": "property-listings",
+      "title": "Property Listings Skill",
+      "summary": "Present property and rental listings as desktop cards.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "property",
+        "rental",
+        "real-estate",
+        "listings",
+        "desktop",
+        "cards"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/property-listings; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill property-listings",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/property-listings"
+    },
+    {
+      "id": "hermes-publish-site",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/web-development/publish-site",
+      "ref": "main",
+      "skill": "publish-site",
+      "title": "Publish Site",
+      "summary": "Versioned site deploys to GitHub/Cloudflare/Netlify Pages.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "publish",
+        "deploy",
+        "hosting",
+        "github-pages",
+        "cloudflare-pages",
+        "netlify",
+        "static-site",
+        "versioning",
+        "rollback"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/web-development/publish-site; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill publish-site",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/web-development/publish-site"
+    },
+    {
+      "id": "hermes-python-debugpy",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/software-development/python-debugpy",
+      "ref": "main",
+      "skill": "python-debugpy",
+      "title": "Python Debugger (pdb + debugpy)",
+      "summary": "Debug Python: pdb REPL + debugpy remote (DAP).",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "debugging",
+        "python",
+        "pdb",
+        "debugpy",
+        "breakpoints",
+        "dap",
+        "post-mortem"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/software-development/python-debugpy; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill python-debugpy",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/software-development/python-debugpy"
+    },
+    {
+      "id": "hermes-pytorch-fsdp",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/pytorch-fsdp",
+      "ref": "main",
+      "skill": "pytorch-fsdp",
+      "title": "Pytorch-Fsdp Skill",
+      "summary": "Fully sharded data-parallel training for large models.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "distributed-training",
+        "pytorch",
+        "fsdp",
+        "data-parallel",
+        "sharding",
+        "mixed-precision",
+        "cpu-offloading",
+        "fsdp2",
+        "large-scale-training"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/pytorch-fsdp; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill pytorch-fsdp",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/pytorch-fsdp"
+    },
+    {
+      "id": "hermes-pytorch-lightning",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/pytorch-lightning",
+      "ref": "main",
+      "skill": "pytorch-lightning",
+      "title": "PyTorch Lightning - High-Level Training Framework",
+      "summary": "Clean training loops with built-in distributed support.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "pytorch-lightning",
+        "training-framework",
+        "distributed-training",
+        "ddp",
+        "fsdp",
+        "deepspeed",
+        "high-level-api",
+        "callbacks",
+        "best-practices"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/pytorch-lightning; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill pytorch-lightning",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/pytorch-lightning"
+    },
+    {
+      "id": "hermes-qmd",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/qmd",
+      "ref": "main",
+      "skill": "qmd",
+      "title": "QMD \u2014 Query Markup Documents",
+      "summary": "Hybrid local search over notes, docs, and transcripts.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "search",
+        "knowledge-base",
+        "rag",
+        "notes",
+        "mcp",
+        "local-ai"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/qmd; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill qmd",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/qmd"
+    },
+    {
+      "id": "hermes-reddit-reading",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/social-media/reddit-reading",
+      "ref": "main",
+      "skill": "reddit-reading",
+      "title": "Reddit Reading Skill",
+      "summary": "Read Reddit: subreddits, search, threads, users. No browser.",
+      "category": "marketing",
+      "tags": [
+        "nousresearch",
+        "reddit",
+        "social-media",
+        "research",
+        "discussions",
+        "community"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/social-media/reddit-reading; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill reddit-reading",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/social-media/reddit-reading"
+    },
+    {
+      "id": "hermes-research-paper-writing",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/research-paper-writing",
+      "ref": "main",
+      "skill": "research-paper-writing",
+      "title": "Research Paper Writing Pipeline",
+      "summary": "Write ML papers for NeurIPS/ICML/ICLR: design\u2192submit.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "research",
+        "paper-writing",
+        "experiments",
+        "ml",
+        "ai",
+        "neurips",
+        "icml",
+        "iclr",
+        "acl"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/research-paper-writing; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill research-paper-writing",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/research-paper-writing"
+    },
+    {
+      "id": "hermes-rest-graphql-debug",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/software-development/rest-graphql-debug",
+      "ref": "main",
+      "skill": "rest-graphql-debug",
+      "title": "API Testing & Debugging",
+      "summary": "Debug REST/GraphQL APIs: status codes, auth, schemas, repro.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "api",
+        "rest",
+        "graphql",
+        "http",
+        "debugging",
+        "testing",
+        "curl",
+        "integration"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/software-development/rest-graphql-debug; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill rest-graphql-debug",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/software-development/rest-graphql-debug"
+    },
+    {
+      "id": "hermes-rss-feeds",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/rss-feeds",
+      "ref": "main",
+      "skill": "rss-feeds",
+      "title": "RSS Feeds Skill",
+      "summary": "Read RSS, Atom, JSON feeds; discover feeds behind a page.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "rss",
+        "atom",
+        "feeds",
+        "monitoring",
+        "research",
+        "blogs",
+        "releases"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/rss-feeds; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill rss-feeds",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/rss-feeds"
+    },
+    {
+      "id": "hermes-saelens",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/saelens",
+      "ref": "main",
+      "skill": "saelens",
+      "title": "SAELens: Sparse Autoencoders for Mechanistic Interpretability",
+      "summary": "Train sparse autoencoders to interpret model features.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "sparse-autoencoders",
+        "sae",
+        "mechanistic-interpretability",
+        "feature-discovery",
+        "superposition"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/saelens; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill saelens",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/saelens"
+    },
+    {
+      "id": "hermes-scrapling",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/research/scrapling",
+      "ref": "main",
+      "skill": "scrapling",
+      "title": "Scrapling",
+      "summary": "Scrape sites with stealth browsing and Cloudflare bypass.",
+      "category": "data",
+      "tags": [
+        "nousresearch",
+        "web-scraping",
+        "browser",
+        "cloudflare",
+        "stealth",
+        "crawling",
+        "spider"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/research/scrapling; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill scrapling",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/scrapling"
+    },
+    {
+      "id": "hermes-segment-anything-model",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/models/segment-anything-model",
+      "ref": "main",
+      "skill": "segment-anything-model",
+      "title": "Segment Anything Model (SAM)",
+      "summary": "SAM: zero-shot image segmentation via points, boxes, masks.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "multimodal",
+        "image-segmentation",
+        "computer-vision",
+        "sam",
+        "zero-shot"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/models/segment-anything-model; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill segment-anything-model",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/models/segment-anything-model"
+    },
+    {
+      "id": "hermes-serving-llms-vllm",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/inference/serving-llms-vllm",
+      "ref": "main",
+      "skill": "serving-llms-vllm",
+      "title": "vLLM - High-Performance LLM Serving",
+      "summary": "vLLM: high-throughput LLM serving, OpenAI API, quantization.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "vllm",
+        "inference-serving",
+        "pagedattention",
+        "continuous-batching",
+        "high-throughput",
+        "production",
+        "openai-api",
+        "quantization",
+        "tensor-parallelism"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/inference/serving-llms-vllm; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill serving-llms-vllm",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/inference/serving-llms-vllm"
+    },
+    {
+      "id": "hermes-sherlock",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/security/sherlock",
+      "ref": "main",
+      "skill": "sherlock",
+      "title": "Sherlock OSINT Username Search",
+      "summary": "Find accounts for a username across 400+ platforms.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "osint",
+        "security",
+        "username",
+        "social-media",
+        "reconnaissance"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/security/sherlock; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill sherlock",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/sherlock"
+    },
+    {
+      "id": "hermes-shop",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/shop",
+      "ref": "main",
+      "skill": "shop",
+      "title": "Shop CLI Skill",
+      "summary": "Shop catalog search, checkout, order tracking, returns.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "shopping",
+        "e-commerce",
+        "shop",
+        "products",
+        "orders",
+        "returns",
+        "checkout",
+        "reorder"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/shop; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill shop",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/shop"
+    },
+    {
+      "id": "hermes-simple-english",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/simple-english",
+      "ref": "main",
+      "skill": "simple-english",
+      "title": "Simple English: Write Like an Aerospace Manual",
+      "summary": "Rewrite text to ASD-STE100 Simplified Technical English.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "writing",
+        "documentation",
+        "ste",
+        "asd-ste100",
+        "technical-writing",
+        "editing",
+        "anti-ai-slop"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/simple-english; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill simple-english",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/simple-english"
+    },
+    {
+      "id": "hermes-simpo",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/simpo",
+      "ref": "main",
+      "skill": "simpo",
+      "title": "SimPO - Simple Preference Optimization",
+      "summary": "Reference-free preference alignment, simpler than DPO.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "post-training",
+        "simpo",
+        "preference-optimization",
+        "alignment",
+        "dpo-alternative",
+        "reference-free",
+        "llm-alignment",
+        "efficient-training"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/simpo; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill simpo",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/simpo"
+    },
+    {
+      "id": "hermes-siyuan",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/siyuan",
+      "ref": "main",
+      "skill": "siyuan",
+      "title": "SiYuan Note API",
+      "summary": "Query and edit a SiYuan knowledge base via its API.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "siyuan",
+        "notes",
+        "knowledge-base",
+        "pkm",
+        "api"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/siyuan; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill siyuan",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/siyuan"
+    },
+    {
+      "id": "hermes-sketch",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/sketch",
+      "ref": "main",
+      "skill": "sketch",
+      "title": "Sketch",
+      "summary": "Throwaway HTML mockups: 2-3 design variants to compare.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "sketch",
+        "mockup",
+        "design",
+        "ui",
+        "prototype",
+        "html",
+        "variants",
+        "exploration",
+        "wireframe"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/sketch; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill sketch",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/sketch"
+    },
+    {
+      "id": "hermes-slime",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/slime",
+      "ref": "main",
+      "skill": "slime",
+      "title": "slime: LLM Post-Training Framework for RL Scaling",
+      "summary": "RL post-training for LLMs with Megatron and SGLang.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "reinforcement-learning",
+        "megatron-lm",
+        "sglang",
+        "grpo",
+        "post-training",
+        "glm"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/slime; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill slime",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/slime"
+    },
+    {
+      "id": "hermes-social-media-content-calendar",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/social-media-content-calendar",
+      "ref": "main",
+      "skill": "social-media-content-calendar",
+      "title": "Social Media Content Calendar",
+      "summary": "Plan multi-platform social campaigns: briefs to posting.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "social-media",
+        "content-calendar",
+        "campaigns",
+        "publishing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/social-media-content-calendar; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill social-media-content-calendar",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/social-media-content-calendar"
+    },
+    {
+      "id": "hermes-solana",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/blockchain/solana",
+      "ref": "main",
+      "skill": "solana",
+      "title": "Solana Blockchain Skill",
+      "summary": "Query Solana wallets, tokens, txs, and NFTs in USD.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "solana",
+        "blockchain",
+        "crypto",
+        "web3",
+        "rpc",
+        "defi",
+        "nft"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/blockchain/solana; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill solana",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/blockchain/solana"
+    },
+    {
+      "id": "hermes-songsee",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/media/songsee",
+      "ref": "main",
+      "skill": "songsee",
+      "title": "songsee",
+      "summary": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "audio",
+        "visualization",
+        "spectrogram",
+        "music",
+        "analysis"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/media/songsee; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill songsee",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/media/songsee"
+    },
+    {
+      "id": "hermes-stocks",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/finance/stocks",
+      "ref": "main",
+      "skill": "stocks",
+      "title": "Stocks Skill",
+      "summary": "Stock quotes, history, search, compare, crypto via Yahoo.",
+      "category": "finance",
+      "tags": [
+        "nousresearch",
+        "stocks",
+        "finance",
+        "market",
+        "crypto",
+        "investing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/finance/stocks; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill stocks",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/finance/stocks"
+    },
+    {
+      "id": "hermes-stripe-link-cli",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/payments/stripe-link-cli",
+      "ref": "main",
+      "skill": "stripe-link-cli",
+      "title": "Stripe Link CLI Skill",
+      "summary": "Agent payments via Stripe Link \u2014 cards, SPT, approvals.",
+      "category": "finance",
+      "tags": [
+        "nousresearch",
+        "payments",
+        "stripe",
+        "link",
+        "checkout",
+        "mpp"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/payments/stripe-link-cli; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill stripe-link-cli",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/payments/stripe-link-cli"
+    },
+    {
+      "id": "hermes-stripe-projects",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/payments/stripe-projects",
+      "ref": "main",
+      "skill": "stripe-projects",
+      "title": "Stripe Projects Skill",
+      "summary": "Provision SaaS services + sync creds via Stripe Projects.",
+      "category": "finance",
+      "tags": [
+        "nousresearch",
+        "payments",
+        "stripe",
+        "projects",
+        "provisioning",
+        "infrastructure"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/payments/stripe-projects; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill stripe-projects",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/payments/stripe-projects"
+    },
+    {
+      "id": "hermes-telephony",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/productivity/telephony",
+      "ref": "main",
+      "skill": "telephony",
+      "title": "Telephony \u2014 Numbers, Calls, and Texts without Core Tool Changes",
+      "summary": "Provision Twilio numbers, SMS/MMS, and AI outbound calls.",
+      "category": "productivity",
+      "tags": [
+        "nousresearch",
+        "telephony",
+        "phone",
+        "sms",
+        "mms",
+        "voice",
+        "twilio",
+        "bland-ai",
+        "vapi",
+        "calling"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/productivity/telephony; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill telephony",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/telephony"
+    },
+    {
+      "id": "hermes-tensorrt-llm",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/tensorrt-llm",
+      "ref": "main",
+      "skill": "tensorrt-llm",
+      "title": "TensorRT-LLM",
+      "summary": "High-throughput LLM inference on NVIDIA GPUs.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "inference-serving",
+        "tensorrt-llm",
+        "nvidia",
+        "inference-optimization",
+        "high-throughput",
+        "low-latency",
+        "production",
+        "fp8",
+        "int4"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/tensorrt-llm; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill tensorrt-llm",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/tensorrt-llm"
+    },
+    {
+      "id": "hermes-tldraw-offline",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/tldraw-offline",
+      "ref": "main",
+      "skill": "tldraw-offline",
+      "title": "tldraw offline Skill",
+      "summary": "Drive and script tldraw offline canvases with an agent.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "tldraw",
+        "canvas",
+        "whiteboard",
+        "document-script",
+        "diagramming"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/tldraw-offline; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill tldraw-offline",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/tldraw-offline"
+    },
+    {
+      "id": "hermes-torchtitan",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/torchtitan",
+      "ref": "main",
+      "skill": "torchtitan",
+      "title": "TorchTitan - PyTorch Native Distributed LLM Pretraining",
+      "summary": "Pretrain LLMs at scale with PyTorch 4D parallelism.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "model-architecture",
+        "distributed-training",
+        "torchtitan",
+        "fsdp2",
+        "tensor-parallel",
+        "pipeline-parallel",
+        "context-parallel",
+        "float8",
+        "llama"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/torchtitan; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill torchtitan",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/torchtitan"
+    },
+    {
+      "id": "hermes-unbroker",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/security/unbroker",
+      "ref": "main",
+      "skill": "unbroker",
+      "title": "unbroker",
+      "summary": "Remove your info from data-broker sites, by name or phone.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "privacy",
+        "data-broker",
+        "opt-out",
+        "ccpa",
+        "gdpr",
+        "security",
+        "doxxing"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/security/unbroker; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill unbroker",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/unbroker"
+    },
+    {
+      "id": "hermes-unreal-mcp",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/creative/unreal-mcp",
+      "ref": "main",
+      "skill": "unreal-mcp",
+      "title": "Unreal Engine MCP Skill",
+      "summary": "Automate Unreal Engine editor scenes, actors, and renders.",
+      "category": "design",
+      "tags": [
+        "nousresearch",
+        "unreal",
+        "unreal-engine",
+        "ue5",
+        "3d",
+        "mcp",
+        "scenes",
+        "cinematics",
+        "lighting",
+        "gamedev"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/creative/unreal-mcp; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill unreal-mcp",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/unreal-mcp"
+    },
+    {
+      "id": "hermes-unsloth",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/mlops/training/unsloth",
+      "ref": "main",
+      "skill": "unsloth",
+      "title": "Unsloth Skill",
+      "summary": "Unsloth: 2-5x faster LoRA/QLoRA fine-tuning, less VRAM.",
+      "category": "ai-ml",
+      "tags": [
+        "nousresearch",
+        "fine-tuning",
+        "unsloth",
+        "fast-training",
+        "lora",
+        "qlora",
+        "memory-efficient",
+        "optimization",
+        "llama",
+        "mistral"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/mlops/training/unsloth; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill unsloth",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/training/unsloth"
+    },
+    {
+      "id": "hermes-watchers",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/devops/watchers",
+      "ref": "main",
+      "skill": "watchers",
+      "title": "Watchers",
+      "summary": "Poll RSS, JSON APIs, and GitHub with watermark dedup.",
+      "category": "devops",
+      "tags": [
+        "nousresearch",
+        "cron",
+        "polling",
+        "rss",
+        "github",
+        "http",
+        "automation",
+        "monitoring"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/devops/watchers; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill watchers",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/devops/watchers"
+    },
+    {
+      "id": "hermes-web-pentest",
+      "type": "external",
+      "source": "NousResearch/hermes-agent",
+      "path": "optional-skills/security/web-pentest",
+      "ref": "main",
+      "skill": "web-pentest",
+      "title": "Web Application Penetration Testing",
+      "summary": "Authorized web pentest: recon, proof-based exploits, report.",
+      "category": "development",
+      "tags": [
+        "nousresearch",
+        "security",
+        "pentest",
+        "web",
+        "recon"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to NousResearch/hermes-agent optional-skills/security/web-pentest; authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add NousResearch/hermes-agent --skill web-pentest",
+      "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/web-pentest"
+    },
+    {
+      "id": "inkboard-system-atlas",
+      "type": "external",
+      "source": "inkboard/system-atlas",
+      "path": "skills/system-atlas",
+      "ref": "main",
+      "skill": "system-atlas",
+      "title": "System Atlas Skill",
+      "summary": "Build explorable isometric architecture atlases as HTML.",
+      "category": "design",
+      "tags": [
+        "inkboard",
+        "architecture",
+        "diagrams",
+        "isometric",
+        "documentation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to inkboard/system-atlas (via hermes-agent optional-skills/creative/system-atlas); installs from upstream via npx skills add inkboard/system-atlas --skill system-atlas. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add inkboard/system-atlas --skill system-atlas",
+      "url": "https://github.com/inkboard/system-atlas/tree/main/skills/system-atlas"
+    },
+    {
+      "id": "jimliu-baoyu-article-illustrator",
+      "type": "external",
+      "source": "JimLiu/baoyu-skills",
+      "path": "baoyu-article-illustrator",
+      "ref": "main",
+      "skill": "baoyu-article-illustrator",
+      "title": "Article Illustrator",
+      "summary": "Article illustrations: type \u00d7 style \u00d7 palette consistency.",
+      "category": "design",
+      "tags": [
+        "jimliu",
+        "article-illustration",
+        "creative",
+        "image-generation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to JimLiu/baoyu-skills (via hermes-agent optional-skills/creative/baoyu-article-illustrator); installs from upstream via npx skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator",
+      "url": "https://github.com/JimLiu/baoyu-skills/tree/main/baoyu-article-illustrator"
+    },
+    {
+      "id": "jimliu-baoyu-comic",
+      "type": "external",
+      "source": "JimLiu/baoyu-skills",
+      "path": "baoyu-comic",
+      "ref": "main",
+      "skill": "baoyu-comic",
+      "title": "Knowledge Comic Creator",
+      "summary": "Knowledge comics (\u77e5\u8bc6\u6f2b\u753b): educational, biography, tutorial.",
+      "category": "design",
+      "tags": [
+        "jimliu",
+        "comic",
+        "knowledge-comic",
+        "creative",
+        "image-generation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to JimLiu/baoyu-skills (via hermes-agent optional-skills/creative/baoyu-comic); installs from upstream via npx skills add JimLiu/baoyu-skills --skill baoyu-comic. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-comic",
+      "url": "https://github.com/JimLiu/baoyu-skills/tree/main/baoyu-comic"
+    },
+    {
       "id": "kunchenguid-14-day-stale-pr-close",
       "type": "external",
       "source": "kunchenguid/grok-ship",
@@ -6413,6 +9991,59 @@
       "notes": "Reference to upstream (MIT); always installs the latest upstream version. NOT REVIEWED: score 3 is a neutral placeholder, not a verdict.",
       "install": "npx skills add kunchenguid/whathappened --skill whathappened",
       "url": "https://github.com/kunchenguid/whathappened/tree/main/skills/whathappened"
+    },
+    {
+      "id": "latent-spaces-brag-slim",
+      "type": "external",
+      "source": "latent-spaces/brag",
+      "path": "skills/brag-slim",
+      "ref": "main",
+      "skill": "brag-slim",
+      "title": "Brag Slim (upstream-maintained)",
+      "summary": "Launch video from a project or URL, upstream-maintained.",
+      "category": "design",
+      "tags": [
+        "latent-spaces",
+        "video",
+        "launch-video",
+        "marketing",
+        "motion-graphics",
+        "share-copy"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to latent-spaces/brag (via hermes-agent optional-skills/creative/brag-slim); installs from upstream via npx skills add latent-spaces/brag --skill brag-slim. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add latent-spaces/brag --skill brag-slim",
+      "url": "https://github.com/latent-spaces/brag/tree/main/skills/brag-slim"
+    },
+    {
+      "id": "latent-spaces-brag",
+      "type": "external",
+      "source": "latent-spaces/brag",
+      "path": "skills/brag",
+      "ref": "main",
+      "skill": "brag",
+      "title": "Brag (upstream-maintained)",
+      "summary": "Project launch video via Hyperframes, upstream-maintained.",
+      "category": "design",
+      "tags": [
+        "latent-spaces",
+        "video",
+        "launch-video",
+        "marketing",
+        "hyperframes",
+        "motion-graphics",
+        "share-copy"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to latent-spaces/brag (via hermes-agent optional-skills/creative/brag); installs from upstream via npx skills add latent-spaces/brag --skill brag. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add latent-spaces/brag --skill brag",
+      "url": "https://github.com/latent-spaces/brag/tree/main/skills/brag"
     },
     {
       "id": "launch-plan",
@@ -13350,6 +16981,33 @@
       "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/codex/x-bookmark-quote-posts"
     },
     {
+      "id": "nateherkai-scroll-craft",
+      "type": "external",
+      "source": "nateherkai/scroll-craft",
+      "path": "plugins/nateherk-design/skills/scroll-craft",
+      "ref": "main",
+      "skill": "scroll-craft",
+      "title": "scrollcraft",
+      "summary": "Premium scroll-driven landing pages; scroll = timeline.",
+      "category": "development",
+      "tags": [
+        "nateherkai",
+        "web-development",
+        "landing-page",
+        "scrollytelling",
+        "animation",
+        "design",
+        "frontend"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to nateherkai/scroll-craft (via hermes-agent optional-skills/web-development/scrollcraft); installs from upstream via npx skills add nateherkai/scroll-craft --skill scroll-craft. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add nateherkai/scroll-craft --skill scroll-craft",
+      "url": "https://github.com/nateherkai/scroll-craft/tree/main/plugins/nateherk-design/skills/scroll-craft"
+    },
+    {
       "id": "north-star",
       "type": "local",
       "path": "skills/north-star",
@@ -13380,6 +17038,32 @@
       "notes": "The 5-question NSM test and the retrospective correlation check are the useful bits. The NSM patterns by business model remove the blank-page problem.",
       "install": "npx skills add kinged007/skills-library --skill north-star",
       "url": "https://github.com/kinged007/skills-library/tree/main/skills/north-star"
+    },
+    {
+      "id": "obra-subagent-driven-development",
+      "type": "external",
+      "source": "obra/superpowers",
+      "path": "skills/subagent-driven-development",
+      "ref": "main",
+      "skill": "subagent-driven-development",
+      "title": "Subagent-Driven Development",
+      "summary": "Execute plans via delegate_task subagents (2-stage review).",
+      "category": "development",
+      "tags": [
+        "obra",
+        "delegation",
+        "subagent",
+        "implementation",
+        "workflow",
+        "parallel"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to obra/superpowers (via hermes-agent optional-skills/software-development/subagent-driven-development); installs from upstream via npx skills add obra/superpowers --skill subagent-driven-development. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add obra/superpowers --skill subagent-driven-development",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
     },
     {
       "id": "opportunity-solution-tree",
@@ -16179,6 +19863,33 @@
       "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/main/18-multimodal/whisper"
     },
     {
+      "id": "pbakaus-impeccable",
+      "type": "external",
+      "source": "pbakaus/impeccable",
+      "path": ".hermes/skills/impeccable",
+      "ref": "main",
+      "skill": "impeccable",
+      "title": "Impeccable (upstream-maintained)",
+      "summary": "Frontend design guidance, upstream-maintained (impeccable).",
+      "category": "design",
+      "tags": [
+        "pbakaus",
+        "design",
+        "frontend",
+        "ui",
+        "ux",
+        "web-design",
+        "anti-slop"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to pbakaus/impeccable (via hermes-agent optional-skills/creative/impeccable); installs from upstream via npx skills add pbakaus/impeccable --skill impeccable. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add pbakaus/impeccable --skill impeccable",
+      "url": "https://github.com/pbakaus/impeccable/tree/main/.hermes/skills/impeccable"
+    },
+    {
       "id": "plg-strategy",
       "type": "local",
       "path": "skills/plg-strategy",
@@ -16563,6 +20274,33 @@
       "notes": "Genericized: removed hardcoded context-library and decision-log paths and a vendor-specific runtime endpoint, so it targets any scheduler such as a GitHub Actions cron. Weakest of the set for reuse, because the real value is in your own routine prompt.",
       "install": "npx skills add kinged007/skills-library --skill routine-setup",
       "url": "https://github.com/kinged007/skills-library/tree/main/skills/routine-setup"
+    },
+    {
+      "id": "s1dashu-ip-as-logo",
+      "type": "external",
+      "source": "s1dashu/ip-as-logo-skill",
+      "path": ".",
+      "ref": "main",
+      "skill": "ip-as-logo",
+      "title": "IP as Logo Skill",
+      "summary": "Design minimal cute IP mascot marks readable at 32px.",
+      "category": "design",
+      "tags": [
+        "s1dashu",
+        "logo",
+        "mascot",
+        "branding",
+        "ip-character",
+        "image-generation",
+        "creative"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to s1dashu/ip-as-logo-skill (via hermes-agent optional-skills/creative/ip-as-logo); installs from upstream via npx skills add s1dashu/ip-as-logo-skill --skill ip-as-logo. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add s1dashu/ip-as-logo-skill --skill ip-as-logo",
+      "url": "https://github.com/s1dashu/ip-as-logo-skill/tree/main/."
     },
     {
       "id": "sagargupta16-animated-svg",
@@ -16980,6 +20718,36 @@
       "url": "https://github.com/t3dotgg/tstack/tree/main/skills/takeover"
     },
     {
+      "id": "tt-a1i-archify",
+      "type": "external",
+      "source": "tt-a1i/archify",
+      "path": "archify",
+      "ref": "main",
+      "skill": "archify",
+      "title": "Archify (upstream-maintained)",
+      "summary": "Validated interactive HTML diagrams, upstream-maintained.",
+      "category": "design",
+      "tags": [
+        "tt-a1i",
+        "diagram",
+        "architecture",
+        "workflow",
+        "sequence",
+        "dataflow",
+        "state-machine",
+        "mermaid",
+        "html",
+        "svg"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to tt-a1i/archify (via hermes-agent optional-skills/creative/archify); installs from upstream via npx skills add tt-a1i/archify --skill archify. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add tt-a1i/archify --skill archify",
+      "url": "https://github.com/tt-a1i/archify/tree/main/archify"
+    },
+    {
       "id": "user-interview",
       "type": "local",
       "path": "skills/user-interview",
@@ -17073,6 +20841,64 @@
       "notes": "Reference to upstream (Apache-2.0). Rated after reading SKILL.md. Forces the decomposition step, so a report says why a line moved and how much of it each driver caused, instead of reporting that it moved. Needs the underlying actuals and budget to be real; it will not invent them. Explicitly flags that its output needs review by a qualified financial professional.",
       "install": "npx skills add anthropics/knowledge-work-plugins --skill variance-analysis",
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/variance-analysis"
+    },
+    {
+      "id": "wheresryan22-anatomy",
+      "type": "external",
+      "source": "wheresryan22/anatomy",
+      "path": ".",
+      "ref": "main",
+      "skill": "anatomy",
+      "title": "Anatomy",
+      "summary": "Explain an idea as an interactive isometric machine figure.",
+      "category": "design",
+      "tags": [
+        "wheresryan22",
+        "isometric",
+        "svg",
+        "webgl",
+        "3d",
+        "diagram",
+        "explainer",
+        "illustration",
+        "docs",
+        "html"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to wheresryan22/anatomy (via hermes-agent optional-skills/creative/anatomy); installs from upstream via npx skills add wheresryan22/anatomy --skill anatomy. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add wheresryan22/anatomy --skill anatomy",
+      "url": "https://github.com/wheresryan22/anatomy/tree/main/."
+    },
+    {
+      "id": "yanliudesign-mono-color",
+      "type": "external",
+      "source": "yanliudesign/mono-color-skill",
+      "path": ".",
+      "ref": "main",
+      "skill": "mono-color",
+      "title": "Mono-Color Editorial Print Skill",
+      "summary": "Generate one- or two-ink editorial print poster images.",
+      "category": "design",
+      "tags": [
+        "yanliudesign",
+        "design",
+        "poster",
+        "print",
+        "duotone",
+        "risograph",
+        "editorial",
+        "image-generation"
+      ],
+      "rating": {
+        "score": 3,
+        "reviewed": null
+      },
+      "notes": "Reference to yanliudesign/mono-color-skill (via hermes-agent optional-skills/creative/mono-color); installs from upstream via npx skills add yanliudesign/mono-color-skill --skill mono-color. NOT REVIEWED: score 3 is a neutral placeholder.",
+      "install": "npx skills add yanliudesign/mono-color-skill --skill mono-color",
+      "url": "https://github.com/yanliudesign/mono-color-skill/tree/main/."
     }
   ]
 }

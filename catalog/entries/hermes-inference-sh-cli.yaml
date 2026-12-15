@@ -1,0 +1,26 @@
+id: hermes-inference-sh-cli
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/devops/inference-sh-cli
+ref: main
+skill: inference-sh-cli
+title: inference.sh CLI
+summary: Run 150+ AI apps (image, video, LLM) via inference.sh CLI.
+category: devops
+tags:
+- nousresearch
+- ai
+- image-generation
+- video
+- llm
+- search
+- inference
+- flux
+- veo
+- claude
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/devops/inference-sh-cli;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

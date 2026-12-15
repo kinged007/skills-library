@@ -1,0 +1,25 @@
+id: hermes-rest-graphql-debug
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/software-development/rest-graphql-debug
+ref: main
+skill: rest-graphql-debug
+title: API Testing & Debugging
+summary: 'Debug REST/GraphQL APIs: status codes, auth, schemas, repro.'
+category: development
+tags:
+- nousresearch
+- api
+- rest
+- graphql
+- http
+- debugging
+- testing
+- curl
+- integration
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/software-development/rest-graphql-debug;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

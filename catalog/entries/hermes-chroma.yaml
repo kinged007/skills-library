@@ -1,0 +1,25 @@
+id: hermes-chroma
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/chroma
+ref: main
+skill: chroma
+title: Chroma - Open-Source Embedding Database
+summary: Embedding database for RAG and semantic search.
+category: ai-ml
+tags:
+- nousresearch
+- rag
+- chroma
+- vector-database
+- embeddings
+- semantic-search
+- open-source
+- self-hosted
+- document-retrieval
+- metadata-filtering
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/chroma; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

@@ -1,0 +1,26 @@
+id: hermes-llama-cpp
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/inference/llama-cpp
+ref: main
+skill: llama-cpp
+title: llama.cpp + GGUF
+summary: llama.cpp local GGUF inference + HF Hub model discovery.
+category: ai-ml
+tags:
+- nousresearch
+- llama-cpp
+- gguf
+- quantization
+- hugging-face-hub
+- cpu-inference
+- apple-silicon
+- edge-deployment
+- amd-gpus
+- intel-gpus
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/inference/llama-cpp;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

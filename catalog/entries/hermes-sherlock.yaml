@@ -1,0 +1,22 @@
+id: hermes-sherlock
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/security/sherlock
+ref: main
+skill: sherlock
+title: Sherlock OSINT Username Search
+summary: Find accounts for a username across 400+ platforms.
+category: development
+tags:
+- nousresearch
+- osint
+- security
+- username
+- social-media
+- reconnaissance
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/security/sherlock;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

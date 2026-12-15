@@ -1,0 +1,26 @@
+id: hermes-ascii-art
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/ascii-art
+ref: main
+skill: ascii-art
+title: ASCII Art Skill
+summary: 'ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.'
+category: design
+tags:
+- nousresearch
+- ascii
+- art
+- banners
+- creative
+- unicode
+- text-art
+- pyfiglet
+- figlet
+- cowsay
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/ascii-art;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

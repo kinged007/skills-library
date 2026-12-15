@@ -1,0 +1,22 @@
+id: hermes-lambda-labs
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/lambda-labs
+ref: main
+skill: lambda-labs
+title: Lambda Labs GPU Cloud
+summary: On-demand GPU cloud instances for ML training.
+category: ai-ml
+tags:
+- nousresearch
+- infrastructure
+- gpu-cloud
+- training
+- inference
+- lambda-labs
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/lambda-labs;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

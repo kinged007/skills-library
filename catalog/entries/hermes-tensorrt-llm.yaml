@@ -1,0 +1,26 @@
+id: hermes-tensorrt-llm
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/tensorrt-llm
+ref: main
+skill: tensorrt-llm
+title: TensorRT-LLM
+summary: High-throughput LLM inference on NVIDIA GPUs.
+category: ai-ml
+tags:
+- nousresearch
+- inference-serving
+- tensorrt-llm
+- nvidia
+- inference-optimization
+- high-throughput
+- low-latency
+- production
+- fp8
+- int4
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/tensorrt-llm;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

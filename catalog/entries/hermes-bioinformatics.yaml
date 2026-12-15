@@ -1,0 +1,23 @@
+id: hermes-bioinformatics
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/bioinformatics
+ref: main
+skill: bioinformatics
+title: Bioinformatics Skills Gateway
+summary: Gateway to 400+ genomics and computational biology skills.
+category: data
+tags:
+- nousresearch
+- bioinformatics
+- genomics
+- sequencing
+- biology
+- research
+- science
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/bioinformatics;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

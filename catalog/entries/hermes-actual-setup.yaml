@@ -1,0 +1,24 @@
+id: hermes-actual-setup
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/devops/actual-setup
+ref: main
+skill: actual-setup
+title: Actual Computer Setup Skill
+summary: Set up Actual Computer (actual.inc) inference in Hermes.
+category: devops
+tags:
+- nousresearch
+- actual
+- actual-inc
+- provider
+- local-inference
+- relay
+- gguf
+- setup
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/devops/actual-setup;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

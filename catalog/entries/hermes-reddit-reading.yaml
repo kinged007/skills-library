@@ -1,0 +1,22 @@
+id: hermes-reddit-reading
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/social-media/reddit-reading
+ref: main
+skill: reddit-reading
+title: Reddit Reading Skill
+summary: 'Read Reddit: subreddits, search, threads, users. No browser.'
+category: marketing
+tags:
+- nousresearch
+- reddit
+- social-media
+- research
+- discussions
+- community
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/social-media/reddit-reading;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

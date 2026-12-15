@@ -1,0 +1,23 @@
+id: hermes-antigravity-cli
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/autonomous-ai-agents/antigravity-cli
+ref: main
+skill: antigravity-cli
+title: Antigravity CLI (`agy`)
+summary: 'Operate the Antigravity CLI (agy): plugins, auth, sandbox.'
+category: ai-ml
+tags:
+- nousresearch
+- coding-agent
+- antigravity
+- cli
+- auth
+- plugins
+- sandbox
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/antigravity-cli;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

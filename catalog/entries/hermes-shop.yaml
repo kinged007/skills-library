@@ -1,0 +1,25 @@
+id: hermes-shop
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/productivity/shop
+ref: main
+skill: shop
+title: Shop CLI Skill
+summary: Shop catalog search, checkout, order tracking, returns.
+category: productivity
+tags:
+- nousresearch
+- shopping
+- e-commerce
+- shop
+- products
+- orders
+- returns
+- checkout
+- reorder
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/productivity/shop;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

@@ -1,0 +1,25 @@
+id: hermes-torchtitan
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/torchtitan
+ref: main
+skill: torchtitan
+title: TorchTitan - PyTorch Native Distributed LLM Pretraining
+summary: Pretrain LLMs at scale with PyTorch 4D parallelism.
+category: ai-ml
+tags:
+- nousresearch
+- model-architecture
+- distributed-training
+- torchtitan
+- fsdp2
+- tensor-parallel
+- pipeline-parallel
+- context-parallel
+- float8
+- llama
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/torchtitan; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

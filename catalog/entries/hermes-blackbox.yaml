@@ -1,0 +1,22 @@
+id: hermes-blackbox
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/autonomous-ai-agents/blackbox
+ref: main
+skill: blackbox
+title: Blackbox CLI
+summary: Delegate coding tasks to the Blackbox AI multi-model CLI.
+category: ai-ml
+tags:
+- nousresearch
+- coding-agent
+- blackbox
+- multi-agent
+- judge
+- multi-model
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/autonomous-ai-agents/blackbox;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

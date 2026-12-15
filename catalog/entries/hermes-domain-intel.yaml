@@ -1,0 +1,21 @@
+id: hermes-domain-intel
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/domain-intel
+ref: main
+skill: domain-intel
+title: "Domain Intelligence \u2014 Passive OSINT"
+summary: Passive recon of subdomains, SSL certs, WHOIS, and DNS.
+category: data
+tags:
+- nousresearch
+- domains
+- osint
+- dns
+- research
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/domain-intel;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

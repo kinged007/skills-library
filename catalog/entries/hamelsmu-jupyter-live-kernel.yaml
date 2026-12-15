@@ -1,0 +1,23 @@
+id: hamelsmu-jupyter-live-kernel
+type: external
+source: hamelsmu/hamelnb
+path: skills/jupyter-live-kernel
+ref: main
+skill: jupyter-live-kernel
+title: Jupyter Notebook (hamelnb live kernel)
+summary: Iterative Python via live Jupyter kernel (hamelnb).
+category: data
+tags:
+- hamelsmu
+- jupyter
+- notebook
+- repl
+- data-science
+- exploration
+- iterative
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to hamelsmu/hamelnb (via hermes-agent optional-skills/data-science/jupyter-notebook);
+  installs from upstream via npx skills add hamelsmu/hamelnb --skill jupyter-live-kernel.
+  NOT REVIEWED: score 3 is a neutral placeholder.'

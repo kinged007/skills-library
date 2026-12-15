@@ -1,0 +1,23 @@
+id: hermes-hyperframes
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/hyperframes
+ref: main
+skill: hyperframes
+title: HyperFrames
+summary: Render MP4/WebM videos from HTML compositions.
+category: design
+tags:
+- nousresearch
+- creative
+- video
+- animation
+- html
+- gsap
+- motion-graphics
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/hyperframes;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

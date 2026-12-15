@@ -1,0 +1,26 @@
+id: hermes-flash-attention
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/flash-attention
+ref: main
+skill: flash-attention
+title: Flash Attention - Fast Memory-Efficient Attention
+summary: Speed up long-sequence transformer training and inference.
+category: ai-ml
+tags:
+- nousresearch
+- optimization
+- flash-attention
+- attention-optimization
+- memory-efficiency
+- speed-optimization
+- long-context
+- pytorch
+- sdpa
+- h100
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/flash-attention;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

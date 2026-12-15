@@ -1,0 +1,26 @@
+id: hermes-nemo-curator
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/nemo-curator
+ref: main
+skill: nemo-curator
+title: NeMo Curator - GPU-Accelerated Data Curation
+summary: 'Curate LLM training data: dedupe, filter, PII redaction.'
+category: ai-ml
+tags:
+- nousresearch
+- data-processing
+- nemo-curator
+- data-curation
+- gpu-acceleration
+- deduplication
+- quality-filtering
+- nvidia
+- rapids
+- pii-redaction
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/nemo-curator;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

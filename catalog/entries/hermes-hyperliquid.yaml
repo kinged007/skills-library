@@ -1,0 +1,24 @@
+id: hermes-hyperliquid
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/blockchain/hyperliquid
+ref: main
+skill: hyperliquid
+title: Hyperliquid Skill
+summary: Hyperliquid market data, account history, trade review.
+category: devops
+tags:
+- nousresearch
+- hyperliquid
+- blockchain
+- crypto
+- trading
+- perpetuals
+- spot
+- defi
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/blockchain/hyperliquid;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

@@ -1,0 +1,24 @@
+id: hermes-adversarial-ux-test
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/dogfood/adversarial-ux-test
+ref: main
+skill: adversarial-ux-test
+title: Adversarial UX Test
+summary: Roleplay a hostile user to find and triage UX pain points.
+category: development
+tags:
+- nousresearch
+- qa
+- ux
+- testing
+- adversarial
+- dogfood
+- personas
+- user-testing
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/dogfood/adversarial-ux-test;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

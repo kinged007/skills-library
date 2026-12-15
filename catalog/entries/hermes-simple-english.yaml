@@ -1,0 +1,24 @@
+id: hermes-simple-english
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/creative/simple-english
+ref: main
+skill: simple-english
+title: 'Simple English: Write Like an Aerospace Manual'
+summary: Rewrite text to ASD-STE100 Simplified Technical English.
+category: design
+tags:
+- nousresearch
+- writing
+- documentation
+- ste
+- asd-ste100
+- technical-writing
+- editing
+- anti-ai-slop
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/creative/simple-english;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

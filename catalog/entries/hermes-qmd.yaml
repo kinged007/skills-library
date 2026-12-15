@@ -1,0 +1,22 @@
+id: hermes-qmd
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/qmd
+ref: main
+skill: qmd
+title: "QMD \u2014 Query Markup Documents"
+summary: Hybrid local search over notes, docs, and transcripts.
+category: data
+tags:
+- nousresearch
+- search
+- knowledge-base
+- rag
+- notes
+- mcp
+- local-ai
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/qmd; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

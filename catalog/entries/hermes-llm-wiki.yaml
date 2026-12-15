@@ -1,0 +1,23 @@
+id: hermes-llm-wiki
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/research/llm-wiki
+ref: main
+skill: llm-wiki
+title: Karpathy's LLM Wiki
+summary: 'Karpathy''s LLM Wiki: build/query interlinked markdown KB.'
+category: data
+tags:
+- nousresearch
+- wiki
+- knowledge-base
+- research
+- notes
+- markdown
+- rag-alternative
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/research/llm-wiki;
+  authored in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral
+  placeholder.'

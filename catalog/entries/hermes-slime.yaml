@@ -1,0 +1,22 @@
+id: hermes-slime
+type: external
+source: NousResearch/hermes-agent
+path: optional-skills/mlops/slime
+ref: main
+skill: slime
+title: 'slime: LLM Post-Training Framework for RL Scaling'
+summary: RL post-training for LLMs with Megatron and SGLang.
+category: ai-ml
+tags:
+- nousresearch
+- reinforcement-learning
+- megatron-lm
+- sglang
+- grpo
+- post-training
+- glm
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to NousResearch/hermes-agent optional-skills/mlops/slime; authored
+  in hermes-agent, installs from there. NOT REVIEWED: score 3 is a neutral placeholder.'

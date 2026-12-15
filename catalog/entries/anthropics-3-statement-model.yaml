@@ -1,0 +1,25 @@
+id: anthropics-3-statement-model
+type: external
+source: anthropics/financial-services
+path: plugins/agent-plugins/model-builder/skills/3-statement-model
+ref: main
+skill: 3-statement-model
+title: 3-Statement Financial Model Template Completion
+summary: Build integrated IS/BS/CF financial workbooks in Excel.
+category: finance
+tags:
+- anthropics
+- finance
+- three-statement
+- income-statement
+- balance-sheet
+- cash-flow
+- excel
+- openpyxl
+- modeling
+rating:
+  score: 3
+  reviewed: null
+notes: 'Reference to anthropics/financial-services (via hermes-agent optional-skills/finance/3-statement-model);
+  installs from upstream via npx skills add anthropics/financial-services --skill
+  3-statement-model. NOT REVIEWED: score 3 is a neutral placeholder.'
