@@ -1172,6 +1172,36 @@
       "url": "https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/pitch-agent/skills/pptx-author"
     },
     {
+      "id": "anthropics-skill-creator",
+      "type": "external",
+      "source": "anthropics/skills",
+      "path": "skills/skill-creator",
+      "ref": "main",
+      "skill": "skill-creator",
+      "title": "Skill Creator",
+      "summary": "Create new skills, modify and improve existing skills, and measure skill performance via evals, benchmarking and description optimization.",
+      "category": "meta",
+      "tags": [
+        "anthropics",
+        "skills",
+        "skill-creator",
+        "authoring",
+        "evals",
+        "meta",
+        "creation"
+      ],
+      "rating": {
+        "score": 4,
+        "quality": 5,
+        "usefulness": 5,
+        "maturity": 4,
+        "reviewed": "2026-12-22"
+      },
+      "notes": "Reference to anthropics/skills (210k stars, Apache-2.0 skill-local LICENSE.txt). Reviewed 2026-12-22 - canonical skill-authoring workflow with evals, benchmarks, and description triggering optimization.",
+      "install": "npx skills add anthropics/skills --skill skill-creator",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+    },
+    {
       "id": "anthropics-xlsx-author",
       "type": "external",
       "source": "anthropics/financial-services",
