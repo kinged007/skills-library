@@ -68,7 +68,8 @@ class RefCapsTest(unittest.TestCase):
         # Tree is clean again: honest data builds.
         r = build_catalog()
         self.assertEqual(r.returncode, 0, r.stdout)
-        self.assertIn("ok: 290 entries", r.stdout)
+        expected = len(list((ROOT / "catalog/entries").glob("*.yaml")))
+        self.assertIn(f"ok: {expected} entries", r.stdout)
 
     def test_honest_entries_within_caps(self):
         for f in (ROOT / "catalog/entries").glob("*.yaml"):
