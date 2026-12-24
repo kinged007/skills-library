@@ -25,7 +25,9 @@ Apply the relevant sections on every page and area. Mark each item exercised, bl
 - [ ] Keyboard: logo/home link, skip-to-content if present, focus order follows visual order.
 - [ ] Logged-out behaviour: protected route redirects to login; back button after logout does not resurrect protected content.
 
-## Forms (see also malformed inputs in SKILL.md)
+## Forms and malformed inputs (see also SKILL.md section 6)
+
+Submit each form with: valid QA-tagged data (then verify the saved value where displayed); empty and whitespace-only; very long text; unicode/emoji; markup-looking text; invalid formats (bad email/URL/number/date); negative, zero, huge numbers; past/future dates; mismatched confirm fields; double-submit; refresh mid-submit; file inputs if present (wrong type, empty, oversized — only harmless files created in `/tmp`). A malformed input that breaks the page, silently loses entered data, is accepted with no error, or shows a raw error message is a finding; clear rejection is a pass, noted once per form.
 
 - [ ] Required fields marked; submitting empty highlights the right fields with clear messages.
 - [ ] Error messages stay attached to their fields after correction attempts; already-entered valid data is not wiped by a failed submit.
@@ -38,6 +40,8 @@ Apply the relevant sections on every page and area. Mark each item exercised, bl
 
 ## Settings (see also SKILL.md section 6)
 
+Per settings area: record the current value before changing anything. Change to every other available value; for text/number settings also try the malformed set (empty, whitespace, negative, zero, huge, non-numeric). Save the way the UI expects (explicit button, per-row, or autosave — if the save model is unclear, that is itself a finding). Reload and verify the value persisted; visit the main routes and confirm the setting took effect and broke nothing; then revert to the original value and verify that persisted too. Check per role: a setting visible to a role that should not have it is a finding. If a dodgy value breaks the app: screenshot the broken state, record the exact setting and value, revert if the UI still allows it, and continue.
+
 - [ ] Every settings section visited, including ones reachable only via profile/avatar menus.
 - [ ] Each setting changed to every value, saved, reload-verified, effect verified on consuming pages, then reverted.
 - [ ] Save model clear: explicit save button, per-row save, or autosave — and the UI says which. Silent non-saving is a finding.
@@ -46,6 +50,8 @@ Apply the relevant sections on every page and area. Mark each item exercised, bl
 - [ ] Account-level settings checked per role: a setting visible to a role that should not have it is a finding.
 
 ## Lists, filters, search, sort, pagination (see also SKILL.md section 6)
+
+Apply each filter alone, then combinations. Active filters must be visible and individually removable; clear-all must reset fully. An impossible combination needs a no-results state with a way out (clear filters, back). Search: no match, special characters, very long string, empty query — and result counts must match what is listed. Sort: every sortable header/option, both directions, indicator matching actual order, stable on ties. Pagination: first/last/next-past-end/previous-before-start, page-size changes if offered, and behaviour after deleting the last item on a page (on test data).
 
 - [ ] Each filter alone and combined; active filters visible and individually removable; clear-all resets fully.
 - [ ] Result count shown matches listed items, before and after filtering.
