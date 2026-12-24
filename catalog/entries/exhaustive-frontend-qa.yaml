@@ -1,0 +1,24 @@
+id: exhaustive-frontend-qa
+type: local
+path: skills/exhaustive-frontend-qa
+title: Exhaustive Frontend QA
+summary: Autonomous Playwright sweep of a locally started app on desktop and mobile — every route, control, form, filter and setting exercised, data consistency checked, screenshot evidence filed as deduped GitHub issues.
+category: development
+tags:
+- testing
+- qa
+- playwright
+- browser
+- frontend
+- e2e
+- accessibility
+- mobile
+- github
+- screenshots
+rating:
+  score: 4
+  quality: 4
+  usefulness: 4
+  maturity: 3
+  reviewed: '2026-12-24'
+notes: 'Original skill by kinged007. Black-box only (no source reading, no fixes); starts the server locally and tests loopback only. Inventory script smoke-tested against public pages and local fixture sites (retry/settle/screenshot-fallback paths verified); no full sweep or filed issue yet, hence maturity 3.'
